@@ -1,0 +1,15 @@
+Create a 15-second ultra-realistic PC gaming livestream video in 16:9 landscape aspect ratio featuring a high-end open-world action game set in a dusty desert frontier region with red rock canyons, a long highway, an old railroad and a small roadside town. The entire video must look like a real PC gaming screen recording, with gameplay occupying approximately 85-90% of the screen and a small rectangular facecam overlay fixed on the right side showing one young adult man in a headset, sitting in an RGB-lit gaming setup, reacting naturally. The gameplay must remain the main focus at all times.
+
+Start (0-4s) with a male game protagonist in a worn leather vest, cowboy hat and sunglasses, running alongside a fast-moving freight train at golden hour, with a third-person camera behind him. A clean minimal HUD with a mini-map and a "reach the cargo car" objective marker sits in the corner. He leaps onto a ladder and climbs onto the roof of a boxcar as wind whips his clothes and dust kicks up. In the facecam, the streamer leans forward, eyes wide, gripping his controller.
+
+At 4-9s, he sprints across the train rooftops, jumping between moving cars as the train rounds a curve beside a deep canyon. A rival pickup truck with fictional markings races alongside on the dirt road, and its driver tries to ram the train. In the facecam, he shouts "No way, keep going!" and slaps his desk.
+
+At 9-13s, he reaches the cargo car, kicks open the door and grabs a glowing crate. The train enters a wooden trestle bridge, and he leaps off the roof, glides down with a parachute and lands on the bed of the pickup truck as it speeds alongside. Dust, sparks and realistic physics sell the landing. In the facecam, he throws his hands up, laughing in disbelief.
+
+At 13-15s, the truck swerves, launches off a dirt ramp and sails over the canyon in a brief slow-motion moment before landing hard, kicking up a huge cloud of dust. The screen shows a clean "mission passed" style banner with a subtle cinematic pull-back. In the facecam, the streamer stands up, celebrates with a victory shout and then drops back into his chair, laughing.
+
+Use realistic AAA open-world game graphics, a consistent character, vehicles and environment throughout, a smooth continuous gameplay camera, realistic physics and dust effects, detailed textures, volumetric lighting, warm golden-hour tones and natural motion blur. Keep the action non-graphic with no gore and no visible casualties.
+
+No real-world camera shots outside the gaming screen, no unnecessary transitions or unrelated scenes, no distorted vehicles, faces, hands or objects, no random UI changes, no flickering and no visual glitches. No game logos, watermarks or copyrighted character likenesses.
+
+The final result must look like an authentic PC gaming livestream recording, not a cinematic movie about someone playing a game. The streamer appears only inside the small facecam overlay on the right side.

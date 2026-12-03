@@ -1,0 +1,37 @@
+7 shots. Total 25 seconds — shot 1 0.0–3.0s, shot 2 3.0–7.0s, shot 3 7.0–11.0s, shot 4 11.0–15.5s, shot 5 15.5–19.0s, shot 6 19.0–22.5s, shot 7 22.5–25.0s. Hard cuts, no dissolves. Slow motion only on 0.3–2.2s and 12.0–14.5s; everything else real-time.
+
+Style: painterly folk-epic, shot on 35mm with 2x anamorphic lenses — organic grain, oval bokeh, soft flare only from the sun, natural light only. Photoreal, NOT a 3D render, NOT a game engine, NOT a cartoon. 24fps, 180-degree shutter, real motion blur, no warping, no morphing.
+
+NO ON-SCREEN TEXT — CRITICAL: no captions, titles, logos, watermarks or overlays.
+
+THE WOODCUTTER: wiry man, 175cm, wind-burned fair skin, unkempt brown beard, hair under a frayed wool hood. Grey wool tunic, patched brown cloak, linen leg wraps, worn leather boots, a long-handled iron axe.
+
+THE GIANT — CRITICAL: a living hill, roughly 60 metres tall when risen, body of weathered grey rock and packed dark earth under a thick skin of wet moss and ferns, young birches growing from its back. Face: craggy boulder brow, heavy stone jaw, a beard of hanging roots, deep-set eyes of wet amber. It moves with enormous slowness and weight. Its micro life: a long slow blink of a mossy stone lid, the root beard swaying, each exhale pushing mist and leaves outward.
+
+ATMOSPHERE — CRITICAL: a cold dawn in a pine valley. Thick valley mist holds at uniform density, visibility falling off with distance, drifting slowly downhill as one mass. Fine drizzle slants in the wind. Wind gusts in uneven pulses through the pines, bending ferns and lifting the woodcutter's cloak. Water drips from every branch and moss edge.
+
+LIVING BODIES — CRITICAL: the woodcutter's breath goes from steady chopping rhythm to shallow, high, ragged panting; eyes wide with irregular blinks, a hard squeeze-blink as debris falls; brows up and pulled together, lips parted, a hard swallow; fingers white on the axe handle, then trembling; weight scrambling, boots slipping in mud.
+
+HOOK — SHOT 1 (0.0–3.0s) — FIRST FRAME already mid-swing. 29° (85mm) low close-up at the base of a moss-covered root: the axe bites deep, wet wood chips and moss burst toward lens in slow motion 0.3–2.2s. The root flinches and pulls back into the earth on its own. Hard cut.
+
+SHOT 2 (3.0–7.0s) — 107° (16mm) extreme wide from the far side of the valley, locked-off tripod: the whole forested hill shudders, a flock of birds explodes from its trees, mist sliding off its slopes. The woodcutter is a tiny figure halfway up the slope.
+
+SHOT 3 (7.0–11.0s) — 47° (50mm) heavy handheld at his height: the ground splits under his boots, roots tear up out of the soil around him like snapping ropes. He staggers, falls backward into the mud, scrambles away on elbows, still gripping the axe.
+
+SHOT 4 (11.0–15.5s) — 18° (120mm) telephoto from across the valley, a slow crane rise: in slow motion 12.0–14.5s the hill rises — pine trees tilt and topple off its back, curtains of soil and stones pour down its flanks, boulders rolling into the mist.
+
+SHOT 5 (15.5–19.0s) — 84° (22mm) worm's-eye low angle from the woodcutter's position looking up: the giant's head breaks out of the slope above him, soil streaming off the stone brow, root beard dripping water onto him. One amber eye slowly opens.
+
+SHOT 6 (19.0–22.5s) — 34° (65mm) over the woodcutter's shoulder: the giant leans down through the mist, its exhale pushing his cloak back. Its enormous hand lowers and rests on the ground in front of him, palm up, soil trickling between stone fingers.
+
+SHOT 7 (22.5–25.0s) — 18° (120mm) close-up on the woodcutter, slow push-in: his breath shaking, eyes moving from the palm up to the amber eye. His grip on the axe loosens a little, fingers twitching. He does not move yet. The clip ends unresolved.
+
+CAMERA: handheld near the woodcutter with real shoulder weight, breath and over-corrections; the rise on a slow crane arc; never gimbal-glide, never floating drone.
+
+LIGHT & COLOUR: overcast dawn as a soft cool top light; a low warm sun breaks through the cloud from frame-right during shots 5–7, rim-lighting the mist and catching the amber eye. ~65% desaturated moss green and grey mist; ~25% wet slate rock and dark bark brown; ~10% pale amber from the sunbreak and the eye.
+
+PHYSICS: thousands of tons of mass — the ground heaves in slow waves, trees lean slowly before falling fast, soil and stones fall with true gravity, the hand lands with a heavy thump that shakes droplets off the ferns. Nothing floats.
+
+AUDIO: diegetic only. The axe thunk, a deep groaning of earth, roots snapping like rope, soil tearing, trunks cracking and crashing, rocks grinding, its slow rumbling exhale, wind, drizzle, dripping water, the woodcutter's ragged breathing. No music, no score, no drone, no dialogue.
+
+LOCKS: chop, the hill shudders, ground splits, the giant rises, the eye opens, the open palm, his hesitation. Same woodcutter and giant throughout. Skin matte, never plastic. No CGI look, no AI smoothness.

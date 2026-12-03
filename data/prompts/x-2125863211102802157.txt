@@ -1,0 +1,39 @@
+ENVIRONMENT: Bedroom → bathroom → kitchen → apartment hallway → street → taxi → airport entrance → check-in counter → security check → departure lounge → boarding gate → jet bridge → airplane cabin → airplane window → hotel lobby → hotel room at night.
+
+MOOD ARC: Late wake-up → morning panic → high-pressure travel rush → near-missed flight → relief → peaceful journey → quiet exhaustion.
+
+SHOT SEQUENCE (30 beat-synced shots):
+
+* Shots 1–3: Alarm rings loudly. She suddenly wakes up, checks her phone, realizes she's running late, and jumps out of bed.
+
+* Shots 4–6: Rushes into the bathroom, brushes her teeth, washes her face, and quickly fixes her hair while checking the time.
+
+* Shots 7–9: Runs into the kitchen, grabs a quick breakfast and coffee, stuffs essentials into her handbag, and zips up her suitcase.
+
+* Shot 10: Changes to crop top and shorts , Grabs her passport and phone, rushes toward the apartment door, and almost forgets her suitcase.
+
+* Shot 11: Exits the apartment and jumps into a fast-moving taxi. Rain streaks slide across the windows as the city rushes past.
+
+* Shots 12–14: Runs through the busy airport terminal pulling her suitcase, checks the flashing departure board, and rushes toward the check-in counter.
+
+* Shots 15–16: Places her suitcase on the check-in scale, receives her boarding pass, and quickly heads toward security.
+
+* Shots 17–18: Places her belongings in security trays, walks through the scanner, collects everything, and hurries away.
+
+* Shots 19–20: Runs through the departure lounge, spots her boarding gate number, and finally sees the boarding announcement.
+
+* Shots 21–22: Reaches the boarding gate just in time, scans her boarding pass, and walks through the jet bridge.
+
+* Shots 23–24: Enters the airplane cabin, finds her window seat, stores her handbag, and fastens her seatbelt.
+
+* Shots 25–26: Looks through the airplane window as the aircraft takes off. Beautiful city lights shimmer beneath the clouds.
+
+* Shots 27–28: Arrives at the hotel at night, enters her room, and drops her suitcase beside the bed.
+
+* Shots 29–30: Falls face-first onto the hotel bed, exhausted, with her suitcase still half-open. She slowly turns toward the camera with a tired smile before closing her eyes.
+
+VISUAL STYLE & CAMERA: Fast cinematic tracking shots, energetic handheld camera movements, dynamic whip pans, smooth match cuts, close-up facial expressions, overhead airport shots, low-angle running shots, realistic motion blur, dramatic transitions, detailed environments, natural character movements, cinematic lighting, polished AAA 3D animated-film quality.
+
+TECHNICAL: 4K, 24fps, 16:9, 30 seconds, perfectly synchronized 145 BPM editing, consistent character identity, seamless transitions, realistic physics.
+
+NEGATIVE PROMPT: No subtitles, no on-screen text, no logos, no watermarks, no duplicate characters, no face distortion, no outfit inconsistencies, no flickering, no unnatural movements, no teleportation, no low-detail environments.

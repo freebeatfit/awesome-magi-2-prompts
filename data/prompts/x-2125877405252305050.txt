@@ -1,0 +1,34 @@
+SCENE CONTEXT: Old-school wuxia speedster duel in a mountain bamboo forest, late sun. Both are speedsters of equal speed; the swordswoman wins. 25s, hard cuts, real-time except two slow-world accents.
+
+CHARACTERS: HER — lean wandering swordswoman, sun-browned skin, black hair in a loose bun with a wooden pin; faded indigo hemp robe over undyed linen, cloth-wrapped wrists and shins, straw sandals, woven bamboo hat on her back by a cord; plain iron jian, cord-wrapped hilt, right hand; energy = icy jade-cyan, white-hot core. HIM — weathered bandit spearman, stubble beard, headband, patched brown hemp jacket, leather bracers, rope belt, straw sandals; long ash-wood spear, dented iron head, faded red tassel; energy = deep crimson, white-hot core. LOCATION: dense tall bamboo, packed earth under dry leaves, mossy rocks, a small clearing.
+
+FORMAT MODE: no on-screen text. Population: 2. Physics: wuxia, landings carry full mass. Her screen-left, him screen-right until 17.8s.
+
+SPEED LOCK: 300+ km/h travel, each fighter a blur readable only at stops, forest smearing into streaks, 4-5 ink-black and own-color ghost afterimages along each path, thick-to-thin brush arcs along blade paths with ember (him) or frost-mist (her) tails. Air tears leaves into a 15m wake, bends bamboo, rings a shockwave at every launch and brake. Every stop: 6m skid, sandals gouging earth, knees compressed. When the blurs meet, both snap sharp for one frame, sparks and shockwave rings burst from the contact, then both skid apart.
+
+SHOTS:
+0.0–3.0s: FPV drone banked 25°, 107° (16mm) weaving between bamboo stalks at shin height, leaves bursting past lens; two streaks race; ghost chains cross and clash once at 2.4s.
+3.0–5.5s: low angle 84° up the stalks into the canopy: his crimson streak dives from the bamboo tops spear-first, slams the ground, earth fractures, leaf-and-dust shockwave, 6m skid on one knee; her jade streak arcs over him and stops.
+5.5–6.3s: stillness, 85mm over his shoulder: both coiled in low stances, chests heaving, grips tightening, eyes locked.
+6.3–8.75s: 50mm handheld two-shot, operator a beat late: she arrives point-blank; six sharp jian cuts — diagonal, rising, horizontal, thrust, reverse, rising — he parries each with a different spear technique, driven back each hit; jade spark on every contact, bamboo behind him splintering wider; one RGB-split glitch frame at 7.4s.
+8.75–10.75s SLOW-WORLD ACCENT: leaves and sparks hang; both at full speed; slow orbit; three clashes 0.6s apart.
+10.75–13.0s: 63° (32mm) wide low: he runs up a leaning stalk, it bows under his weight, he hurls the spear as a crimson comet; late whip-pan, spear streaks through.
+13.0–15.3s: CU 29° (80mm) her face: spearhead passes 3cm from her cheek, hair lashing; spear splits a thick bamboo trunk lengthwise; she smears away as a jade streak.
+15.3–15.8s: freeze impact frame, crimson-and-ink-black splash field, jian crossing the spear.
+15.8–17.8s SLOW-WORLD ACCENT: splinters hang; she catches the spear on her blade and whips it back; crimson blast on his chest, jacket tearing; slow orbit.
+17.8–19.5s: extreme wide 84° top-down: two streaks cut through the stalks, ghost chains crossing; she ends screen-right.
+19.5–20.0s: freeze impact frame, jade-and-ink-black, her thrust landing.
+20.0–22.0s: 63° tracking: final arc with ink-black edges; he is one frame late, spear rising as a crimson blur after her cut lands; she is already past; silence, stepped impact frame, delayed release — he folds.
+22.0–25.0s: locked-off wide 63° in the clearing: she straightens, lowers the jian, embers fading; he lies still behind, spear in the leaves.
+
+LIVING BODIES: her — ragged breathing after bursts, irregular blinks, brows knotting before each launch, fingers re-gripping the hilt, a swallow, long exhale and shoulders dropping at the end. Him — flared nostrils, clenched jaw, sweat on the brow, grunt on each thrust, weight sinking into stances, shudder before collapse. Every move: anticipation dip, power from legs and hips, then a wobble and settle; never constant speed. Cloth, hair, tassel and hat cord lag and overshoot.
+
+LIGHTING / GRADE: low sun shafts slanting through the stalks, ink-black shadows, desaturated green-grey forest and muted earth tones, sun direction held. Only two saturated colors: jade-cyan and crimson with white-hot cores and controlled bloom, each rim-lighting whoever it passes. Fine grain.
+
+LIVING ENVIRONMENT: uneven gusts swaying the bamboo, stalks creaking, leaves falling and swirling in wakes, thin uniform mist deep in the grove.
+
+AUDIO: diegetic only — sonic cracks, skids in leaves, energy hiss and roar, blade air-cuts, clangs, bamboo creak and split, breath, wind. Accents drop to a low pressurized tone. No music, no dialogue.
+
+STYLE: 8K photoreal live-action film, 24fps 180° shutter; ink effects only as speed language. Not 3D render, not cartoon.
+
+POSITIVE LOCKS: same faces, costumes and weapons throughout; real operator weight and jolts, smooth only in accents.

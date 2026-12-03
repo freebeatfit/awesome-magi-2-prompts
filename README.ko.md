@@ -1,0 +1,2707 @@
+[English](README.md) | [Português](README.pt.md) | [Español](README.es.md) | [日本語](README.ja.md) | **한국어** | [Deutsch](README.de.md) | [Français](README.fr.md) | [简体中文](README.zh-CN.md)
+
+# Awesome MAGI-2 Prompts
+
+<p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125557298135245012&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125557298135245012.jpg" width="240" alt="One Hit fashion lookbook" title="One Hit fashion lookbook"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125730219499962783&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125730219499962783.jpg" width="240" alt="Neon Night Run Music Video (128 BPM EDM)" title="Neon Night Run Music Video (128 BPM EDM)"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125802832838512782&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125802832838512782.jpg" width="240" alt="Cinematic Christmas music video after a party" title="Cinematic Christmas music video after a party"></a></p>
+<p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125373412910747712&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125373412910747712.jpg" width="240" alt="An FPV flight through the age of dinosaurs" title="An FPV flight through the age of dinosaurs"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125849409078645150&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125849409078645150.jpg" width="240" alt="The last train home" title="The last train home"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125791629982437711&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125791629982437711.jpg" width="240" alt="A blind swordsman in a dark folktale" title="A blind swordsman in a dark folktale"></a></p>
+<p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125795679201304780&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125795679201304780.jpg" width="240" alt="The city bows down for a Parisian coffee" title="The city bows down for a Parisian coffee"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126310681766994319&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126310681766994319.jpg" width="240" alt="Time Freezes in a Japanese Alley" title="Time Freezes in a Japanese Alley"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125844812167569730&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125844812167569730.jpg" width="240" alt="A winter day from a camera roll" title="A winter day from a camera roll"></a></p>
+
+**크리에이터 66명의 프롬프트 138개, 매일 업데이트**
+
+**[▶ 지금 영상 만들기 →](https://freebeat.ai/magi-2-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+Sand AI의 MAGI-2는 **최대 30초의 1080p 영상과 오디오를 함께** 생성합니다. Artificial Analysis의 **이미지 투 비디오 부문 1위**입니다.
+
+## 프롬프트 복사 또는 Freebeat에서 원클릭
+
+|  | 프롬프트 복사 | Freebeat에서 열기 |
+| --- | --- | --- |
+| **프롬프트** | 복사, 붙여넣기, 수정 | 이미 입력됨, 생성만 클릭 |
+| **참조 자료** | 지원하는 도구 직접 찾기 | 텍스트, 이미지, 영상, 오디오 |
+| **화면 비율** | 직접 설정 | 21:9 · 16:9 · 4:3 · 1:1 · 3:4 · 9:16 한 번의 탭으로 |
+| **뮤직비디오** | 직접 편집 | 어떤 곡이든 뮤직비디오로 |
+| **시작** | 도구마다 새 계정 만들기 | 최대 **1,300 무료 크레딧** |
+
+## 목차
+
+- [뮤직비디오와 공연](#music-videos) (7)
+- [액션과 모험](#action) (15)
+- [단편 영화](#short-films) (25)
+- [애니메이션과 판타지](#animation) (54)
+- [광고와 패션](#ads-fashion) (8)
+- [대화와 코미디](#dialogue-comedy) (24)
+- [일상](#everyday-life) (3)
+- [카메라 움직임과 효과](#camera-effects) (2)
+- [스킬 설치](#install-as-a-skill)
+- [프롬프트 추가](#add-a-prompt)
+
+<a id="music-videos"></a>
+## 뮤직비디오와 공연
+
+<a id="x-2125557298135245012"></a>
+### One Hit fashion lookbook
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125557298135245012&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125557298135245012.jpg" width="260" alt="One Hit fashion lookbook" title="One Hit fashion lookbook"></a>
+
+[@joshesye](https://x.com/joshesye/status/2125557298135245012) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125557298135245012&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 15-second 16:9 fashion lookbook MV combining rapid outfit changes, magazine editorial graphics, and beat-synced transitions.
+The video is not narrative-driven. Core structure:
+Locked camera → Typography reveal → Close-up → Rapid Look switche…
+```
+
+[전체 프롬프트 보기](prompts/music-videos.md#x-2125557298135245012)
+
+</details>
+
+<a id="x-2125730219499962783"></a>
+### Neon Night Run Music Video (128 BPM EDM)
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125730219499962783&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125730219499962783.jpg" width="260" alt="Neon Night Run Music Video (128 BPM EDM)" title="Neon Night Run Music Video (128 BPM EDM)"></a>
+
+[@NyaiiBubu](https://x.com/NyaiiBubu/status/2125730219499962783) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125730219499962783&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Generate with full audio: a loud continuous EDM music soundtrack must play from the first second to the last. live-action music video, young couple madly in love running through one night: open-air concert → night market past a ferris wheel (piggybac…
+```
+
+[전체 프롬프트 보기](prompts/music-videos.md#x-2125730219499962783)
+
+</details>
+
+<a id="x-2125802832838512782"></a>
+### Cinematic Christmas music video after a party
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125802832838512782&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125802832838512782.jpg" width="260" alt="Cinematic Christmas music video after a party" title="Cinematic Christmas music video after a party"></a>
+
+[@harboriis](https://x.com/harboriis/status/2125802832838512782) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125802832838512782&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second cinematic Christmas music video titled in concept “The Party Starts After Midnight.” No on-screen titles or subtitles.
+
+CHARACTER & WARDROBE…
+```
+
+[전체 프롬프트 보기](prompts/music-videos.md#x-2125802832838512782)
+
+</details>
+
+<a id="x-2125918434093310320"></a>
+### Transferring a duet to two new characters
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125918434093310320&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125918434093310320.jpg" width="260" alt="Transferring a duet to two new characters" title="Transferring a duet to two new characters"></a>
+
+[@johnAGI168](https://x.com/johnAGI168/status/2125918434093310320) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125918434093310320&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+@source：原始15秒竖屏双人舞参考视频 - 蓝灰色纯色棚拍背景中，一男一女两具白色哑光人偶完成15秒暧昧拉扯双人舞。严格保留原视频的9:16构图、焦段、平滑推镜轨迹、全段双人舞蹈编排、手部接触位置、眼神交互与卡点节奏；仅将画面中的男性白模替换为@subject1、女性白模替换为@subject2，并彻底移除原视频的白模材质、光头造型、白色紧身服及底部文字水印。
+@subject1：男主角色卡 - 保留该男性的五官长相、发型、肤色与服装穿搭。仅作为外观与服装参考，完全忽略角色卡原本的背景与平…
+```
+
+[전체 프롬프트 보기](prompts/music-videos.md#x-2125918434093310320)
+
+</details>
+
+<a id="x-2125673356015927750"></a>
+### Beach to Fireworks Pop Montage
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125673356015927750&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125673356015927750.jpg" width="260" alt="Beach to Fireworks Pop Montage" title="Beach to Fireworks Pop Montage"></a>
+
+[@MaAyyoub](https://x.com/MaAyyoub/status/2125673356015927750) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125673356015927750&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A vibrant, high-end international pop music video montage about love and joy, 30 seconds, fast rhythmic editing with every cut on the beat, many varied shots and angles, saturated vivid colors (hot pink, sunflower yellow, turquoise, tangerine orange,…
+```
+
+[전체 프롬프트 보기](prompts/music-videos.md#x-2125673356015927750)
+
+</details>
+
+<a id="x-2125942688122028532"></a>
+### Cyberpunk Rap Trio
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125942688122028532&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125942688122028532.jpg" width="260" alt="Cyberpunk Rap Trio" title="Cyberpunk Rap Trio"></a>
+
+[@poruru_ai](https://x.com/poruru_ai/status/2125942688122028532) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125942688122028532&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+15-second photoreal cyber-grunge rap music video, 16:9, original three-member idol group performance, all performers adults aged 20+.
+
+Reference mapping in attached order:…
+```
+
+[전체 프롬프트 보기](prompts/music-videos.md#x-2125942688122028532)
+
+</details>
+
+<a id="x-2125504100670530040"></a>
+### A cel-animated dance at 120 BPM
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125504100670530040&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125504100670530040.jpg" width="260" alt="A cel-animated dance at 120 BPM" title="A cel-animated dance at 120 BPM"></a>
+
+[@criscxuan](https://x.com/criscxuan/status/2125504100670530040) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125504100670530040&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+【全局设定】
+风格与画质：高预算新潮日系 2D 赛璐璐潮流音乐 MV 动画（Trigger 与 MAPPA 顶级作画质感），线条干净锐利，高饱和波普平涂光影，严禁出现 3D 塑料感。
+时长与节奏：8.0秒 | 精准 120 BPM（每0.5秒一拍）高能电子流行舞曲（Punchy Electro-Pop / Future Funk），底鼓与拍手声极其清脆干脆，无人声演唱。…
+```
+
+[전체 프롬프트 보기](prompts/music-videos.md#x-2125504100670530040)
+
+</details>
+
+<a id="action"></a>
+## 액션과 모험
+
+<a id="x-2125373412910747712"></a>
+### An FPV flight through the age of dinosaurs
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125373412910747712&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125373412910747712.jpg" width="260" alt="An FPV flight through the age of dinosaurs" title="An FPV flight through the age of dinosaurs"></a>
+
+[@abulu8](https://x.com/abulu8/status/2125373412910747712) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125373412910747712&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+One single CONTINUOUS FPV drone shot, no cuts, one unbroken take. EXTREME real-time speed, relentless. Only ever moves forward in time — never loops or reverses. NO slow motion except one half-second beat at the reveal, then an instant snap back to f…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2125373412910747712)
+
+</details>
+
+<a id="x-2125537498659225849"></a>
+### A cheetah chase across the savannah
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125537498659225849&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125537498659225849.jpg" width="260" alt="A cheetah chase across the savannah" title="A cheetah chase across the savannah"></a>
+
+[@abulu8](https://x.com/abulu8/status/2125537498659225849) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125537498659225849&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+One CONTINUOUS FPV drone shot, no cuts, one unbroken take, EXTREME real-time speed. The footage NEVER reverses or plays backward. NO slow motion except one half-second beat at the reveal, then an instant snap back to full speed. Photoreal point-blank…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2125537498659225849)
+
+</details>
+
+<a id="x-2125719013473014266"></a>
+### A mountain chase down a scree chute
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125719013473014266&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125719013473014266.jpg" width="260" alt="A mountain chase down a scree chute" title="A mountain chase down a scree chute"></a>
+
+[@abulu8](https://x.com/abulu8/status/2125719013473014266) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125719013473014266&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+One CONTINUOUS FPV drone shot, no cuts, one unbroken take, EXTREME real-time speed. Never reverses. NO slow motion except one half-second beat at the reveal, then an instant snap back to full speed. Photoreal point-blank framing. DOWNHILL LOCK: the w…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2125719013473014266)
+
+</details>
+
+<a id="x-2125950604694667400"></a>
+### An old-school Hong Kong kung fu sequence
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125950604694667400&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125950604694667400.jpg" width="260" alt="An old-school Hong Kong kung fu sequence" title="An old-school Hong Kong kung fu sequence"></a>
+
+[@abulu8](https://x.com/abulu8/status/2125950604694667400) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125950604694667400&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+【全局前置设定：画质与质感】
+
+1970 年代香港武侠电影质感。Techniscope 2.35:1 宽银幕，褪色的 Eastmancolor 胶片色调，厚重的胶片颗粒，轻微的片门抖动与画面边缘暗角，偶尔出现细小的划痕与灰尘斑点。…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2125950604694667400)
+
+</details>
+
+<a id="x-2127865733858394435"></a>
+### Bus rescue on a collapsing bridge
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127865733858394435&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127865733858394435.jpg" width="260" alt="Bus rescue on a collapsing bridge" title="Bus rescue on a collapsing bridge"></a>
+
+[@Hope_Ai01](https://x.com/Hope_Ai01/status/2127865733858394435) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127865733858394435&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Cinematic thriller sequence set on a massive rusty steel arch bridge over dark, churning river water at night during heavy rain. Warm amber streetlights glow through mist and rain. A yellow bus labeled "14" drives across the wet asphalt road while de…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2127865733858394435)
+
+</details>
+
+<a id="x-2126045556946731324"></a>
+### A racing final decided in milliseconds
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126045556946731324&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126045556946731324.jpg" width="260" alt="A racing final decided in milliseconds" title="A racing final decided in milliseconds"></a>
+
+[@Hope_Ai01](https://x.com/Hope_Ai01/status/2126045556946731324) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126045556946731324&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+GENRE: Cinematic racing sports drama
+DURATION: Exactly 30 seconds, 16:9, photorealistic live-action film look
+…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2126045556946731324)
+
+</details>
+
+<a id="x-2126127498358649073"></a>
+### Dart and arrow trend at a wedding banquet
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126127498358649073&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126127498358649073.jpg" width="260" alt="Dart and arrow trend at a wedding banquet" title="Dart and arrow trend at a wedding banquet"></a>
+
+[@VeraVCreates](https://x.com/VeraVCreates/status/2126127498358649073) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126127498358649073&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+SCENE CONTEXT
+One continuous 30-second chase shot through a wedding banquet hall at , running from the head table, down the 2.5-meter aisle between the round tables, past the stage, to the dessert table at the far end where a bullseye cake stands 1.1…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2126127498358649073)
+
+</details>
+
+<a id="x-2126644451611123786"></a>
+### A Desert Train Chase Livestream
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126644451611123786&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126644451611123786.jpg" width="260" alt="A Desert Train Chase Livestream" title="A Desert Train Chase Livestream"></a>
+
+[@abs_crea8or](https://x.com/abs_crea8or/status/2126644451611123786) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126644451611123786&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 15-second ultra-realistic PC gaming livestream video in 16:9 landscape aspect ratio featuring a high-end open-world action game set in a dusty desert frontier region with red rock canyons, a long highway, an old railroad and a small roadside…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2126644451611123786)
+
+</details>
+
+<a id="x-2125775625797632020"></a>
+### Robot boxing in an industrial arena
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125775625797632020&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125775625797632020.jpg" width="260" alt="Robot boxing in an industrial arena" title="Robot boxing in an industrial arena"></a>
+
+[@VirgowatiShema](https://x.com/VirgowatiShema/status/2125775625797632020) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125775625797632020&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A premium futuristic robot boxing match inside a huge industrial arena. Two athletic humanoid robots stand opposite each other inside a glowing circular ring. One robot is white and chrome, the other is matte black with orange illuminated details. Th…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2125775625797632020)
+
+</details>
+
+<a id="x-2125859663866679782"></a>
+### A thirty-second open-world gameplay reel
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125859663866679782&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125859663866679782.jpg" width="260" alt="A thirty-second open-world gameplay reel" title="A thirty-second open-world gameplay reel"></a>
+
+[@mehvishs25](https://x.com/mehvishs25/status/2125859663866679782) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125859663866679782&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second ultra-realistic, next-generation open-world action-adventure gameplay showcase inspired by GTA VI. 16:9 widescreen, photorealistic AAA graphics, smooth third-person camera, realistic physics, detailed environments, neon-soaked Vice…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2125859663866679782)
+
+</details>
+
+<a id="x-2126748539481116691"></a>
+### BMX Descent Through a Seaside Town
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126748539481116691&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126748539481116691.jpg" width="260" alt="BMX Descent Through a Seaside Town" title="BMX Descent Through a Seaside Town"></a>
+
+[@JADM823](https://x.com/JADM823/status/2126748539481116691) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126748539481116691&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Use the supplied artwork{{@image: IMAGEREFnumberItcreated }} as the identity, costume, BMX design and visual-style reference. Preserve the same dark-skinned punk rider, short natural curls with star clips, hoop earrings, patched sleeveless denim vest…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2126748539481116691)
+
+</details>
+
+<a id="x-2125794173051953252"></a>
+### Two machines face off in neon rain
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125794173051953252&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125794173051953252.jpg" width="260" alt="Two machines face off in neon rain" title="Two machines face off in neon rain"></a>
+
+[@VirgowatiShema](https://x.com/VirgowatiShema/status/2125794173051953252) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125794173051953252&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A cinematic ultra-realistic battle in a rain-soaked futuristic city at night. A sleek silver humanoid combat robot with glowing blue eyes faces a massive mechanical beast made of dark industrial metal. Heavy rain falls through neon reflections on the…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2125794173051953252)
+
+</details>
+
+<a id="x-2125811625198522612"></a>
+### Snowboard Chase After a Blizzard
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125811625198522612&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125811625198522612.jpg" width="260" alt="Snowboard Chase After a Blizzard" title="Snowboard Chase After a Blizzard"></a>
+
+[@magiai_hq](https://x.com/magiai_hq/status/2125811625198522612) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125811625198522612&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Reference Material Notes
+@Image 1: The female protagonist's identity reference. Strictly use the same adult woman's face shape, facial proportions, skin tone, age appearance, hairline, hair color, and hairstyle as in the reference image. In frontal, …
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2125811625198522612)
+
+</details>
+
+<a id="x-2125654127535665301"></a>
+### A desert action sequence in widescreen
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125654127535665301&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125654127535665301.jpg" width="260" alt="A desert action sequence in widescreen" title="A desert action sequence in widescreen"></a>
+
+[@aanggaamc](https://x.com/aanggaamc/status/2125654127535665301) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125654127535665301&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+DURATION: 30 SECONDS
+
+REFERENCE:…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2125654127535665301)
+
+</details>
+
+<a id="x-2126752368381558951"></a>
+### Escape from a Burning Seoul Skyscraper
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126752368381558951&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126752368381558951.jpg" width="260" alt="Escape from a Burning Seoul Skyscraper" title="Escape from a Burning Seoul Skyscraper"></a>
+
+[@chandrapie](https://x.com/chandrapie/status/2126752368381558951) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126752368381558951&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+THE LAST ESCAPE: SEOUL
+
+FORMAT: 30-second ultra-realistic Korean zombie-apocalypse action sequence. High-budget Hollywood disaster-thriller cinematography, 4K, 24fps, 16:9 widescreen. Extremely fast-paced, physically demanding survival action with co…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2126752368381558951)
+
+</details>
+
+<a id="short-films"></a>
+## 단편 영화
+
+<a id="x-2125849409078645150"></a>
+### The last train home
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125849409078645150&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125849409078645150.jpg" width="260" alt="The last train home" title="The last train home"></a>
+
+[@oggii_0](https://x.com/oggii_0/status/2125849409078645150) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125849409078645150&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+TITLE: THE LAST TRAIN HOME. Create a 30-second ultra-realistic live-action Korean zombie-apocalypse horror sequence. The protagonist is the same beautiful young adult Korean university student throughout: long straight black hair, natural Korean faci…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2125849409078645150)
+
+</details>
+
+<a id="x-2126304231179309362"></a>
+### A cat on a vintage Lisbon tram
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126304231179309362&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126304231179309362.jpg" width="260" alt="A cat on a vintage Lisbon tram" title="A cat on a vintage Lisbon tram"></a>
+
+[@doctorwasif](https://x.com/doctorwasif/status/2126304231179309362) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126304231179309362&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+**고양이 × 리스본 트램**
+
+A young woman (Image 1 = her face and hair) is already settling into a varnished wooden window seat of a vintage yellow Lisbon tram waiting at a hillside stop, steep cobbled street, pastel tiled facades and warm afternoon light outs…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2126304231179309362)
+
+</details>
+
+<a id="x-2127994234057765198"></a>
+### Motorcycle journey through the Himalayan mountains
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127994234057765198&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127994234057765198.jpg" width="260" alt="Motorcycle journey through the Himalayan mountains" title="Motorcycle journey through the Himalayan mountains"></a>
+
+[@saniaspeaks_](https://x.com/saniaspeaks_/status/2127994234057765198) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127994234057765198&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second ultra-realistic 4K live-action motorcycle adventure film that feels like genuine travel footage captured by a professional motorcycle filmmaker.
+
+The video follows one young woman on a red and black motorcycle during an unforgettab…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2127994234057765198)
+
+</details>
+
+<a id="x-2125795305920880995"></a>
+### After dark at an American railway station
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125795305920880995&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125795305920880995.jpg" width="260" alt="After dark at an American railway station" title="After dark at an American railway station"></a>
+
+[@john_my07](https://x.com/john_my07/status/2125795305920880995) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125795305920880995&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A young American woman wearing a black leather jacket, a denim skirt, and black boots waits alone on a nearly empty New York City subway platform late at night. The station has a gritty American urban atmosphere, with old tiled walls, metal benches, …
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2125795305920880995)
+
+</details>
+
+<a id="x-2125761364677529817"></a>
+### A vintage Hong Kong wuxia scene
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125761364677529817&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125761364677529817.jpg" width="260" alt="A vintage Hong Kong wuxia scene" title="A vintage Hong Kong wuxia scene"></a>
+
+[@abulu8](https://x.com/abulu8/status/2125761364677529817) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125761364677529817&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+【全局前置设定：画质与质感】
+
+1970 年代香港武侠电影质感。Techniscope 2.35:1 宽银幕，褪色偏暖的 Eastmancolor 胶片色调，厚重的胶片颗粒，轻微的片门抖动与画面边缘暗角，偶尔出现细小的划痕与灰尘斑点。…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2125761364677529817)
+
+</details>
+
+<a id="x-2125640284830835088"></a>
+### A reunion in the mansion hall
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125640284830835088&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125640284830835088.jpg" width="260" alt="A reunion in the mansion hall" title="A reunion in the mansion hall"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2125640284830835088) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125640284830835088&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create an ultra-realistic, emotional, cinematic multi-shot sequence with hard cuts between shots. Maintain perfect character consistency throughout. No background music or score — only natural diegetic sound.
+
+SHOT 1…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2125640284830835088)
+
+</details>
+
+<a id="x-2125920173903184107"></a>
+### The thirteenth floor chooses you
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125920173903184107&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125920173903184107.jpg" width="260" alt="The thirteenth floor chooses you" title="The thirteenth floor chooses you"></a>
+
+[@Hope_Ai01](https://x.com/Hope_Ai01/status/2125920173903184107) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125920173903184107&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+GENRE: Cinematic mystery thriller
+DURATION: Exactly 30 seconds, 16:9, photorealistic live-action film look
+…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2125920173903184107)
+
+</details>
+
+<a id="x-2125805598239269190"></a>
+### Three dates by candlelight
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125805598239269190&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125805598239269190.jpg" width="260" alt="Three dates by candlelight" title="Three dates by candlelight"></a>
+
+[@ivanka_humeniuk](https://x.com/ivanka_humeniuk/status/2125805598239269190) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125805598239269190&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+📌 PROMPT ( Video Episode 1):
+
+STRICT RULE: Absolutely no music, only diegetic sounds.…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2125805598239269190)
+
+</details>
+
+<a id="x-2125607851343409220"></a>
+### Library Note — Silent High-School Youth Short
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125607851343409220&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125607851343409220.jpg" width="260" alt="Library Note — Silent High-School Youth Short" title="Library Note — Silent High-School Youth Short"></a>
+
+[@TanLuAI](https://x.com/TanLuAI/status/2125607851343409220) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125607851343409220&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+【影片类型与时长】 制作一支30秒、16:9横屏、真人实拍质感的青春校园短片。故事发生在初夏午后的中国高中图书馆，男女主均为18岁的高三学生。环境、校服、书本和生活细节明确属于中国校园，影像采用清透、略带暗沉青绿色调的日式青春电影质感。全片围绕一张夹在书里的小纸条展开：女生偷偷递出邀请，男生故意停顿，让她误以为被拒绝，最后把“明天见”改成“每天见”。两个人没有表白，也没有说话，只通过一次推书、一瞬触碰、一张纸条和桌下悄悄靠近的鞋尖，让暧昧自然发生。 整体情绪从女生的紧张试探，经过男生故意逗她的小…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2125607851343409220)
+
+</details>
+
+<a id="x-2126002009656766654"></a>
+### A daughter&#x27;s last goodbye
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126002009656766654&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126002009656766654.jpg" width="260" alt="A daughter&#x27;s last goodbye" title="A daughter&#x27;s last goodbye"></a>
+
+[@AIwithSynthia](https://x.com/AIwithSynthia/status/2126002009656766654) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126002009656766654&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second, 1080p ultra-realistic live-action emotional drama about a little girl saying goodbye to her father at a railway station as he prepares to leave for another country to work. Focus entirely on authentic human emotions, realistic fac…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2126002009656766654)
+
+</details>
+
+<a id="x-2126722578249347073"></a>
+### A Late-Night Laundromat Conversation
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126722578249347073&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126722578249347073.jpg" width="260" alt="A Late-Night Laundromat Conversation" title="A Late-Night Laundromat Conversation"></a>
+
+[@HBCoop_](https://x.com/HBCoop_/status/2126722578249347073) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126722578249347073&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+ALL DIALOGUE IS SPOKEN IN ENGLISH. No other language.
+
+[INT./EXT. 24-HOUR LAUNDROMAT, MIDTOWN ATLANTA - SUNDAY NIGHT, RAIN - 25s - 6 SHOTS]…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2126722578249347073)
+
+</details>
+
+<a id="x-2125760471340839051"></a>
+### A missing shoe at the bottom of the well
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125760471340839051&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125760471340839051.jpg" width="260" alt="A missing shoe at the bottom of the well" title="A missing shoe at the bottom of the well"></a>
+
+[@john87445528](https://x.com/john87445528/status/2125760471340839051) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125760471340839051&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+【成片】《她的一只鞋，在底下等她》｜陷空山无底洞。30秒，9:16竖屏，唐三藏双眼位置的第一人称，一镜到底。师徒四人进洞避风。一位女子坐在井边，请我扶她起身。我以为她站不稳，是因为掉了一只鞋。直到那只鞋穿在一只脚上，从井里走回来。
+
+【参考图】…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2125760471340839051)
+
+</details>
+
+<a id="x-2126931669081112858"></a>
+### Deadpan comedy in a busy London market
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126931669081112858&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126931669081112858.jpg" width="260" alt="Deadpan comedy in a busy London market" title="Deadpan comedy in a busy London market"></a>
+
+[@meng_dagg695](https://x.com/meng_dagg695/status/2126931669081112858) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126931669081112858&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+SCENE: Photoreal deadpan comedy in a busy London market, 4:3, 5 seconds, one continuous take. [HERO] walks through the aisle, casually nudging a banana peel into [PORTER]'s path with the tip of his closed umbrella. The porter slips and falls harmless…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2126931669081112858)
+
+</details>
+
+<a id="x-2128088641042043112"></a>
+### Third-person open-world crime game comedy short
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128088641042043112&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2128088641042043112.jpg" width="260" alt="Third-person open-world crime game comedy short" title="Third-person open-world crime game comedy short"></a>
+
+[@auqibhabib](https://x.com/auqibhabib/status/2128088641042043112) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128088641042043112&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Photorealistic comedy short, 16:9. The full frame shows third-person open-world video game footage of a fictional sun-soaked coastal crime city at golden hour ("Neon Coast"), with high-end realistic game graphics, pastel art-deco buildings, hot-pink …
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2128088641042043112)
+
+</details>
+
+<a id="x-2127364801500471364"></a>
+### Mecha Raid in the Rain
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127364801500471364&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127364801500471364.jpg" width="260" alt="Mecha Raid in the Rain" title="Mecha Raid in the Rain"></a>
+
+[@sairin_hamumu](https://x.com/sairin_hamumu/status/2127364801500471364) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127364801500471364&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+このプロンプトでは、「画面の左」「画面の右」は見る人から見た完成した画面の左右の端を指し、「本人の左」「本人の右」は機体自身の体の左右を指す。
+
+動画全体を、参照1（夜の戦闘の画）の見た目にそろえる：夜、豪雨、画面のほとんどが黒に近い。光は噴射、銃口の光、ミサイルの噴射、爆発、火、敵の青白いセンサーだけ。戦場の手持ちカメラで撮ったように。参照2のロボットが主人公機：形と配色を最後まで正確に保つ（暖かい白の装甲、黒の関節・前腕の下・脛の下・銃の機関部、ピンクの細い線と噴射口のピンクの縁、銀の六角の…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2127364801500471364)
+
+</details>
+
+<a id="x-2125478261924995210"></a>
+### A Lab Bench Reveals the Kimi Logo
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125478261924995210&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125478261924995210.jpg" width="260" alt="A Lab Bench Reveals the Kimi Logo" title="A Lab Bench Reveals the Kimi Logo"></a>
+
+[@TATALAB_AI](https://x.com/TATALAB_AI/status/2125478261924995210) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125478261924995210&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+复刻 kimi K3 概念宣传片
+制作一支 30 秒、16:9 横屏的 Kimi K3 科技预热视频。用实验桌上的实拍动作、纸面图像和物理现象，讲清楚一个变化：零散的信息经过观察、测量和对齐，显露出原先看不见的秩序。全片从一张摆满材料的工作台开始，以一个安静、清晰的 KIMI 字标结束。观众应当能从画面里看懂这场变化，无需旁白解释。
+…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2125478261924995210)
+
+</details>
+
+<a id="x-2125868906971607273"></a>
+### A canyon romance on 35mm film
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125868906971607273&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125868906971607273.jpg" width="260" alt="A canyon romance on 35mm film" title="A canyon romance on 35mm film"></a>
+
+[@johnAGI168](https://x.com/johnAGI168/status/2125868906971607273) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125868906971607273&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Duration：24秒
+Aspect ratio：9:16竖屏
+Overall style：90年代好莱坞冒险爱情片实拍质感，35mm柯达胶片颗粒与暖色光晕，大峡谷午后5400K暖金斜阳，赤红砂岩与蔚蓝晴空电影调色；真实皮肤毛孔、泪痕反光与风吹发丝；物理动量连贯，每镜开场已在运动中；严禁静止发呆、字幕、水印和录屏UI。…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2125868906971607273)
+
+</details>
+
+<a id="x-2125431625991524398"></a>
+### From a night schoolyard to a sunset wedding
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125431625991524398&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125431625991524398.jpg" width="260" alt="From a night schoolyard to a sunset wedding" title="From a night schoolyard to a sunset wedding"></a>
+
+[@TanLuAI](https://x.com/TanLuAI/status/2125431625991524398) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125431625991524398&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+【影像风格——全片最高优先级】 极度写实的电影质感，观感如同真实拍摄的电影片段，不能有CG感、AI光滑感、偶像剧滤镜或广告片的精致感。35毫米胶片质感，有自然细腻的颗粒和真实的镜头景深，24帧电影运动质感，自然的运动模糊。结尾必须低角度构图！！！
+
+只使用场景中真实存在的光源，没有美化打光。夜晚操场的光来自远处教学楼一排排亮着的窗户，以及场边一盏昏黄的路灯，画面偏暗，至少一半处于阴影中，暗部保留细节和胶片噪点。婚礼段的光来自真实的黄昏阳光，低斜、温暖，不过曝。色彩克制，不使用浓重滤镜。…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2125431625991524398)
+
+</details>
+
+<a id="x-2125825239611245005"></a>
+### Keeping the lighthouse running in a storm
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125825239611245005&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125825239611245005.jpg" width="260" alt="Keeping the lighthouse running in a storm" title="Keeping the lighthouse running in a storm"></a>
+
+[@johnAGI168](https://x.com/johnAGI168/status/2125825239611245005) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125825239611245005&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+# global_caption
+core_caption:一段 30 秒、共 9 个镜头的电影大片质感序列，讲述狂风骤雨的黑夜里，穿黄油布雨衣的守塔人在海崖石砌风暴灯塔内拉下锈铸铁黄铜闸刀箱、重启黄铜玻璃菲涅尔透镜组，使整座断电灯塔重新划破暴风雨夜海面，情绪从突发断电的危机骤紧过渡到破暗照明的震撼释然。
+format_and_structure:30 秒，16:9，真实时间运动。9 个镜头分别在 3.5s、6.8s、8.5s、12.2s、15.8s、17.5s、21.5s 与 25.0s 处通…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2125825239611245005)
+
+</details>
+
+<a id="x-2125932574229111210"></a>
+### An afternoon at a Japanese school baseball field
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125932574229111210&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125932574229111210.jpg" width="260" alt="An afternoon at a Japanese school baseball field" title="An afternoon at a Japanese school baseball field"></a>
+
+[@TanLuAI](https://x.com/TanLuAI/status/2125932574229111210) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125932574229111210&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+更多玩法评测见 文章（饮料名称和样子可以随时替换）
+
+【影片总述】  制作一支30秒、16:9横屏、真人实拍质感的日式青春校园饮料广告。故事发生在初夏放学后，日本一所高中的棒球场边。以女生为第一视觉主角，讲一个完整的情绪变化：一颗意外滚来的棒球碰到她的脚，一个很高的棒球部男生带点挑衅地开玩笑，女生漂亮回击，男生主动赔礼，两人产生好感。全片表现青春期特有的较劲、局促和心动。叙事清楚，每个动作都有前因后果。前半段有轻微冲突和运动节奏，后半段逐渐放慢，最后落到冰镇葡萄汽水的清凉质感和两个人之间的默契上…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2125932574229111210)
+
+</details>
+
+<a id="x-2127750955588571286"></a>
+### Stone Beast at a City Intersection
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127750955588571286&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127750955588571286.jpg" width="260" alt="Stone Beast at a City Intersection" title="Stone Beast at a City Intersection"></a>
+
+[@0kncn](https://x.com/0kncn/status/2127750955588571286) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127750955588571286&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+[Generation Goal]
+One continuous fight in the late afternoon at a huge downtown intersection. A colossal stone beast smashes through the elevated train viaduct and charges down the avenue while a crowd flees past Nova. It attacks her again and again …
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2127750955588571286)
+
+</details>
+
+<a id="x-2125780053917376894"></a>
+### A weary knight falls from his horse
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125780053917376894&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125780053917376894.jpg" width="260" alt="A weary knight falls from his horse" title="A weary knight falls from his horse"></a>
+
+[@Gwsubsa](https://x.com/Gwsubsa/status/2125780053917376894) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125780053917376894&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 15-second, 16:9 horizontal, ultra-realistic live-action medieval atmosphere film. Show one simple and emotionally clear action: an exhausted knight slowly falls from his horse, and his beloved catches him.
+QUALITY LOCK: Preserve premium phot…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2125780053917376894)
+
+</details>
+
+<a id="x-2125953505529823573"></a>
+### A Christmas greeting on a skyscraper
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125953505529823573&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125953505529823573.jpg" width="260" alt="A Christmas greeting on a skyscraper" title="A Christmas greeting on a skyscraper"></a>
+
+[@airina_xyz](https://x.com/airina_xyz/status/2125953505529823573) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125953505529823573&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+No music. 20-second spectacular urban Christmas film following two professional window cleaners on a securely suspended maintenance platform outside a modern skyscraper. One wears a navy waterproof jacket and the other a red jacket. They decide to su…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2125953505529823573)
+
+</details>
+
+<a id="x-2125804477769003320"></a>
+### A blacksmith hears the patrol outside
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125804477769003320&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125804477769003320.jpg" width="260" alt="A blacksmith hears the patrol outside" title="A blacksmith hears the patrol outside"></a>
+
+[@HarrysKomi](https://x.com/HarrysKomi/status/2125804477769003320) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125804477769003320&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+6 shots. Total 25 seconds — shot 1 0.0–4.0s, shot 2 4.0–8.0s, shot 3 8.0–12.0s, shot 4 12.0–16.0s, shot 5 16.0–21.0s, shot 6 21.0–25.0s. Hard cuts, no transitions. Slow motion only on 1.0–3.0s and 13.0–15.0s; all other footage real-time.
+
+Style: 8K p…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2125804477769003320)
+
+</details>
+
+<a id="x-2125910933432418724"></a>
+### A swordswoman pours wine in disguise
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125910933432418724&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125910933432418724.jpg" width="260" alt="A swordswoman pours wine in disguise" title="A swordswoman pours wine in disguise"></a>
+
+[@HarrysKomi](https://x.com/HarrysKomi/status/2125910933432418724) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125910933432418724&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+7 shots, 25s: S1 0–3.5, S2 –5.5, S3 –9.5, S4 –12.5, S5 –17.5, S6 –20.0, S7 –25.0. Hard cuts, real-time, no slow motion. Opens mid-moment, no establishing hold.
+
+STYLE: 8K photorealism, shot on 35mm film, organic grain, warm halation on candle flames.…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2125910933432418724)
+
+</details>
+
+<a id="animation"></a>
+## 애니메이션과 판타지
+
+<a id="x-2125791629982437711"></a>
+### A blind swordsman in a dark folktale
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125791629982437711&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125791629982437711.jpg" width="260" alt="A blind swordsman in a dark folktale" title="A blind swordsman in a dark folktale"></a>
+
+[@oggii_0](https://x.com/oggii_0/status/2125791629982437711) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125791629982437711&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 15-second cinematic 2D animated dark-folklore sequence featuring a blind swordsman, a mysterious girl with a crimson umbrella, and an ancient shadow creature. Set in a rain-soaked Japanese village with hand-painted gouache textures, bold sil…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125791629982437711)
+
+</details>
+
+<a id="x-2125488966644515055"></a>
+### The great wetland waterfall chaos
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125488966644515055&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125488966644515055.jpg" width="260" alt="The great wetland waterfall chaos" title="The great wetland waterfall chaos"></a>
+
+[@john_my07](https://x.com/john_my07/status/2125488966644515055) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125488966644515055&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create an exactly 30-second, premium-quality 3D animated comedy adventure featuring four original animal characters in a beautiful tropical wetland. Pixar/Illumination-level animation quality, expressive faces, rich colours, polished textures, cinema…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125488966644515055)
+
+</details>
+
+<a id="x-2125650088341246435"></a>
+### Skateboarding through New York with a cat
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125650088341246435&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125650088341246435.jpg" width="260" alt="Skateboarding through New York with a cat" title="Skateboarding through New York with a cat"></a>
+
+[@AIwithSynthia](https://x.com/AIwithSynthia/status/2125650088341246435) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125650088341246435&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a cinematic semi-realistic anime sequence using my uploaded girl reference as the exact character identity source; preserve her face, hairstyle, skin tone and body proportions throughout every shot.
+
+She wears a sporty red-and-white skirt with…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125650088341246435)
+
+</details>
+
+<a id="x-2125654313825628182"></a>
+### A miniature explorer in a live-action city
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125654313825628182&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125654313825628182.jpg" width="260" alt="A miniature explorer in a live-action city" title="A miniature explorer in a live-action city"></a>
+
+[@john_my07](https://x.com/john_my07/status/2125654313825628182) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125654313825628182&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a whimsical mixed-reality animated short featuring a tiny hand-drawn 2D young woman with long black hair, an oversized lavender sweatshirt, a yellow pleated skirt, chunky white sneakers, and a small mint-green crossbody bag. She is only a few …
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125654313825628182)
+
+</details>
+
+<a id="x-2126543884130148365"></a>
+### A Hand-Painted Ocean Romance
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126543884130148365&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126543884130148365.jpg" width="260" alt="A Hand-Painted Ocean Romance" title="A Hand-Painted Ocean Romance"></a>
+
+[@saniaspeaks_](https://x.com/saniaspeaks_/status/2126543884130148365) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126543884130148365&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create an exactly 30-second beautiful hand-painted 2D animated romantic ocean adventure, inspired by the provided reference images.
+
+CHARACTER DESIGN AND OUTFIT CONSISTENCY:…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2126543884130148365)
+
+</details>
+
+<a id="x-2125522773258952776"></a>
+### Dad&#x27;s little sous-chef
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125522773258952776&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125522773258952776.jpg" width="260" alt="Dad&#x27;s little sous-chef" title="Dad&#x27;s little sous-chef"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2125522773258952776) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125522773258952776&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a heartwarming, hilarious, ultra-realistic Japanese-style 3D animated family comedy in vertical 16:9 format.
+
+A cute 3-year-old Japanese girl with short black bobbed hair, chubby cheeks, sparkling eyes, and pink pajamas decides to surprise her…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125522773258952776)
+
+</details>
+
+<a id="x-2125940546598293935"></a>
+### A hand-drawn miniature adventurer
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125940546598293935&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125940546598293935.jpg" width="260" alt="A hand-drawn miniature adventurer" title="A hand-drawn miniature adventurer"></a>
+
+[@john_my07](https://x.com/john_my07/status/2125940546598293935) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125940546598293935&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+High-quality 2D animated adventure film, expressive hand-drawn characters, beautifully illustrated environments, rich colors, detailed backgrounds, fluid character animation, cinematic lighting, layered parallax, dynamic camera movements, polished an…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125940546598293935)
+
+</details>
+
+<a id="x-2125562735350169860"></a>
+### Runaway Train in a Snowy Village
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125562735350169860&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125562735350169860.jpg" width="260" alt="Runaway Train in a Snowy Village" title="Runaway Train in a Snowy Village"></a>
+
+[@john_my07](https://x.com/john_my07/status/2125562735350169860) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125562735350169860&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create an exactly 30-second, premium-quality 3D animated slapstick comedy featuring four original animal characters in a beautiful snowy mountain village. High-end theatrical animation, expressive faces, detailed fluffy fur, vibrant colours, cinemati…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125562735350169860)
+
+</details>
+
+<a id="x-2125832298574590127"></a>
+### A tiny kitchen crew cooks a giant breakfast
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125832298574590127&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125832298574590127.jpg" width="260" alt="A tiny kitchen crew cooks a giant breakfast" title="A tiny kitchen crew cooks a giant breakfast"></a>
+
+[@RuzainaMeer](https://x.com/RuzainaMeer/status/2125832298574590127) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125832298574590127&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second ultra-realistic cinematic video in 16:9 widescreen, 4K, 24fps, featuring 8–10 tiny human chefs cooking a giant breakfast in a modern real-life kitchen. The tiny chefs should look like realistic miniature humans, not cartoons or toy…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125832298574590127)
+
+</details>
+
+<a id="x-2125574502285529485"></a>
+### A tiny delivery cyclist in a giant city
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125574502285529485&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125574502285529485.jpg" width="260" alt="A tiny delivery cyclist in a giant city" title="A tiny delivery cyclist in a giant city"></a>
+
+[@AIwithSynthia](https://x.com/AIwithSynthia/status/2125574502285529485) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125574502285529485&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a whimsical mixed-reality animation featuring a miniature hand-drawn 2D young woman with long black hair, a pink hoodie, denim shorts, white sneakers, and a tiny red delivery backpack exploring a gigantic photorealistic New York street. She en…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125574502285529485)
+
+</details>
+
+<a id="x-2125869765927596471"></a>
+### A miniature athlete in a giant sports shop
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125869765927596471&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125869765927596471.jpg" width="260" alt="A miniature athlete in a giant sports shop" title="A miniature athlete in a giant sports shop"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2125869765927596471) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125869765927596471&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+STYLE: Photorealistic live-action miniature-person VFX, cinematic macro photography, ultra-shallow depth of field, authentic modern sports equipment store, dynamic handheld camera, dramatic practical lighting, realistic physics, detailed material tex…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125869765927596471)
+
+</details>
+
+<a id="x-2125811678889791810"></a>
+### The unlikely hero of a seaside city
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125811678889791810&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125811678889791810.jpg" width="260" alt="The unlikely hero of a seaside city" title="The unlikely hero of a seaside city"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2125811678889791810) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125811678889791810&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a Pixar-inspired 3D animated comedy short set in a colorful seaside city on a beautiful sunny morning.
+
+A clumsy young delivery boy riding a small bicycle accidentally crashes into a street magician's performance. His delivery bag flies into t…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125811678889791810)
+
+</details>
+
+<a id="x-2125766739430650064"></a>
+### Red Spear Fighter and White Swordsman
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125766739430650064&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125766739430650064.jpg" width="260" alt="Red Spear Fighter and White Swordsman" title="Red Spear Fighter and White Swordsman"></a>
+
+[@liyue_ai](https://x.com/liyue_ai/status/2125766739430650064) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125766739430650064&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+【核心规格与画面风格】
+30秒，16:9横屏，1080P，24fps，顶级国产3D玄幻动画电影画质（虚幻引擎5级渲染质感）。
+精致的国漫写实建模，细腻的皮肤光泽与发丝物理飘动，丝绸、金属甲片与轻纱材质逼真。高饱和度特效光影对比，浓郁的玄幻史诗氛围。动作凌厉流畅、极具力量感与华丽度，严格遵循时间轴节奏、慢动作变速与冲击帧表现。…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125766739430650064)
+
+</details>
+
+<a id="x-2125779677528863023"></a>
+### Night stalls in Bangkok
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125779677528863023&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125779677528863023.jpg" width="260" alt="Night stalls in Bangkok" title="Night stalls in Bangkok"></a>
+
+[@studio_oneroom](https://x.com/studio_oneroom/status/2125779677528863023) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125779677528863023&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+東南アジアの夜の屋台街を舞台にした青年向けアニメ映画の傑作。
+手描きセルアニメ、シャープで精密な線、彩度を抑えたティール＆グレーのカラーグレーディング、深いシャドウ、細かいフィルムグレイン。
+BGMなし、セリフなし、環境音あり。…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125779677528863023)
+
+</details>
+
+<a id="x-2125795267643589086"></a>
+### A knight faces Cerberus on the stone steps
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125795267643589086&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125795267643589086.jpg" width="260" alt="A knight faces Cerberus on the stone steps" title="A knight faces Cerberus on the stone steps"></a>
+
+[@AwajiAqua](https://x.com/AwajiAqua/status/2125795267643589086) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125795267643589086&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Settings: 16:9 / 1080p / 15s / audio on / prompt enhance off
+
+@Image1 defines the location, the Cerberus, the hounds and the art style (not the camera framing). @Image2 defines Leon only.…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125795267643589086)
+
+</details>
+
+<a id="x-2126392321587720222"></a>
+### A Loop Through a Steampunk City
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126392321587720222&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126392321587720222.jpg" width="260" alt="A Loop Through a Steampunk City" title="A Loop Through a Steampunk City"></a>
+
+[@minuitIA](https://x.com/minuitIA/status/2126392321587720222) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126392321587720222&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+30 seconds, 16:9, single continuous shot, designed as a perfect seamless loop. Use <<<image_1>>> as the opening frame and strict visual style reference.
+Create a high-energy premium 2D animated sequence with a hand-painted steampunk aesthetic. Everyt…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2126392321587720222)
+
+</details>
+
+<a id="x-2125933866666037271"></a>
+### Almost missing the flight
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125933866666037271&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125933866666037271.jpg" width="260" alt="Almost missing the flight" title="Almost missing the flight"></a>
+
+[@mehvishs25](https://x.com/mehvishs25/status/2125933866666037271) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125933866666037271&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a fast-paced, cinematic 30-second animated travel adventure following a young woman who nearly misses her flight.
+
+STORY FLOW: She wakes up late to a blaring alarm, scrambles out of bed, gets ready in a hurry, brushes her teeth, fixes her hair…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125933866666037271)
+
+</details>
+
+<a id="x-2126084218660827582"></a>
+### A silver-haired runner in hand-drawn animation
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126084218660827582&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126084218660827582.jpg" width="260" alt="A silver-haired runner in hand-drawn animation" title="A silver-haired runner in hand-drawn animation"></a>
+
+[@yachimat_manga](https://x.com/yachimat_manga/status/2126084218660827582) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126084218660827582&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Keep the exact art style, line art, colours, muted sepia-and-lavender palette and lighting of the start frame; same character, same outfit, same world. Beautiful anime compositing: soft diffusion bloom on the highlights, thin light rays, drifting dus…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2126084218660827582)
+
+</details>
+
+<a id="x-2125650981350428965"></a>
+### The door in the sky
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125650981350428965&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125650981350428965.jpg" width="260" alt="The door in the sky" title="The door in the sky"></a>
+
+[@Naiknelofar788](https://x.com/Naiknelofar788/status/2125650981350428965) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125650981350428965&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a breathtaking 15-second cinematic fantasy short film titled “THE DOOR IN THE SKY”. Aspect ratio16:9, one coherent protagonist and consistent appearance throughout, premium fantasy movie cinematography, photorealistic magical realism, atmosphe…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125650981350428965)
+
+</details>
+
+<a id="x-2125596457604444568"></a>
+### Winged Warriors on a Floating Bridge
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125596457604444568&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125596457604444568.jpg" width="260" alt="Winged Warriors on a Floating Bridge" title="Winged Warriors on a Floating Bridge"></a>
+
+[@Kiber_Alla](https://x.com/Kiber_Alla/status/2125596457604444568) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125596457604444568&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+THE LAST BRIDGE — 30s
+
+REFERENCES:…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125596457604444568)
+
+</details>
+
+<a id="x-2125917531743695064"></a>
+### A quiet cup of noodles in anime
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125917531743695064&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125917531743695064.jpg" width="260" alt="A quiet cup of noodles in anime" title="A quiet cup of noodles in anime"></a>
+
+[@studio_oneroom](https://x.com/studio_oneroom/status/2125917531743695064) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125917531743695064&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+添付の画像の人物がカップラーメンを作る動画 ファーストフレームに添付の画像を使わない
+
+セリフは全て日本語、環境音あり。…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125917531743695064)
+
+</details>
+
+<a id="x-2126975569296499003"></a>
+### Eight Adventurers on the Ice
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126975569296499003&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126975569296499003.jpg" width="260" alt="Eight Adventurers on the Ice" title="Eight Adventurers on the Ice"></a>
+
+[@TanLuAI](https://x.com/TanLuAI/status/2126975569296499003) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126975569296499003&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+将参考视频 {{Mixed 11}} 的几何占位体，按下面的对应关系替换。
+
+【人物与物体对应】…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2126975569296499003)
+
+</details>
+
+<a id="x-2125812181040242977"></a>
+### Cinematic action in a dim corridor
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125812181040242977&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125812181040242977.jpg" width="260" alt="Cinematic action in a dim corridor" title="Cinematic action in a dim corridor"></a>
+
+[@studio_oneroom](https://x.com/studio_oneroom/status/2125812181040242977) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125812181040242977&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+劇場アニメスタイルの高密度アクション。
+色調:緑がかった冷たいティールを基調としたカラーグレーディング。
+彩度と明度は全体的に抑え、純色を排する。…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125812181040242977)
+
+</details>
+
+<a id="x-2125709346759929957"></a>
+### The wooden faerie queen at dawn
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125709346759929957&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125709346759929957.jpg" width="260" alt="The wooden faerie queen at dawn" title="The wooden faerie queen at dawn"></a>
+
+[@maxescu](https://x.com/maxescu/status/2125709346759929957) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125709346759929957&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+[Generation Goal]
+Dawn in an ancient forest glade: the Wooden Faerie Queen kneels beside a glowing seed pod, helps a tiny newborn sapling sprite out into the world, steadies its first wobbling steps, and then guides it to press its feet into the eart…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125709346759929957)
+
+</details>
+
+<a id="x-2126222812625182914"></a>
+### City Chase at Blue Hour
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126222812625182914&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126222812625182914.jpg" width="260" alt="City Chase at Blue Hour" title="City Chase at Blue Hour"></a>
+
+[@TanLuAI](https://x.com/TanLuAI/status/2126222812625182914) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126222812625182914&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+【影片类型与时长】
+制作一支30秒、16:9横屏、真人实拍质感的现代都市追逐短片。
+故事发生在美国东海岸大城市的旧工业街区，时间是日落后的蓝调时刻。天边还留着最后一层微弱暖光，街道与建筑已经进入偏冷的夜色。…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2126222812625182914)
+
+</details>
+
+<a id="x-2126346676583780818"></a>
+### Silent Comedy with Umbrellas and Coffee
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126346676583780818&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126346676583780818.jpg" width="260" alt="Silent Comedy with Umbrellas and Coffee" title="Silent Comedy with Umbrellas and Coffee"></a>
+
+[@Mayz1169](https://x.com/Mayz1169/status/2126346676583780818) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126346676583780818&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A 41-second animated comedy short in a stylized 3D anime style. Expand into highly expressive cinematic animation with deadpan comedic timing and smooth shot continuity.
+
+Maintain exact character consistency throughout all shots — THE GENTLEMAN: an o…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2126346676583780818)
+
+</details>
+
+<a id="x-2125765192294502911"></a>
+### A breakfast table becomes a skatepark
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125765192294502911&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125765192294502911.jpg" width="260" alt="A breakfast table becomes a skatepark" title="A breakfast table becomes a skatepark"></a>
+
+[@Gwsubsa](https://x.com/Gwsubsa/status/2125765192294502911) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125765192294502911&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+SUBJECT
+A miniature hand-drawn 2D skateboard girl with messy black hair, orange oversized shirt, teal shorts, striped socks and a yellow backpack, riding a tiny orange skateboard through a gigantic real-world breakfast table.
+…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125765192294502911)
+
+</details>
+
+<a id="x-2127611809943450073"></a>
+### Eighties OVA style anime action sequence
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127611809943450073&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127611809943450073.jpg" width="260" alt="Eighties OVA style anime action sequence" title="Eighties OVA style anime action sequence"></a>
+
+[@Iancu_ai](https://x.com/Iancu_ai/status/2127611809943450073) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127611809943450073&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+MAGI-2, 30s, 1080p, 16:9, audio on, prompt enhance off. 3 refs: image 1 = pilot sheet, image 2 = enemy sheet, image 3 = location.
+
+STYLE FIRST: a late-1980s Japanese sci-fi OVA, hand-drawn cel animation. Crisp black ink outlines, flat cel color with …
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2127611809943450073)
+
+</details>
+
+<a id="x-2125701889702457524"></a>
+### A day in the life of two cartoon pets
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125701889702457524&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125701889702457524.jpg" width="260" alt="A day in the life of two cartoon pets" title="A day in the life of two cartoon pets"></a>
+
+[@Dheepanratnam](https://x.com/Dheepanratnam/status/2125701889702457524) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125701889702457524&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+30-second 3D animated slice-of-life comedy, 16:9, one pass with natural shot changes and exactly one match cut at 14s. Only Maya and Pip appear. No on-screen text, subtitles, captions, labels, logos or watermarks.
+
+STYLE (every frame): premium featur…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125701889702457524)
+
+</details>
+
+<a id="x-2125915609288335391"></a>
+### A yak becomes a clock hand
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125915609288335391&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125915609288335391.jpg" width="260" alt="A yak becomes a clock hand" title="A yak becomes a clock hand"></a>
+
+[@sebatheepan](https://x.com/sebatheepan/status/2125915609288335391) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125915609288335391&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+# global_caption
+
+core_caption:一段时长30秒、皮克斯与照明娱乐风格的3D动画喜剧冒险视频，由4个镜头组成：珊瑚粉冲天冠翠绿眼橙嘴的高瘦白鹦鹉、弯象牙角刘海遮眼的庞大蓬松炭蓝牦牛、金橙大凸眼黄背脊卷尾的胖绿松石变色龙与蓝宝石大眼柔和肉桂尖刺的迷你奶白小刺猬，在阳光透洒的巨型卡通蒸汽朋克黄铜钟楼内引发齿轮缠绕闹剧，从拉下亮红操纵杆与巨型指针勾角升空演变为倒挂卷尾戏耍螺母，最终由小刺猬滚轨撞响金锣将全员弹落天鹅绒软垫收尾。…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125915609288335391)
+
+</details>
+
+<a id="x-2125658296052813844"></a>
+### Five art styles in one continuous take
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125658296052813844&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125658296052813844.jpg" width="260" alt="Five art styles in one continuous take" title="Five art styles in one continuous take"></a>
+
+[@Dheepanratnam](https://x.com/Dheepanratnam/status/2125658296052813844) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125658296052813844&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+One continuous 30-second take, no cuts. The camera glides forward at a steady, unhurried pace behind a small red paper kite drifting on the wind, keeping it in the upper third of frame. The world around the kite transforms seamlessly every six second…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125658296052813844)
+
+</details>
+
+<a id="x-2125723926001225871"></a>
+### Purple thunder on the battlefield
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125723926001225871&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125723926001225871.jpg" width="260" alt="Purple thunder on the battlefield" title="Purple thunder on the battlefield"></a>
+
+[@Gwsubsa](https://x.com/Gwsubsa/status/2125723926001225871) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125723926001225871&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+DURATION: Exactly 15 seconds
+FORMAT: 16:9, 4K, 60fps
+GENRE: Action blockbuster…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125723926001225871)
+
+</details>
+
+<a id="x-2125789673348034738"></a>
+### An anime showdown over the last dinner roll
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125789673348034738&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125789673348034738.jpg" width="260" alt="An anime showdown over the last dinner roll" title="An anime showdown over the last dinner roll"></a>
+
+[@airina_xyz](https://x.com/airina_xyz/status/2125789673348034738) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125789673348034738&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Style: High-energy hand-drawn action anime
+20-second spectacular hand-drawn anime comedy. Two adult siblings, a woman with short black hair wearing a burgundy sweater and a man with messy brown hair wearing a green sweater, notice the final golden di…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125789673348034738)
+
+</details>
+
+<a id="x-2125923182934639071"></a>
+### A city escape and a superhero reveal
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125923182934639071&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125923182934639071.jpg" width="260" alt="A city escape and a superhero reveal" title="A city escape and a superhero reveal"></a>
+
+[@Gwsubsa](https://x.com/Gwsubsa/status/2125923182934639071) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125923182934639071&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 15-second ultra-cinematic superhero action sequence in widescreen 16:9, featuring exclusively the person from the uploaded reference photo. Preserve the person's facial identity, facial structure, and recognizable appearance consistently thr…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125923182934639071)
+
+</details>
+
+<a id="x-2125726369917350176"></a>
+### A schoolgirl&#x27;s telekinetic outburst
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125726369917350176&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125726369917350176.jpg" width="260" alt="A schoolgirl&#x27;s telekinetic outburst" title="A schoolgirl&#x27;s telekinetic outburst"></a>
+
+[@Gwsubsa](https://x.com/Gwsubsa/status/2125726369917350176) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125726369917350176&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+In a telekinetic action scene, a South Korean high school girl in a white short-sleeved shirt and gray pleated skirt stands calmly in the middle of a corridor. She is being attacked from both sides; some attackers, wearing brown school uniform jacket…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125726369917350176)
+
+</details>
+
+<a id="x-2125765023653843175"></a>
+### Skyfall Protocol in ten timed shots
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125765023653843175&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125765023653843175.jpg" width="260" alt="Skyfall Protocol in ten timed shots" title="Skyfall Protocol in ten timed shots"></a>
+
+[@MaAyyoub](https://x.com/MaAyyoub/status/2125765023653843175) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125765023653843175&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+# global_caption
+
+core_caption:一段30秒、由10个镜头组成的电影级真人实拍科幻动作段落：一台红眼刃臂的黑曜石螳螂机甲从暴风云中坠落到雨夜霓虹城市的高架公路上，一架黑色战斗机在空中变形为炮铜色骑士机甲，两者挥刃对决，直到骑士将螳螂斩倒，情绪从震惊走向胜利。…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125765023653843175)
+
+</details>
+
+<a id="x-2125861476082516224"></a>
+### A chameleon chase at the floating market
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125861476082516224&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125861476082516224.jpg" width="260" alt="A chameleon chase at the floating market" title="A chameleon chase at the floating market"></a>
+
+[@sebatheepan](https://x.com/sebatheepan/status/2125861476082516224) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125861476082516224&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+# global_caption
+
+core_caption:一段时长30秒、皮克斯与照明娱乐风格的3D动画喜剧冒险视频，由4个镜头组成：金橙大凸眼黄背脊卷尾的胖绿松石变色龙、蓝宝石大眼柔和肉桂尖刺的迷你奶白小刺猬、弯象牙角刘海遮眼的庞大蓬松炭蓝牦牛与珊瑚粉冲天冠翠绿眼橙嘴的高瘦白鹦鹉，在明媚东南亚水上汤面集市运河中引发爆笑连环追逐，从顽皮弹舌误勾与倒滑竹筐滑水演变为轻巧柳条篮连跳，最终在巨型条纹集市大伞下欢快溅水收尾。…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125861476082516224)
+
+</details>
+
+<a id="x-2125964179052036488"></a>
+### An encounter at the Colosseum
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125964179052036488&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125964179052036488.jpg" width="260" alt="An encounter at the Colosseum" title="An encounter at the Colosseum"></a>
+
+[@MinaminAiXX](https://x.com/MinaminAiXX/status/2125964179052036488) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125964179052036488&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+【尺・ルック】
+15秒、16:9、4K、24fps、180°シャッター。35mmアナモフィックの実写神話映画。低い夕陽、石灰色の粉塵、青銅の鈍い反射。斜光でコロッセオのアーチの奥行きと巨牛の石肌を立てる。
+【人物・怪獣・位置】…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125964179052036488)
+
+</details>
+
+<a id="x-2125984923337318903"></a>
+### Demon Transformation in the Ashes
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125984923337318903&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125984923337318903.jpg" width="260" alt="Demon Transformation in the Ashes" title="Demon Transformation in the Ashes"></a>
+
+[@Refiner_Studio](https://x.com/Refiner_Studio/status/2125984923337318903) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125984923337318903&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+16:9 widescreen, stylized 3D cinematic animation, dark high-contrast lighting.
+
+Scene: A single tall, lean, hyper-muscular demon-deity stands center-frame in a dark ash-filled void, occupying the central third of the frame, with clean empty dark spac…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125984923337318903)
+
+</details>
+
+<a id="x-2125766975502848337"></a>
+### The gears inside a countryside castle
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125766975502848337&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125766975502848337.jpg" width="260" alt="The gears inside a countryside castle" title="The gears inside a countryside castle"></a>
+
+[@deebeeeff](https://x.com/deebeeeff/status/2125766975502848337) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125766975502848337&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Use image 1 (the storyboard) for framing and shot order, reading left to right, top to bottom. Use image 2 (the castle) for the architecture, countryside, and photorealistic look. The castle stands alone above farmland and woodland.
+0:00–0:02.5
+Wide …
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125766975502848337)
+
+</details>
+
+<a id="x-2125861404179882197"></a>
+### One dinner table in eight settings
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125861404179882197&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125861404179882197.jpg" width="260" alt="One dinner table in eight settings" title="One dinner table in eight settings"></a>
+
+[@airina_xyz](https://x.com/airina_xyz/status/2125861404179882197) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125861404179882197&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Style: Surreal architectural cinematography
+20-second cinematic visual experiment centered on a beautifully arranged Thanksgiving dinner table with a rust-colored linen tablecloth, ceramic dishes, pumpkins and autumn flowers. The table remains visual…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125861404179882197)
+
+</details>
+
+<a id="x-2125940110990729652"></a>
+### The miniature lighthouse keeper
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125940110990729652&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125940110990729652.jpg" width="260" alt="The miniature lighthouse keeper" title="The miniature lighthouse keeper"></a>
+
+[@Gwsubsa](https://x.com/Gwsubsa/status/2125940110990729652) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125940110990729652&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+THE LIGHTHOUSE KEEPER — THE LIGHT OF HOPE
+Create a 20-second ultra-photorealistic cinematic miniature diorama film in 16:9 widescreen landscape, 4K cinematic detail, handcrafted physical model aesthetic, macro photography, tilt-shift lens, realistic …
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125940110990729652)
+
+</details>
+
+<a id="x-2125963692999328074"></a>
+### A giant black bird on the observation deck
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125963692999328074&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125963692999328074.jpg" width="260" alt="A giant black bird on the observation deck" title="A giant black bird on the observation deck"></a>
+
+[@MinaminAiXX](https://x.com/MinaminAiXX/status/2125963692999328074) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125963692999328074&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+【尺・ルック】
+15秒、16:9、4K、24fps、172.8°シャッター。35mmアナモフィック。嵐の青黒、雨に濡れた展望台、眼下の暖色の街灯。稲妻を逆光に使い、羽軸と翼端のしなりを一瞬だけ見せる。
+【人物・怪獣・位置】…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125963692999328074)
+
+</details>
+
+<a id="x-2125737839417872491"></a>
+### Wind and sunlight in hand-drawn animation
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125737839417872491&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125737839417872491.jpg" width="260" alt="Wind and sunlight in hand-drawn animation" title="Wind and sunlight in hand-drawn animation"></a>
+
+[@airina_xyz](https://x.com/airina_xyz/status/2125737839417872491) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125737839417872491&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Exquisitely detailed hand-drawn anime with traditional painted backgrounds, delicate linework, golden autumn colors and subtle character animation. An original young adult woman with short black hair, a mustard-yellow coat and a red scarf travels on …
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125737839417872491)
+
+</details>
+
+<a id="x-2125821529187569964"></a>
+### The woodcutter and the breathing hillside
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125821529187569964&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125821529187569964.jpg" width="260" alt="The woodcutter and the breathing hillside" title="The woodcutter and the breathing hillside"></a>
+
+[@HarrysKomi](https://x.com/HarrysKomi/status/2125821529187569964) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125821529187569964&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+7 shots. Total 25 seconds — shot 1 0.0–3.0s, shot 2 3.0–7.0s, shot 3 7.0–11.0s, shot 4 11.0–15.5s, shot 5 15.5–19.0s, shot 6 19.0–22.5s, shot 7 22.5–25.0s. Hard cuts, no dissolves. Slow motion only on 0.3–2.2s and 12.0–14.5s; everything else real-tim…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125821529187569964)
+
+</details>
+
+<a id="x-2125801504145895651"></a>
+### A galaxy in the cranberry sauce
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125801504145895651&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125801504145895651.jpg" width="260" alt="A galaxy in the cranberry sauce" title="A galaxy in the cranberry sauce"></a>
+
+[@airina_xyz](https://x.com/airina_xyz/status/2125801504145895651) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125801504145895651&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+20-second visually hypnotic experimental Thanksgiving food film. Fresh cranberries, ruby-red cranberry sauce and delicate golden orange zest transform into an imaginative astronomical landscape through elegant macro match cuts. Deep burgundy studio b…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125801504145895651)
+
+</details>
+
+<a id="x-2125811634476306885"></a>
+### Animated Street Through a Screen Tunnel
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125811634476306885&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125811634476306885.jpg" width="260" alt="Animated Street Through a Screen Tunnel" title="Animated Street Through a Screen Tunnel"></a>
+
+[@magiai_hq](https://x.com/magiai_hq/status/2125811634476306885) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125811634476306885&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Overall Requirements
+Create an 18-second, 16:9, 1080p anime-style city video, using the uploaded original as the motion reference for the first half's screen assembly and turn-forward push.
+…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125811634476306885)
+
+</details>
+
+<a id="x-2125893108101685511"></a>
+### The dream after Thanksgiving dinner
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125893108101685511&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125893108101685511.jpg" width="260" alt="The dream after Thanksgiving dinner" title="The dream after Thanksgiving dinner"></a>
+
+[@airina_xyz](https://x.com/airina_xyz/status/2125893108101685511) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125893108101685511&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+20-second humorous cinematic fantasy following an original middle-aged man with curly brown hair, round glasses and an orange knitted sweater experiencing an overwhelming wave of sleepiness after Thanksgiving dinner. Begin with naturalistic live-acti…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125893108101685511)
+
+</details>
+
+<a id="x-2125966848416182444"></a>
+### Christmas beneath the ocean
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125966848416182444&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125966848416182444.jpg" width="260" alt="Christmas beneath the ocean" title="Christmas beneath the ocean"></a>
+
+[@airina_xyz](https://x.com/airina_xyz/status/2125966848416182444) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125966848416182444&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+20-second breathtaking underwater Christmas fantasy. An original small lavender octopus with expressive golden eyes decorates a naturally tree-shaped coral formation using colorful seashells and bioluminescent marine organisms. Deep turquoise ocean, …
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125966848416182444)
+
+</details>
+
+<a id="x-2125877405252305050"></a>
+### Two streaks of light in a bamboo forest
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125877405252305050&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125877405252305050.jpg" width="260" alt="Two streaks of light in a bamboo forest" title="Two streaks of light in a bamboo forest"></a>
+
+[@HarrysKomi](https://x.com/HarrysKomi/status/2125877405252305050) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125877405252305050&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+SCENE CONTEXT: Old-school wuxia speedster duel in a mountain bamboo forest, late sun. Both are speedsters of equal speed; the swordswoman wins. 25s, hard cuts, real-time except two slow-world accents.
+
+CHARACTERS: HER — lean wandering swordswoman, su…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125877405252305050)
+
+</details>
+
+<a id="x-2125983559962042580"></a>
+### A transformation at the cliff edge
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125983559962042580&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125983559962042580.jpg" width="260" alt="A transformation at the cliff edge" title="A transformation at the cliff edge"></a>
+
+[@Refiner_Studio](https://x.com/Refiner_Studio/status/2125983559962042580) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125983559962042580&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Duration: 30 seconds. Vertical 9:16, one continuous live-action take, no cuts.
+
+Audio:  <strong cold wind gusting over a cliff edge, heavy fabric flapping, distant ocean surf far below>, <from 9s: a soft metallic shimmer and faint crackling embers ri…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125983559962042580)
+
+</details>
+
+<a id="x-2125998492200194281"></a>
+### A pink basketball rolls through Hong Kong
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125998492200194281&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125998492200194281.jpg" width="260" alt="A pink basketball rolls through Hong Kong" title="A pink basketball rolls through Hong Kong"></a>
+
+[@samiphere](https://x.com/samiphere/status/2125998492200194281) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125998492200194281&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second, 16:9 cinematic 3D plush comedy in one uninterrupted take. A single camera begins on Ray Ray's face, curves behind him, then follows the same pastel-pink basketball through a physically connected miniature Hong Kong to the Choi Hun…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125998492200194281)
+
+</details>
+
+<a id="x-2125608844764262805"></a>
+### A cartoon frog&#x27;s chain reaction
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125608844764262805&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125608844764262805.jpg" width="260" alt="A cartoon frog&#x27;s chain reaction" title="A cartoon frog&#x27;s chain reaction"></a>
+
+[@AskChief_Leo](https://x.com/AskChief_Leo/status/2125608844764262805) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125608844764262805&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+CHARACTER LOCK Style: premium 3D animated comedy film, Pixar/Illumination quality, glossy soft-light render, rich saturated colours, sunny wetland valley with tall green reeds and brown cattails, crisp blue sky with fluffy clouds, 16:9, cinematic 24f…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125608844764262805)
+
+</details>
+
+<a id="x-2125834975354445978"></a>
+### A miniature Thanksgiving pie factory
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125834975354445978&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125834975354445978.jpg" width="260" alt="A miniature Thanksgiving pie factory" title="A miniature Thanksgiving pie factory"></a>
+
+[@airina_xyz](https://x.com/airina_xyz/status/2125834975354445978) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125834975354445978&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Style: Handmade miniature mechanical animation
+20-second whimsical stop-motion film inside a miniature autumn bakery staffed by tiny original wooden mechanical bakers. Intricate brass mechanisms, visible gears, wooden conveyor belts, handmade felt ap…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125834975354445978)
+
+</details>
+
+<a id="ads-fashion"></a>
+## 광고와 패션
+
+<a id="x-2125795679201304780"></a>
+### The city bows down for a Parisian coffee
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125795679201304780&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125795679201304780.jpg" width="260" alt="The city bows down for a Parisian coffee" title="The city bows down for a Parisian coffee"></a>
+
+[@Ciri_ai](https://x.com/Ciri_ai/status/2125795679201304780) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125795679201304780&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+THE GENTLEWOMAN 02 — THE ART OF NOT CARING. CLIP 2: THE CITY BOWS DOWN. Create the second 15-second cinematic deadpan physical-comedy sequence in the same rainy Paris morning, visually continuous with clip 1. Use the character-sheet image as the stri…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2125795679201304780)
+
+</details>
+
+<a id="x-2125445425520083116"></a>
+### An ASICS running shoe in a creator&#x27;s hands
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125445425520083116&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125445425520083116.jpg" width="260" alt="An ASICS running shoe in a creator&#x27;s hands" title="An ASICS running shoe in a creator&#x27;s hands"></a>
+
+[@Sheldon056](https://x.com/Sheldon056/status/2125445425520083116) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125445425520083116&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a polished, highly realistic 30-second UGC-style advertisement for ASICS Gel Nimbus running shoes.
+
+A young, attractive woman named Maya is the presenter. She should look and sound like a real lifestyle content creator recording a genuine prod…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2125445425520083116)
+
+</details>
+
+<a id="x-2125853960187888050"></a>
+### A master chef&#x27;s food commercial
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125853960187888050&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125853960187888050.jpg" width="260" alt="A master chef&#x27;s food commercial" title="A master chef&#x27;s food commercial"></a>
+
+[@ChillaiKalan__](https://x.com/ChillaiKalan__/status/2125853960187888050) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125853960187888050&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 15-second premium cinematic food commercial featuring an experienced Japanese master chef preparing an extraordinary fine-dining dish. The chef wears a perfectly clean white uniform and a dark apron.
+SHOT 01 | 0–3s: Extreme macro shot of a r…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2125853960187888050)
+
+</details>
+
+<a id="x-2125821453266546701"></a>
+### Inside a chibi Coca-Cola factory
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125821453266546701&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125821453266546701.jpg" width="260" alt="Inside a chibi Coca-Cola factory" title="Inside a chibi Coca-Cola factory"></a>
+
+[@AIwithSynthia](https://x.com/AIwithSynthia/status/2125821453266546701) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125821453266546701&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a heartwarming, ultra-cute 3D chibi animated commercial inside a massive, magical soft drink factory operated entirely by tiny chibi workers. The factory is bright, spotless, colorful, and beautifully organized, featuring enormous stainless-st…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2125821453266546701)
+
+</details>
+
+<a id="x-2127795019645915586"></a>
+### Fashion brand creative director arrives at Armani Hotel Milano
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127795019645915586&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127795019645915586.jpg" width="260" alt="Fashion brand creative director arrives at Armani Hotel Milano" title="Fashion brand creative director arrives at Armani Hotel Milano"></a>
+
+[@PrometheanAIX](https://x.com/PrometheanAIX/status/2127795019645915586) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127795019645915586&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Milan — The Next Collection
+
+Model: MAGI-2 | Higgsfield…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2127795019645915586)
+
+</details>
+
+<a id="x-2126727124916584781"></a>
+### A live-action car commercial in the desert
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126727124916584781&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126727124916584781.jpg" width="260" alt="A live-action car commercial in the desert" title="A live-action car commercial in the desert"></a>
+
+[@shikoba_86](https://x.com/shikoba_86/status/2126727124916584781) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126727124916584781&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+15 seconds. Live-action car commercial, shot on 35mm film, desaturated, natural grain, not over-graded. Fast edit, hard cuts every 1–2 seconds. A sand-coloured pickup truck in the desert at sunset. Quick cuts: a boot slamming the accelerator; the rea…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2126727124916584781)
+
+</details>
+
+<a id="x-2125847082108121454"></a>
+### Thanksgiving dinner on the runway
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125847082108121454&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125847082108121454.jpg" width="260" alt="Thanksgiving dinner on the runway" title="Thanksgiving dinner on the runway"></a>
+
+[@airina_xyz](https://x.com/airina_xyz/status/2125847082108121454) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125847082108121454&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+20-second humorous luxury fashion film featuring three original adult models wearing spectacular sculptural outfits inspired by Thanksgiving foods. All outfits are modest, fully covering and made from realistic artistic textiles rather than actual fo…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2125847082108121454)
+
+</details>
+
+<a id="x-2125811630210777235"></a>
+### Matching a race car and driver across shots
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125811630210777235&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125811630210777235.jpg" width="260" alt="Matching a race car and driver across shots" title="Matching a race car and driver across shots"></a>
+
+[@magiai_hq](https://x.com/magiai_hq/status/2125811630210777235) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125811630210777235&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Subject "race car":
+Use Image 1 directly; strictly preserve its ivory white, vermilion red, and deep purple livery, mechanical suspension, brake discs, bronze calipers, center-lock wheels, cooling vents, and carbon-fiber front/rear wings and diffuser…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2125811630210777235)
+
+</details>
+
+<a id="dialogue-comedy"></a>
+## 대화와 코미디
+
+<a id="x-2126310681766994319"></a>
+### Time Freezes in a Japanese Alley
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126310681766994319&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126310681766994319.jpg" width="260" alt="Time Freezes in a Japanese Alley" title="Time Freezes in a Japanese Alley"></a>
+
+[@johnAGI168](https://x.com/johnAGI168/status/2126310681766994319) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126310681766994319&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+SEEDANCE 2.5 / 日式街拍时间静止喜剧反转（精准运镜版）导演提示词
+Duration：25秒
+Aspect ratio：16:9横屏…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2126310681766994319)
+
+</details>
+
+<a id="x-2125909905882415605"></a>
+### Three brothers meet a drunken master
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125909905882415605&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125909905882415605.jpg" width="260" alt="Three brothers meet a drunken master" title="Three brothers meet a drunken master"></a>
+
+[@abulu8](https://x.com/abulu8/status/2125909905882415605) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125909905882415605&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+【全局前置设定：画质与质感】
+
+1970 年代香港武侠电影质感。Techniscope 2.35:1 宽银幕，褪色偏暖的 Eastmancolor 胶片色调，厚重的胶片颗粒，轻微的片门抖动与画面边缘暗角，偶尔出现细小的划痕与灰尘斑点。…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2125909905882415605)
+
+</details>
+
+<a id="x-2125945816229859418"></a>
+### A day in London
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125945816229859418&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125945816229859418.jpg" width="260" alt="A day in London" title="A day in London"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2125945816229859418) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125945816229859418&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create one 30-second ultra-photorealistic live-action British comedy short in 16:9 landscape, 60 fps. a stylish young woman spending an ordinary rainy day exploring central London. She is enjoying her coffee, admiring the city and casually going abou…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2125945816229859418)
+
+</details>
+
+<a id="x-2125929153639936164"></a>
+### A marriage proposal at the market
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125929153639936164&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125929153639936164.jpg" width="260" alt="A marriage proposal at the market" title="A marriage proposal at the market"></a>
+
+[@abulu8](https://x.com/abulu8/status/2125929153639936164) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125929153639936164&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+【全局前置设定：画质与质感】
+
+1970 年代香港武侠电影中的生活喜剧段落质感。Techniscope 2.35:1 宽银幕，褪色偏暖的 Eastmancolor 胶片色调，厚重的胶片颗粒，轻微的片门抖动与边缘暗角。…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2125929153639936164)
+
+</details>
+
+<a id="x-2125480417847353448"></a>
+### Two coffees and a folded boarding pass
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125480417847353448&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125480417847353448.jpg" width="260" alt="Two coffees and a folded boarding pass" title="Two coffees and a folded boarding pass"></a>
+
+[@johnAGI168](https://x.com/johnAGI168/status/2125480417847353448) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125480417847353448&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Duration: 20秒
+Aspect ratio: 16:9
+Reference: 程远＝一名三十二岁上下的东亚男性，短黑发微乱，穿深灰羊毛大衣配黑色高领毛衣；林夏＝一名三十岁上下的东亚女性，低马尾，穿米白风衣；全片两人面部、发型、体型与穿着完全一致。…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2125480417847353448)
+
+</details>
+
+<a id="x-2125863211102802157"></a>
+### In a hurry from bedroom to taxi
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125863211102802157&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125863211102802157.jpg" width="260" alt="In a hurry from bedroom to taxi" title="In a hurry from bedroom to taxi"></a>
+
+[@AIwithSynthia](https://x.com/AIwithSynthia/status/2125863211102802157) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125863211102802157&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+ENVIRONMENT: Bedroom → bathroom → kitchen → apartment hallway → street → taxi → airport entrance → check-in counter → security check → departure lounge → boarding gate → jet bridge → airplane cabin → airplane window → hotel lobby → hotel room at nigh…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2125863211102802157)
+
+</details>
+
+<a id="x-2125873134322733507"></a>
+### A routine stop through a body camera
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125873134322733507&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125873134322733507.jpg" width="260" alt="A routine stop through a body camera" title="A routine stop through a body camera"></a>
+
+[@weiinberg](https://x.com/weiinberg/status/2125873134322733507) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125873134322733507&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+16:9, 12 seconds, chest-mounted bodycam, wide fisheye lens with edge distortion, slightly overexposed highlights, compression artifacts, timestamp overlay in the corner reading 23:14:08. Setting: a dark suburban street at night, one flickering street…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2125873134322733507)
+
+</details>
+
+<a id="x-2126620061158834414"></a>
+### Monologue in a Therapist’s Office
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126620061158834414&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126620061158834414.jpg" width="260" alt="Monologue in a Therapist’s Office" title="Monologue in a Therapist’s Office"></a>
+
+[@gillesguerraz](https://x.com/gillesguerraz/status/2126620061158834414) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126620061158834414&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Static close-up, locked-off camera, shallow depth of field. Quiet therapist's office, soft window light. One continuous take, no cuts.
+
+0–4s: He stares at the floor, exhausted, long breath out. Quiet, flat, worn out: "I can't do this anymore."…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2126620061158834414)
+
+</details>
+
+<a id="x-2126886188158271932"></a>
+### Desktop Girl Throws the Cursor Away
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126886188158271932&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126886188158271932.jpg" width="260" alt="Desktop Girl Throws the Cursor Away" title="Desktop Girl Throws the Cursor Away"></a>
+
+[@zhouluobo](https://x.com/zhouluobo/status/2126886188158271932) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126886188158271932&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+生成一段约15秒的横屏真人质感趣味视频，16:9，融合真人实拍、电脑桌面交互、轻喜剧表演与打破第四面墙的视觉效果。
+
+【核心剧情】…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2126886188158271932)
+
+</details>
+
+<a id="x-2125940739293216834"></a>
+### Two Women by the Song-Era Canal
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125940739293216834&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125940739293216834.jpg" width="260" alt="Two Women by the Song-Era Canal" title="Two Women by the Song-Era Canal"></a>
+
+[@PixelAigc](https://x.com/PixelAigc/status/2125940739293216834) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125940739293216834&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+总基调：宋式美学，低饱和青灰、月白、浅赭、茶褐、荷青、柳绿，大量留白构图，温润含蓄。场景连贯：荷塘柳岸、汴河画舫、清明上河图风格汴河市井，连片荷叶荷花、垂柳垂拂，拱桥、酒肆、茶幡、摊贩、行舟、往来行人，繁华但不喧嚣。两位宋代女子形象全程统一，服饰素雅、淡妆，气质松弛从容，对话简短克制，是好友随性闲游。镜头包含航拍、俯拍、环绕、快速横移、镜头对切，快慢节奏搭配，意境清雅，无字幕无水印，口型对齐。 人物： 女子 A：月白襦裙，低梳垂鬟，素玉簪，沉静温婉 女子 B：浅青褙子，素雅发髻，细银钗，灵动松弛…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2125940739293216834)
+
+</details>
+
+<a id="x-2125578530272821680"></a>
+### An autumn confession in a Korean romance
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125578530272821680&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125578530272821680.jpg" width="260" alt="An autumn confession in a Korean romance" title="An autumn confession in a Korean romance"></a>
+
+[@johnAGI168](https://x.com/johnAGI168/status/2125578530272821680) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125578530272821680&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Duration：15秒
+Aspect ratio：16:9横屏
+Overall style：高质感韩式浪漫电影实拍，35mm 胶片质感，暖金色午后秋阳自然逆侧光（约 5200K），通透浅景深与柔美散景，真实皮肤肌理、清澈眼神高光与随微风轻扬的发丝；情绪张力饱满，女主明媚灿烂如阳光炸开，男主被直球击中瞬间失神，形成极致浪漫反差；每个镜头开场人物已在呼吸与动作中，严禁静止发呆开场，严禁任何字幕、花字和水印。…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2125578530272821680)
+
+</details>
+
+<a id="x-2125623155960017230"></a>
+### A French chef in a cramped kitchen
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125623155960017230&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125623155960017230.jpg" width="260" alt="A French chef in a cramped kitchen" title="A French chef in a cramped kitchen"></a>
+
+[@maxescu](https://x.com/maxescu/status/2125623155960017230) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125623155960017230&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+[Generation Goal]
+In a cramped restaurant kitchen a tyrannical French chef whisper-directs a terrified junior cook carrying a towering souffle from oven to pass: it survives a squeaking clog, a falling copper lid and a bellowing waiter, then sinks at…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2125623155960017230)
+
+</details>
+
+<a id="x-2127589292276895886"></a>
+### A puppy playing in the first snow
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127589292276895886&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127589292276895886.jpg" width="260" alt="A puppy playing in the first snow" title="A puppy playing in the first snow"></a>
+
+[@Kiber_Alla](https://x.com/Kiber_Alla/status/2127589292276895886) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127589292276895886&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+# global_caption
+
+core_caption:一段18秒的冬季萌宠喜剧短片，共五个镜头：在阳光明媚的雪后后院，戴红色项圈的黑色拉布拉多幼犬第一次见到雪，它小心翼翼地闻雪，打了个喷嚏，试探着用爪子拍雪，然后全速冲刺，一头扎进一个大雪堆，最后从雪堆里钻出来，全身沾满白雪，开心地喘着气，情绪从好奇的犹豫转为纯粹的狂喜。…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2127589292276895886)
+
+</details>
+
+<a id="x-2127559539738415615"></a>
+### Turning white shirts pink and asking for dinner
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127559539738415615&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127559539738415615.jpg" width="260" alt="Turning white shirts pink and asking for dinner" title="Turning white shirts pink and asking for dinner"></a>
+
+[@Kiber_Alla](https://x.com/Kiber_Alla/status/2127559539738415615) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127559539738415615&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+# global_caption
+
+core_caption:一段30秒的1990年代浪漫喜剧场景，共六个镜头：在1994年夜晚城市里一间小洗衣店，一排洗衣机和一张折叠台中，穿褪色牛仔夹克、深棕色短发的男人从洗衣机里取出自己的白衬衫，发现它们被穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人的红色短裤染成了粉色，并把这次意外变成了和她的一次晚餐约会，情绪从沮丧转为俏皮的调情。…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2127559539738415615)
+
+</details>
+
+<a id="x-2125722448368951719"></a>
+### Two chess players and a familiar trap
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125722448368951719&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125722448368951719.jpg" width="260" alt="Two chess players and a familiar trap" title="Two chess players and a familiar trap"></a>
+
+[@HelmyPad](https://x.com/HelmyPad/status/2125722448368951719) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125722448368951719&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Two elderly friends play chess on a stone table in a sunny park. One moves a knight with a confident tap. The other looks up and says, "You always do that." The first smiles and replies, "And you always fall for it." Leaves move in the background. Na…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2125722448368951719)
+
+</details>
+
+<a id="x-2125756210079318458"></a>
+### Grandma guards her secret recipe
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125756210079318458&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125756210079318458.jpg" width="260" alt="Grandma guards her secret recipe" title="Grandma guards her secret recipe"></a>
+
+[@airina_xyz](https://x.com/airina_xyz/status/2125756210079318458) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125756210079318458&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+20-second cinematic espionage comedy. An original elderly grandmother with silver hair, oversized spectacles and a burgundy cardigan treats her secret Thanksgiving stuffing recipe as a highly classified document. Cozy vintage kitchen, dramatic shadow…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2125756210079318458)
+
+</details>
+
+<a id="x-2125792550623834185"></a>
+### A late-night conversation at home
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125792550623834185&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125792550623834185.jpg" width="260" alt="A late-night conversation at home" title="A late-night conversation at home"></a>
+
+[@prjcthrzn_](https://x.com/prjcthrzn_/status/2125792550623834185) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125792550623834185&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A 30-second emotional domestic drama. Late at night, a run-down, cramped living room in a small American house during heavy rain. A torn, ripped old sofa with stuffing coming out, a small coffee table covered with empty liquor bottles, laundry and tr…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2125792550623834185)
+
+</details>
+
+<a id="x-2125878259632234612"></a>
+### The Thanksgiving interrogation
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125878259632234612&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125878259632234612.jpg" width="260" alt="The Thanksgiving interrogation" title="The Thanksgiving interrogation"></a>
+
+[@airina_xyz](https://x.com/airina_xyz/status/2125878259632234612) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125878259632234612&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Style: Vintage hand-drawn editorial caricature
+20-second fast-paced animated comedy with intricate pen-and-ink cross-hatching, colored-pencil shading, warm watercolor washes and exaggerated vintage caricature proportions. An awkward young adult man w…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2125878259632234612)
+
+</details>
+
+<a id="x-2125907956541849634"></a>
+### Thanksgiving dinner with sports commentary
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125907956541849634&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125907956541849634.jpg" width="260" alt="Thanksgiving dinner with sports commentary" title="Thanksgiving dinner with sports commentary"></a>
+
+[@airina_xyz](https://x.com/airina_xyz/status/2125907956541849634) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125907956541849634&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+20-second absurdist Thanksgiving comedy filmed like a professional live sports broadcast. An original enthusiastic sports commentator wearing a navy blazer and a large headset provides dramatic commentary on an ordinary family passing dishes around t…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2125907956541849634)
+
+</details>
+
+<a id="x-2125923057130975656"></a>
+### A disaster movie on a dinner plate
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125923057130975656&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125923057130975656.jpg" width="260" alt="A disaster movie on a dinner plate" title="A disaster movie on a dinner plate"></a>
+
+[@airina_xyz](https://x.com/airina_xyz/status/2125923057130975656) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125923057130975656&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+No music. 20-second spectacular comedic disaster movie set entirely on a Thanksgiving dinner plate. An enormous mountain of mashed potatoes resembles a volcanic landscape, surrounded by roasted vegetables and tiny original miniature explorer figures.…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2125923057130975656)
+
+</details>
+
+<a id="x-2125937907236258036"></a>
+### The turkey negotiates at Thanksgiving
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125937907236258036&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125937907236258036.jpg" width="260" alt="The turkey negotiates at Thanksgiving" title="The turkey negotiates at Thanksgiving"></a>
+
+[@airina_xyz](https://x.com/airina_xyz/status/2125937907236258036) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125937907236258036&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+20-second cinematic comedy inside a cozy American farmhouse kitchen decorated with autumn leaves, pumpkins and harvest garlands. An exhausted middle-aged woman wearing a mustard-yellow apron discovers a large, extremely confident living turkey sittin…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2125937907236258036)
+
+</details>
+
+<a id="x-2125723008610492900"></a>
+### A waiter serves dinner in zero gravity
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125723008610492900&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125723008610492900.jpg" width="260" alt="A waiter serves dinner in zero gravity" title="A waiter serves dinner in zero gravity"></a>
+
+[@airina_xyz](https://x.com/airina_xyz/status/2125723008610492900) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125723008610492900&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Photorealistic surreal comedy set inside an elegant Art Deco restaurant, emerald-green walls, golden lamps, immaculate white tablecloths. The protagonist is a distinguished middle-aged waiter with a thin mustache, black waistcoat and white gloves. He…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2125723008610492900)
+
+</details>
+
+<a id="x-2125771811107557743"></a>
+### Thanksgiving cleanup runs backwards
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125771811107557743&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125771811107557743.jpg" width="260" alt="Thanksgiving cleanup runs backwards" title="Thanksgiving cleanup runs backwards"></a>
+
+[@airina_xyz](https://x.com/airina_xyz/status/2125771811107557743) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125771811107557743&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+20-second visually mesmerizing experimental Thanksgiving film in which the aftermath of a chaotic family dinner transforms backward into a perfectly arranged festive table. Realistic live-action cinematography, sophisticated warm lighting, autumn-col…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2125771811107557743)
+
+</details>
+
+<a id="x-2125817109007773872"></a>
+### A Thanksgiving host races between rooms
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125817109007773872&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125817109007773872.jpg" width="260" alt="A Thanksgiving host races between rooms" title="A Thanksgiving host races between rooms"></a>
+
+[@airina_xyz](https://x.com/airina_xyz/status/2125817109007773872) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125817109007773872&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+20-second fast-paced Thanksgiving sitcom following an exhausted female host with short curly hair, a burgundy blouse and a cream apron. Every time she attempts to sit down and eat, another family member asks her for something. Cozy suburban dining ro…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2125817109007773872)
+
+</details>
+
+<a id="everyday-life"></a>
+## 일상
+
+<a id="x-2125844812167569730"></a>
+### A winter day from a camera roll
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125844812167569730&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125844812167569730.jpg" width="260" alt="A winter day from a camera roll" title="A winter day from a camera roll"></a>
+
+[@Ciri_ai](https://x.com/Ciri_ai/status/2125844812167569730) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125844812167569730&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second, 1080p ultra-realistic personal home-video of a naturally pretty young Korean woman in her early 20s, with straight black hair in two loose low pigtails, wearing a thick red knit beanie, a cream puffer jacket, a gray wool scarf, da…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2125844812167569730)
+
+</details>
+
+<a id="x-2125869111775461507"></a>
+### A busy morning in twelve home-video shots
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125869111775461507&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125869111775461507.jpg" width="260" alt="A busy morning in twelve home-video shots" title="A busy morning in twelve home-video shots"></a>
+
+[@john_my07](https://x.com/john_my07/status/2125869111775461507) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125869111775461507&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second, 12-shot montage of candid, realistic home-video footage. Every shot must use a different angle or framing, with natural handheld movement, imperfect composition, subtle camera shake, delayed autofocus and gentle exposure changes. …
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2125869111775461507)
+
+</details>
+
+<a id="x-2125803088523231600"></a>
+### A Jeju summer on a family camcorder
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125803088523231600&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125803088523231600.jpg" width="260" alt="A Jeju summer on a family camcorder" title="A Jeju summer on a family camcorder"></a>
+
+[@SimplyAnnisa](https://x.com/SimplyAnnisa/status/2125803088523231600) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125803088523231600&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second, 1080p, 16:9 ultra-realistic early-2000s DV home video capturing a spontaneous summer afternoon in a quiet coastal village on Jeju Island, South Korea. Make it feel like a nostalgic vacation recording filmed by a close friend, not …
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2125803088523231600)
+
+</details>
+
+<a id="camera-effects"></a>
+## 카메라 움직임과 효과
+
+<a id="x-2127357072467710285"></a>
+### Camera flying through eight Three.js worlds
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127357072467710285&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127357072467710285.jpg" width="260" alt="Camera flying through eight Three.js worlds" title="Camera flying through eight Three.js worlds"></a>
+
+[@MengTo](https://x.com/MengTo/status/2127357072467710285) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127357072467710285&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+"One unbroken camera move, 5 seconds, no cuts. Start in [world A] on the first frame. Fly into [a screen, fire, the sun, water]. It fills the frame and becomes [world B] on the last frame. Fast dolly, motion blur, cinematic."
+
+Try it from @VivixLabs_…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2127357072467710285)
+
+</details>
+
+<a id="x-2126534486795960588"></a>
+### At-Home Outfit Changes
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126534486795960588&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126534486795960588.jpg" width="260" alt="At-Home Outfit Changes" title="At-Home Outfit Changes"></a>
+
+[@johnAGI168](https://x.com/johnAGI168/status/2126534486795960588) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126534486795960588&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+真人模特OOTD穿搭变装Vlog（含旁白）导演提示词
+Duration：18秒
+Aspect ratio：9:16竖屏…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2126534486795960588)
+
+</details>
+
+<a id="install-as-a-skill"></a>
+## 스킬 설치
+
+Claude Code나 Codex에서 이 프롬프트를 사용하세요. [SKILL.md](SKILL.md)
+
+<a id="add-a-prompt"></a>
+## 프롬프트 추가
+
+[이슈 등록](https://github.com/freebeatfit/awesome-magi-2-prompts/issues/new?template=add-a-prompt.yml) · [풀 리퀘스트 열기](https://github.com/freebeatfit/awesome-magi-2-prompts/compare)
+
+★ **다시 찾을 수 있도록 저장소에 별을 남겨 주세요.**
+
+## 크레딧
+
+프롬프트와 미리보기는 각 항목에 링크된 크리에이터의 것입니다. 원본 게시물을 찾게 해 준 공개 목록에 감사드립니다. [RaphaelAI OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts) · [BeatAPI](https://github.com/BeatAPI/awesome-magi-2-prompts) · [SandBase](https://github.com/sandbase-lab/awesome-magi-2) · [cheercheung](https://github.com/cheercheung/awesome-magi-2-usecases)
+
+[MIT](LICENSE)

@@ -1,0 +1,39 @@
+16:9 widescreen, stylized 3D cinematic animation, dark high-contrast lighting.
+
+Scene: A single tall, lean, hyper-muscular demon-deity stands center-frame in a dark ash-filled void, occupying the central third of the frame, with clean empty dark space above his head. At the far left and far right edges, two massive towering pyres of roaring fire burn vertically from the bottom edge of the frame to the top edge, casting flickering orange light and rising embers. Camera completely static, no zoom.
+
+Core effect: his skin and texture change constantly on every jerky movement, flipping between two forms: (  ) pink brain-tissue skin with glowing cyan veins and golden flame crown, and (  ) charred dark volcanic skin with glowing red ember cracks, dark bronze bracers and rising smoke. Only surface texture, color and glow change. His silhouette, height and face structure stay locked. Use two mechanics only: instant one-frame flips and ember-wave sweeps.
+
+Movement: grotesque, unnatural, demonic, stop-motion-like. He balances on ONE leg the entire time, facing front or three-quarter, never turning his back. He contorts into the most awkward, unsettling poses: knee twisted inward, torso folded sideways, head tilted at an extreme angle, arms hyperextended, fingers splayed like a spider, shoulders hunched crab-like. Speed varies wildly: ultra-rapid bursts of 5-6 poses in one second, then slow, eerie, almost smooth warping drags, then sudden dead stops. He drifts a step left and right between the pyres on his one leg.
+
+0-3s: Pink form. Slow eerie drag into a folded-torso pose, head tilting sideways. Then an ultra-rapid burst of four poses, skin strobing pink and charred on each snap, ending in an ember wave that locks him charred.
+
+3-6s: Dead stop. Spider-finger twitch. Slow drag as his arms stretch out hyperextended, then an instant flash to pink and a violent snap into an inward-knee crouch. Hop-lurch left.
+
+6-9s: Slow smooth sway, head tilted far over, then a sudden three-pose jerk burst (hunched crab pose, arm whip toward camera, shoulder judder). Skin flips on every pose. Splits half pink half charred once, then snaps fully charred.
+
+9-12s: Fastest section. Six rapid staccato contortions in about two seconds, skin strobing, hop-lurch right, then back to center. Abrupt dead freeze.
+
+12-15s: One long slow eerie drag into a twisted, fierce one-legged pose facing camera. A final ember wave locks him fully charred, red eyes burning through smoke. Holds nearly frozen with tiny finger twitches, pyres roaring.
+
+Audio: roaring fire, sharp snaps and air whips on each jerk, ember crackle on each skin shift.
+
+16:9 widescreen, stylized 3D cinematic animation, dark high-contrast lighting.
+
+Scene: A single tall, lean, hyper-muscular demon-deity stands dead-center in a dark ash-filled void, occupying the central third of the frame, with clean empty dark space above his head. At the far left and far right edges, two massive towering pyres of roaring fire burn vertically from the bottom edge of the frame to the top edge, casting flickering orange light and rising embers. Camera locked, extremely slow push-in.
+
+Core effect: his skin and texture change constantly on every jerky movement, flipping between two forms: (  ) pink brain-tissue skin with glowing cyan veins and golden flame crown, and (  ) charred dark volcanic skin with glowing red ember cracks, dark bronze bracers and rising smoke. Only surface texture, color and glow change. His silhouette, height and face structure stay locked.
+
+Movement: unnatural, demonic, jittery, stop-motion-like Wushu. He balances on ONE leg the entire time (other knee hooked high, torso twisted, clawed hands sharp and asymmetric), facing front or three-quarter, never turning his back. Never smooth or graceful. He freezes dead-still, then snaps into a new martial pose in 2-3 frames with sudden head ticks, shoulder judders and finger twitches.
+
+0-3s: Pink form. Frozen on one leg. Violent head tick and shoulder judder. On the snap, a wave of embers sweeps up from his foot and he turns fully charred.
+
+3-6s: Freeze. Explosive arm whip toward camera, instant one-frame flash back to pink. Double twitch, flickers half-charred, snaps fully charred.
+
+6-9s: Drops into a low coiled one-legged crouch, instant flash to pink. Dead stop. Neck jerks sideways, clawed hand jabs upward, charred texture spreads outward from his chest.
+
+9-12s: Four rapid staccato strikes and torso twists, still on one leg, facing forward. Skin strobes between pink and charred on every snap.
+
+12-15s: Snaps upright into a fierce twisted one-legged stance facing camera. A final ember wave locks him fully charred, red eyes burning through smoke. Holds nearly frozen, tiny finger twitches, pyres roaring.
+
+Audio: roaring fire, sharp snaps and air whips on each jerk, ember crackle on each skin shift.

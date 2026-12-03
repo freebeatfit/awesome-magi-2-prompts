@@ -1,0 +1,186 @@
+# global_caption
+
+core_caption:一段时长30秒、皮克斯与照明娱乐风格的3D动画喜剧冒险视频，由4个镜头组成：金橙大凸眼黄背脊卷尾的胖绿松石变色龙、蓝宝石大眼柔和肉桂尖刺的迷你奶白小刺猬、弯象牙角刘海遮眼的庞大蓬松炭蓝牦牛与珊瑚粉冲天冠翠绿眼橙嘴的高瘦白鹦鹉，在明媚东南亚水上汤面集市运河中引发爆笑连环追逐，从顽皮弹舌误勾与倒滑竹筐滑水演变为轻巧柳条篮连跳，最终在巨型条纹集市大伞下欢快溅水收尾。
+format_and_structure:30秒，16:9，实时自然运动。4个镜头，在7.0秒、14.0秒和22.0秒处硬切衔接。
+narrative_and_emotional_design:明媚集市馋嘴转为弹力长舌误勾闹剧，白鹦鹉滚翻撞翘汤面船，将冷面牦牛弹上漂浮竹筐被迫倒滑滑水，而镇定小刺猬在浮水柳条篮间轻盈连跳，最终四位伙伴齐聚巨型条纹大伞下欢快溅水；情绪由夸张卡通表情、挤压拉伸动作、明媚阳光与欢快喜剧管弦乐传递。
+visual_design:院线级3D计算机动画，细腻呈现亮泽细鳞、蓬松羽毛、厚实长毛、柔和尖刺、温润柚木舢板与清澈碧蓝河水；鲜亮电光绿松石、珊瑚粉、芒果金、翠绿枝叶与暖木色饱满交织；高位热带晨光与闪耀水面反光柔亮阴影，金色逆光穿透竹笼白汽；35mm广角与50mm近景交替并保持深景深；空气中点缀晶莹水滴与水雾。
+audio_design:持续阳光水上集市运河环境音，含轻柔水波拍船、细微水花、远处汤面锅滋滋声与温暖晨风；清脆卡通拟音包括弹力长舌弹射、慌乱扑翅、木船吱嘎、高速滑水喷沫、中空柳条篮弹跳与欢快落水声，辅以滑稽无台词嘎叫、闷哼与咯咯笑声；俏皮喜剧管弦乐含马林巴、木琴跑句、拨弦提琴、木管与滑音铜管；无对白。
+
+continuity_requirements:Image 1锁定ref_chameleon，Image 2锁定ref_hedgehog，Image 3锁定ref_yak，Image 4锁定ref_cockatoo，每个镜头外观一致 | 水上集市顺流地理保持连贯，从密集水果汤面舢板沿浮水柳条篮水道通往巨型条纹集市大伞水潭 | 角色相对体型比例严格锁定（牦牛最高最宽、鹦鹉高瘦约为牦牛身高的82%、变色龙圆胖约为牦牛身高的45%、小刺猬极迷你约为牦牛身高的20%），道具保持造型 | 船只、货筐、遮阳篷与大伞仅保留纯粹彩绘纹样，无可读文字、无招牌、无徽标且无人类元素 | 鳞片、尖刺、弯角、羽冠、长舌与身体体积在每次动作与切镜中保持准确形态，无瞬移或替换
+
+# reference_bank
+
+## reference_bank1
+
+reference_identifier:ref_chameleon
+reference_type:character
+label:变色龙
+role:爱表现的戏剧化惹祸精，拥有弹力长粉舌和弹簧卷尾。Image 1控制面部、金橙色凸起转眼、绿松石鳞片、黄色背脊与卷曲尾巴；忽略其灰色摄影棚背景。
+description:金橙大凸眼黄背脊卷尾的胖绿松石变色龙
+appearance_or_design:胖乎乎的双足直立3D亮绿松石色变色龙，覆满细腻圆润亮泽鳞片与浅水蓝条纹腹甲，头顶弯曲绿松石冠，背脊排列一排明黄圆润脊突，巨大凸起的金橙色转眼配深色瞳孔，咧着得意搞怪抿嘴笑，三趾足配紧紧盘卷的螺旋绿松石尾巴，外观如Image 1所示。
+
+## reference_bank2
+
+reference_identifier:ref_hedgehog
+reference_type:character
+label:小刺猬
+role:镇定无畏的迷你小萌宠，受惊时会缩成弹跳蒲公英刺球。Image 2控制面部、蓝宝石大眼、奶白桃色肚皮、肉桂金尖刺与迷你体型；忽略其灰色摄影棚背景。
+description:蓝宝石大眼柔和肉桂尖刺的迷你奶白小刺猬
+appearance_or_design:极其圆润如小蛋般的迷你3D小刺猬，踩着娇小桃色短脚直立，鼓鼓粉颊、口鼻与圆肚皮覆着柔和奶白桃色细毛，头背环绕蓬松柔和的肉桂金与蜂蜜棕圆头尖刺光环，超大闪亮深蓝宝石圆眼、深棕小亮圆鼻、圆润小耳与贴在胸前的桃色小爪，外观如Image 2所示。
+
+## reference_bank3
+
+reference_identifier:ref_yak
+reference_type:character
+label:高原牦牛
+role:沉重冷面的愁眉苦脸担当，靠庞大体重与弯角承接所有闹剧。Image 3控制面部、遮住单眼的蓬松刘海、单只琥珀愁眉眼、弯曲象牙角与深炭蓝长毛；忽略其灰色摄影棚背景。
+description:弯象牙角刘海遮眼的庞大蓬松炭蓝牦牛
+appearance_or_design:高大魁梧的方正双足3D高原牦牛，全身垂落层次蓬松的深炭蓝灰色长毛，厚重斜刘海遮住左眼，浓眉下露出单只半眯不爽的金琥珀色眼睛，头顶伸出两根粗壮上翘的暖象牙白弯角，宽阔灰蓝愁眉口鼻、深色蹄掌大手、粗短蹄腿与簇毛尾巴，外观如Image 3所示。
+
+## reference_bank4
+
+reference_identifier:ref_cockatoo
+reference_type:character
+label:葵花鹦鹉
+role:亢奋搞怪的混乱制造者，珊瑚粉冠羽一炸就扑腾闯祸。Image 4控制面部、珊瑚粉紫红冲天冠羽、翠绿眼睛、橙色弯嘴、洁白羽毛与高瘦体型；忽略其灰色摄影棚背景。
+description:珊瑚粉冲天冠翠绿眼橙嘴的高瘦白鹦鹉
+appearance_or_design:高挑瘦长的双足直立3D雪白葵花鹦鹉，全身覆满蓬松雕塑感白羽，头顶炸开夸张高耸的电光珊瑚粉与品红尖刺羽冠，瞪着狂热翠绿大眼与调皮羽眉，厚实弯翘的亮橘橙大嘴咧开搞怪大笑，灵动羽翼手臂、尾羽末端泛珊瑚品红，配明黄细长鸟腿与爪，外观如Image 4所示。
+
+## reference_bank5
+
+reference_identifier:ref_steamer_bun
+reference_type:object
+label:巨型金黄大包子
+role:油亮诱人的大包子，诱发变色龙失控弹舌。
+description:多层竹笼上硕大油亮的金黄大包子
+appearance_or_design:超大号松软金黄釉光卡通蒸大包，顶部带规整捏褶，稳卧于圆润蜂蜜棕编织竹蒸笼上并升腾柔和白汽。
+
+## reference_bank6
+
+reference_identifier:ref_bamboo_crates
+reference_type:object
+label:漂浮编织竹筐
+role:浮力货筐在牦牛蹄下化作倒滑水橇。
+description:一对结实漂浮的编织竹货筐
+appearance_or_design:两只成对的长方形金棕编织竹集市货筐，配藤条捆边、高浮力条板底面与筐壁晶莹水珠。
+
+## reference_bank7
+
+reference_identifier:ref_market_umbrella
+reference_type:object
+label:巨型条纹集市大伞
+role:横跨柳条篮水道的醒目彩伞地标，承接欢快尾声。
+description:漂浮柳条篮水道上方的巨大珊瑚金条纹集市大伞
+appearance_or_design:巨大八角形热带集市遮阳大伞，珊瑚红、万寿菊金与奶油色帆布条纹交替，撑在竹骨上矗立于浮水柳条篮水道旁。
+
+## reference_bank8
+
+reference_identifier:ref_canal_market
+reference_type:setting
+label:阳光水上集市运河
+role:明媚热闹的东南亚运河，停满木质舢板、水果篮与汤面船。
+description:停满木质舢板、热带水果篮、冒热气汤面船与吊脚楼的明媚东南亚水上集市运河
+appearance_or_design:前景清澈碧蓝运河停满深色柚木舢板，载满黄芒果、粉红火龙果与冒汽汤面锅；中景开阔水道两侧立满彩木吊脚楼、花环与漂浮柳条篮；背景葱郁椰林配澄澈蔚蓝晨空。
+
+# shot_timeline
+
+## shot_timeline1
+
+shot_identifier:shot_01_tongue_crest_snag
+time_range_seconds:0.0 | 7.0
+scene_reference_identifier:ref_canal_market
+shot_caption:在停满木质舢板、热带水果篮、冒热气汤面船与吊脚楼的明媚东南亚水上集市运河中，金橙大凸眼黄背脊卷尾的胖绿松石变色龙蹲在水果舢板上，身旁坐着蓝宝石大眼柔和肉桂尖刺的迷你奶白小刺猬，紧盯隔壁汤面船上多层竹笼上硕大油亮的金黄大包子，而弯象牙角刘海遮眼的庞大蓬松炭蓝牦牛正稳坐候餐；变色龙弹出长粉舌意外牢牢勾住珊瑚粉冲天冠翠绿眼橙嘴的高瘦白鹦鹉羽冠，把白鹦鹉拽得滚翻撞过汤面船并翘起船头，牦牛冷面惊愕定格直至切镜。
+camera_lighting_and_composition:左前方平视中全景，35mm焦段感配深景深；0.0秒至2.0秒平稳缓推将水果船置于左、汤面船置于右，2.2秒至5.4秒利落向右摇摄追踪弹舌与翻滚白鹦鹉，5.6秒至7.0秒稳停在50mm中近景聚焦翘起船身与牦牛惊愕愁眉；左上方明亮热带晨光在碧水波纹、亮泽鳞片、白汽与珊瑚粉羽冠上打出高光。
+motion_and_physical_logic:0.4秒时变色龙眯紧凸起金橙眼瞄准冒汽金黄大包，小刺猬在芒果旁平静观望。1.3秒时变色龙鼓颊将弹力粉红长舌笔直弹过船间水面。2.1秒时白鹦鹉沿船舷蹦跳撞进舌路，黏滑粉舌尖牢牢缠住珊瑚粉冲天羽冠。2.8秒时弹力长舌如皮筋猛然回弹，拽着扑腾白鹦鹉翻滚掠过甲板并顶飞竹笼激出一团白汽。4.8秒时白鹦鹉撞上船尾木凳，将窄长汤面舢板猛然撬翘。6.3秒至7.0秒翘起木船短暂停滞，牦牛单只金琥珀眼瞪圆写满冷面惊愕。
+reference_identifiers:ref_chameleon | ref_hedgehog | ref_yak | ref_cockatoo | ref_steamer_bun | ref_canal_market
+audio_event_identifiers:audio_canal_bed | audio_score_main | audio_shot01_tongue_tumble
+
+## shot_timeline2
+
+shot_identifier:shot_02_yak_crate_waterski
+time_range_seconds:7.0 | 14.0
+scene_reference_identifier:ref_canal_market
+shot_caption:切至宽阔运河全景，剧烈晃动的汤面船把弯象牙角刘海遮眼的庞大蓬松炭蓝牦牛向后抛离船尾，稳稳踩中一对结实漂浮的编织竹货筐；船底拍水激起的卷涌碧浪推着双筐倒退，牦牛满脸无奈顶着向后狂飞的刘海沿阳光运河倒滑滑水，后方晃荡汤面船上金橙大凸眼黄背脊卷尾的胖绿松石变色龙与珊瑚粉冲天冠翠绿眼橙嘴的高瘦白鹦鹉正忙着解开粉舌，多层竹笼上硕大油亮的金黄大包子稳落船头，牦牛冷面疾滑定格直至切镜。
+camera_lighting_and_composition:右前方贴水低角度全景，35mm焦段感配深景深；7.0秒至13.2秒流畅快速后拉跟拍，领航倒滑滑水的牦牛穿过两侧停满果船与吊脚楼的运河走廊，13.3秒至14.0秒稳停在双道雪白水花扇簇拥的牦牛冷面侧面；高角度热带阳光逆光穿透银金水扇并勾亮炭蓝长毛与象牙弯角。
+motion_and_physical_logic:7.2秒时高翘汤面船啪地拍回水面，将牦牛沿干净弧线向后弹离船尾，竹蒸笼与大包子垂直落稳船头。8.1秒时牦牛双蹄精准踏上一对浮水竹筐，船尾大浪顺势推着双筐并排疾速倒滑。8.6秒至13.2秒牦牛抱臂挺立在阳光运河上稳健倒退滑水，深蓝刘海笔直向后翻飞，筐角劈开两道利落V形雪白水扇。后方9.2秒至12.0秒间变色龙把粉舌从白鹦鹉凌乱羽冠上嗖地收脱，令两只活宝弹落尾随果船舷边。13.3秒至14.0秒牦牛保持利落倒滑姿态掠过彩船。
+reference_identifiers:ref_chameleon | ref_yak | ref_cockatoo | ref_steamer_bun | ref_bamboo_crates | ref_canal_market
+audio_event_identifiers:audio_canal_bed | audio_score_main | audio_shot02_crate_waterski
+
+## shot_timeline3
+
+shot_identifier:shot_03_hedgehog_basket_hop
+time_range_seconds:14.0 | 22.0
+scene_reference_identifier:ref_canal_market
+shot_caption:切至沿浮水篮水道延伸的欢快跟拍，前方矗立着漂浮柳条篮水道上方的巨大珊瑚金条纹集市大伞；蓝宝石大眼柔和肉桂尖刺的迷你奶白小刺猬蜷成弹跳肉桂金刺球，如踩踏脚石般在浮水柳条篮间轻盈连跳，轻松超越踩着一对结实漂浮的编织竹货筐倒滑的弯象牙角刘海遮眼的庞大蓬松炭蓝牦牛，同时金橙大凸眼黄背脊卷尾的胖绿松石变色龙踩卷尾从果船弹射升空，头顶扑腾着珊瑚粉冲天冠翠绿眼橙嘴的高瘦白鹦鹉，四位伙伴齐冲向大伞直至切镜。
+camera_lighting_and_composition:左侧面贴水低角度中全景，35mm焦段感配深景深；14.0秒至21.3秒活力十足从左向右流畅横移跟拍，紧扣刺球明快高弧，同时留住中景滑水牦牛与左上方汇入的起跳变色龙和扑腾白鹦鹉，21.4秒至22.0秒稳停定格四位伙伴齐冲向右三分之一条纹大伞；明媚晨光照亮透明水花环与珊瑚条纹。
+motion_and_physical_logic:14.4秒时小刺猬在果船舷边收拢桃色短爪与粉颊，利落蜷成圆润肉桂金弹跳刺球。15.2秒至19.6秒弹跳刺球沿浮水柳条篮水道轻盈连跳五次，每次轻压篮面并弹起一圈晶莹水珠，轻松超车倒退滑水的牦牛。17.6秒时变色龙压缩螺旋卷尾如弹簧般从飘荡小舟高高弹起，白鹦鹉在上方笨拙振翅试图引航冲向条纹大伞。20.4秒至21.3秒四位伙伴以清晰队形齐齐掠向伞荫水潭，21.4秒至22.0秒在清晰腾空与滑行姿态中稳停。
+reference_identifiers:ref_chameleon | ref_hedgehog | ref_yak | ref_cockatoo | ref_bamboo_crates | ref_market_umbrella | ref_canal_market
+audio_event_identifiers:audio_canal_bed | audio_score_main | audio_shot03_basket_boings
+
+## shot_timeline4
+
+shot_identifier:shot_04_umbrella_splash_finale
+time_range_seconds:22.0 | 30.0
+scene_reference_identifier:ref_canal_market
+shot_caption:切至漂浮柳条篮水道上方的巨大珊瑚金条纹集市大伞下的欢快全景，弯象牙角刘海遮眼的庞大蓬松炭蓝牦牛踩着一对结实漂浮的编织竹货筐滑入伞荫激起璀璨水花扇；金橙大凸眼黄背脊卷尾的胖绿松石变色龙轻快弹过伞顶溅入水潭，珊瑚粉冲天冠翠绿眼橙嘴的高瘦白鹦鹉冒出水面抖落冠羽水珠，蓝宝石大眼柔和肉桂尖刺的迷你奶白小刺猬在漂浮木果盘上优雅展开身体，怀抱多层竹笼上硕大油亮的金黄大包子，最后1.0秒完全静止定格。
+camera_lighting_and_composition:左前方平视全景，35mm焦段感配深景深；22.0秒至26.5秒在透光条纹大伞正下方稳定均衡构图迎接四位伙伴依次溅落就位，26.6秒至29.0秒温柔缓拉展现明媚水上集市与对称欢笑大合照，29.0秒至30.0秒完全静止；暖阳光穿透珊瑚金条纹照亮湿毛、亮鳞、水珠与升腾热汽。
+motion_and_physical_logic:22.4秒时竹筐滑进大伞阴影轻巧一倾，牦牛一屁股欢快溅进水潭掀起宽阔璀璨碧蓝水扇。23.4秒时变色龙轻弹过紧绷彩条伞顶落入牦牛身旁，头冠歪戴一片翠绿小叶。24.4秒时白鹦鹉蹦上晃动柳条篮沿，抖落珊瑚粉冠羽上的串串银珠。25.4秒时小刺猬在浮水木果盘中央优雅展开身躯，装有金黄大包的竹蒸笼恰巧漂入其桃色小爪怀中。26.4秒至28.9秒阳光水珠轻洒在咧嘴大笑的变色龙、咯咯抖冠的白鹦鹉、淡定抱包的小刺猬与嘴角悄然扬起勉强微笑的湿润牦牛身上，29.0秒至30.0秒欢快皮克斯合照静止定格。
+reference_identifiers:ref_chameleon | ref_hedgehog | ref_yak | ref_cockatoo | ref_steamer_bun | ref_bamboo_crates | ref_market_umbrella | ref_canal_market
+audio_event_identifiers:audio_canal_bed | audio_score_main | audio_shot04_umbrella_splash
+
+# audio_event_timeline
+
+## audio_event_timeline1
+
+audio_event_identifier:audio_canal_bed
+event_type:ambient
+time_range_seconds:0.0 | 30.0
+source_reference_identifier:ref_canal_market
+audio_caption:明媚东南亚水上集市运河环境音，含轻柔水波拍船声、微沸汤面锅咕嘟声、遮阳篷轻拂声与温暖晨风。
+synchronization_note:从0.0秒至30.0秒持续铺底的运河环境音，在shot_02_yak_crate_waterski与shot_03_hedgehog_basket_hop随急流微升，并在shot_04_umbrella_splash_finale舒缓为晶莹水滴声。
+
+## audio_event_timeline2
+
+audio_event_identifier:audio_score_main
+event_type:music
+time_range_seconds:0.0 | 30.0
+audio_caption:皮克斯风格俏皮管弦喜剧配乐，融合清亮马林巴、木琴跑句、弹跳拨弦提琴、搞怪铜管滑音、木管颤音与阳光欢快尾声和弦。
+synchronization_note:从0.0秒至30.0秒紧贴四段喜剧节奏，7.0秒切入追逐快板，15.2秒至19.6秒随刺猬连跳轻快律动，并于26.4秒至30.0秒奏响温暖收尾。
+
+## audio_event_timeline3
+
+audio_event_identifier:audio_shot01_tongue_tumble
+event_type:sound effect
+time_range_seconds:1.2 | 6.4
+source_reference_identifier:ref_chameleon
+audio_caption:顽皮弹力粉舌嗖响、黏贴羽冠啪响、搞怪惊慌鹦鹉嘎叫、羽翼滚扫木板哗啦声、竹笼磕碰配白汽嘶声，以及深沉木船吱嘎声。
+synchronization_note:在shot_01_tongue_crest_snag中对齐1.3秒ref_chameleon弹舌、2.1秒勾住ref_cockatoo羽冠、2.8秒回弹、4.8秒撞尾翘船与至6.4秒的木船吱嘎停顿。
+
+## audio_event_timeline4
+
+audio_event_identifier:audio_shot02_crate_waterski
+event_type:foley
+time_range_seconds:7.2 | 13.6
+source_reference_identifier:ref_bamboo_crates
+audio_caption:沉重木船底拍水声、双蹄踏上竹筐实心咚响、高速滑水喷雾呼啸、低沉冷面牦牛闷哼，以及弹性松舌啵唧声。
+synchronization_note:在shot_02_yak_crate_waterski中踩中7.2秒船底拍水、8.1秒ref_yak落地踩上ref_bamboo_crates、8.6秒至13.2秒滑水喷沫以及10.5秒后方松舌弹响。
+
+## audio_event_timeline5
+
+audio_event_identifier:audio_shot03_basket_boings
+event_type:foley
+time_range_seconds:14.4 | 21.4
+source_reference_identifier:ref_hedgehog
+audio_caption:轻柔卷球嗖声、五声递进中空柳条篮弹跳咚响配水珠叮咚、弹簧卷尾弹射啵响，以及慌乱搞笑的鹦鹉振翅声。
+synchronization_note:在shot_03_hedgehog_basket_hop中贴合14.4秒ref_hedgehog卷球、15.2秒至19.6秒五次连跳、17.6秒ref_chameleon卷尾起跳与至21.4秒的齐聚滑翔。
+
+## audio_event_timeline6
+
+audio_event_identifier:audio_shot04_umbrella_splash
+event_type:sound effect
+time_range_seconds:22.4 | 29.0
+source_reference_identifier:ref_market_umbrella
+audio_caption:畅快碧蓝运河大水花、紧绷大伞蹦床弹响、欢快二次落水扑通、湿羽抖水刷啦、小刺猬开心吱叫、水珠沙沙声与温暖无台词咯咯笑。
+synchronization_note:在shot_04_umbrella_splash_finale中卡准22.4秒ref_yak落水、23.4秒ref_chameleon弹伞、24.4秒ref_cockatoo抖羽、25.4秒ref_hedgehog抱包与至29.0秒的水滴轻落。
+
+generation_requirements:Image 1锁定ref_chameleon，Image 2锁定ref_hedgehog，Image 3锁定ref_yak，Image 4锁定ref_cockatoo | 剪辑次数：3，分别在7.0秒、14.0秒与22.0秒；精准时长30.0秒 | 对白台词数：0。语言：无（仅限无台词卡通动物拟声）。音乐：带东南亚风情的俏皮管弦喜剧配乐。画面可见文字数量：0 | 皮克斯与照明娱乐3D动画喜剧风格，明媚热带阳光，流畅挤压拉伸物理表现 | 画面外排除项：口语台词、字幕、画面文字、店铺招牌、横幅、徽标、水印、人类元素、重复角色、突兀瞬移

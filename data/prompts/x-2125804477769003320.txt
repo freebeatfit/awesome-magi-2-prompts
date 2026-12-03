@@ -1,0 +1,37 @@
+6 shots. Total 25 seconds — shot 1 0.0–4.0s, shot 2 4.0–8.0s, shot 3 8.0–12.0s, shot 4 12.0–16.0s, shot 5 16.0–21.0s, shot 6 21.0–25.0s. Hard cuts, no transitions. Slow motion only on 1.0–3.0s and 13.0–15.0s; all other footage real-time.
+
+Style: 8K photorealism, shot on large-format film, organic grain and halation, high dynamic range. NOT a 3D render, NOT a game engine, NOT a game cutscene, NOT a cartoon. Period drama, tactile worn materials, pore-level skin. Technical: 24fps, 180-degree shutter, real motion blur, no flicker, no warping, no morphing, no frame interpolation.
+
+NO ON-SCREEN TEXT — CRITICAL: no captions, subtitles, titles, logos, watermarks or overlays of any kind. Clean frame first to last.
+
+THE SMITH: a broad-shouldered blacksmith, 182cm, weathered olive skin, short dark beard flecked with grey, dark hair tied back, an old burn scar across the left forearm. Sleeveless rough linen shirt dark with sweat, heavy scorched leather apron, leather wrist wraps.
+
+LIVING BODIES — CRITICAL: breath is heavy and irregular, shoulders rising on each inhale, a short grunt on every hammer release; sweat beads roll down the temple and drip off the beard; blinks uneven, a hard squeeze-blink on each spark burst; jaw clenching so the cheek muscle jumps; fingers re-grip the hammer handle between strikes; weight shifts foot to foot. When he listens he holds his breath, eyes moving first, head following a beat later.
+
+LIVING ENVIRONMENT — CRITICAL: the forge fire breathes and flickers irregularly, embers lifting on the draft; bellows-driven flame pulses; ash drifts; steam rises off the quench trough; rain drips through a gap in the roof into a puddle that ripples.
+
+LOCATION: a cramped stone forge at night, low timber beams, anvil centre, coal forge frame-left, water trough frame-right, a slatted wooden shutter on the back wall, a narrow back door.
+
+SHOT 1 (0.0–4.0s) — 12° (200mm) macro, low beside the anvil: the glowing orange blade fills frame, the hammer lands, a fan of sparks bursts toward lens in slow motion 1.0–3.0s, the blade flexing under the blow. Gentle handheld drift.
+
+SHOT 2 (4.0–8.0s) — 47° (50mm) side medium, waist-up, heavy handheld riding his rhythm: three real-time strikes, sweat flying. Far off, marching boots on stone. The hammer stops mid-air. He holds his breath, eyes snap to the shutter, head follows.
+
+SHOT 3 (8.0–12.0s) — 63° (32mm) over his shoulder toward the shutter, slow push-in: through the slats, an armoured patrol with torches passes in the street, firelight strips sliding across his face. He stays motionless, only his chest moving, a swallow. The light passes; he exhales slowly.
+
+SHOT 4 (12.0–16.0s) — 29° (85mm) low at trough height: tongs lift the blade, he plunges it into the water; slow motion 13.0–15.0s, a violent eruption of steam and boiling bubbles, droplets spitting, his face half-lost in vapor, eyes narrowed.
+
+SHOT 5 (16.0–21.0s) — 84° (22mm) low wide, slow push-in: he kneels, prises up a floor plank, revealing a hidden pit packed with dozens of finished blades wrapped in oiled cloth. He lays the new blade among them, palm resting on it a moment, thumb rubbing the cloth, jaw set.
+
+SHOT 6 (21.0–25.0s) — 18° (120mm) close-up, slow tilt up as he rises: three soft deliberate knocks at the back door, a pause, then one more. His eyes cut to the door first, head following. Firelight on half his face, the other half in shadow. His hand closes on the hammer handle. He breathes in and holds. Hold on his face; the clip ends unresolved.
+
+CAMERA: handheld throughout, real shoulder-mounted weight, breath and small over-corrections, never stabilized, never gimbal-glide, never floating drone; every move smooth and continuous in its own travel.
+
+LIGHT & COLOUR: forge fire as the single hard warm key from frame-left, deep falloff into black; ~70% near-black stone and soot; ~20% molten orange from the forge, blade and sparks; ~10% cold blue moonlight through the shutter slats. Blacks rich, highlights blooming on the hot steel.
+
+ATMOSPHERE: smoky forge air at real density, embers and ash from the fire, steam only from the trough, breath visible in the cold near the shutter.
+
+PHYSICS: a 2kg hammer with real weight, the arm absorbing each rebound, sparks falling with gravity, the plank resisting before it lifts. Nothing floats.
+
+AUDIO: diegetic only. Ringing hammer on steel, crackling coals, wheezing bellows, the hiss and roar of the quench, distant marching boots and armour clinks, dripping rain, the plank creaking, three knocks and one more on wood, his breathing. No music, no score, no swell, no drone, no dialogue, no voices.
+
+LOCKS: strike, listen, patrol passes, quench, hide the blade, the knock. Same face, beard, scar and apron in every shot. Light direction constant. Skin matte, never plastic. No CGI look, no AI smoothness.

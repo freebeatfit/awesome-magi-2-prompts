@@ -1,0 +1,221 @@
+# global_caption
+
+core_caption:一段30秒的1990年代浪漫喜剧场景，共六个镜头：在1994年夜晚城市里一间小洗衣店，一排洗衣机和一张折叠台中，穿褪色牛仔夹克、深棕色短发的男人从洗衣机里取出自己的白衬衫，发现它们被穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人的红色短裤染成了粉色，并把这次意外变成了和她的一次晚餐约会，情绪从沮丧转为俏皮的调情。
+format_and_structure:30秒，9:16，实时运动。六个镜头以硬切连接，切点在5.0秒、9.0秒、14.0秒、18.5秒和23.0秒。
+narrative_and_emotional_design:他打开洗衣机，以为会拿到干净的白衬衫，却发现每一件都变成了粉色，女人的红色短裤缠在里面；他转身质问她；她用一句俏皮的夸奖回应，并提出用一顿晚餐代替新衬衫；他讨价还价要两顿晚餐，两人最后相视而笑；情绪由两人的表情、短暂的停顿和他手里的粉色衬衫传达。
+visual_design:1990年代好莱坞浪漫喜剧，35毫米彩色负片胶片拍摄；暖金色调，暗部柔和、呈奶油色，每个光源周围有柔和的光晕，整个画面带有细腻的有机胶片颗粒，饱和度克制，粉色衬衫和红色短裤是画面中唯一的强烈色彩；光线只来自天花板上的长条日光灯管发出的柔和均匀的白光，以及后墙自动售货机发出的暖琥珀色光；中景使用50mm焦距效果，特写使用85mm焦距效果，浅景深，背景高光虚化成柔和的椭圆形光斑；空气中飘着一层烘干机散出的淡淡暖色水汽。
+audio_design:烘干机持续运转的嗡嗡声和滚筒有节奏的翻转声；洗衣机门的咔哒声和湿布料柔和的啪嗒声；无音乐；男人和女人之间的英语对白，共五句台词，每次只有一个人说话。
+
+continuity_requirements:穿褪色牛仔夹克、深棕色短发的男人和穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人在每个镜头中保持相同的面孔、发型和服装 | 洗衣店始终保持左侧一排前开式洗衣机、右侧折叠台、后方昏暗临街窗户的布局 | 五件被染成淡粉色的男式衬衫从出现起始终是粉色，一条带白色滚边的鲜红色棉质跑步短裤始终是红色；男人一直拿着短裤，直到在shot_04_five_shirts中递给女人 | 手、手指、面孔和四肢在每个动作和剪切中保持形状
+
+# reference_bank
+
+## reference_bank1
+
+reference_identifier:ref_man
+reference_type:character
+label:男人
+role:洗衣店里白衬衫被染成粉色的顾客；他说三句台词。
+description:穿褪色牛仔夹克、深棕色短发的男人
+appearance_or_design:约28岁的美国男人，身材偏瘦，深棕色短发头顶略显凌乱，淡淡的胡茬，温暖的棕色眼睛，浅蓝色褪色牛仔夹克里面是一件纯白圆领T恤，深色直筒牛仔裤，一双旧白色帆布鞋。
+
+## reference_bank2
+
+reference_identifier:ref_woman
+reference_type:character
+label:女人
+role:在旁边折叠台叠衣服的女人，红色短裤的主人；她说两句台词。
+description:穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人
+appearance_or_design:约27岁的美国女人，身材纤细，栗棕色头发用玳瑁色鲨鱼夹盘起，几缕散发垂在脸旁，自然妆容，柔和的棕色唇色，小巧的金色圈形耳环，宽大的奶油色麻花针织开衫里面是一件纯白上衣，高腰浅色水洗牛仔裤。
+
+## reference_bank3
+
+reference_identifier:ref_laundromat
+reference_type:setting
+label:洗衣店
+role:整个场景发生的地点。
+description:1994年夜晚城市里一间小洗衣店，一排洗衣机和一张折叠台
+appearance_or_design:狭长的房间；左墙一排白色前开式洗衣机，带圆形玻璃门，后面是叠放着正在转动的烘干机；右侧一张长木折叠台，上面放着塑料洗衣篮和叠好的衣服；后墙边一台发出琥珀色光的自动售货机；后方一扇大而昏暗的临街窗户，窗外有模糊的过往车灯；磨旧的棋盘格油毡地面；天花板上是长条日光灯管。
+
+## reference_bank4
+
+reference_identifier:ref_pink_shirts
+reference_type:object
+label:粉色衬衫
+role:被染色的衬衫，男人的损失。
+description:五件被染成淡粉色的男式衬衫
+appearance_or_design:五件湿透的棉质男式正装衬衫，有领子和纽扣，全部均匀地染成柔和的淡粉色，缠在一起。
+
+## reference_bank5
+
+reference_identifier:ref_red_shorts
+reference_type:object
+label:红色短裤
+role:把衬衫染成粉色的罪魁祸首，属于女人。
+description:一条带白色滚边的鲜红色棉质跑步短裤
+appearance_or_design:女式鲜红色棉质跑步短裤，侧缝有细白色滚边，松紧腰头，湿漉漉、皱成一团。
+
+# shot_timeline
+
+## shot_timeline1
+
+shot_identifier:shot_01_pink_reveal
+
+time_range_seconds:0.0 | 5.0
+scene_reference_identifier:ref_laundromat
+shot_caption:穿褪色牛仔夹克、深棕色短发的男人蹲在1994年夜晚城市里一间小洗衣店，一排洗衣机和一张折叠台中一台打开的洗衣机前，把五件被染成淡粉色的男式衬衫一件接一件取出来；他举起第一件，盯着它看，再取出下一件，每一件都和第一件一样粉；他的肩膀垂了下来。
+camera_lighting_and_composition:中景，右前方，低角度，位于洗衣机旁，50mm焦距效果；镜头缓慢推轨前推，从中景推到中近景，结束在他越过粉色衬衫的脸上；穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人在右侧背景的折叠台旁，虚焦柔和；日光灯的光均匀地照在他脸上，洗衣机玻璃门上有一道柔和的高光。
+motion_and_physical_logic:0.3秒时他用双手把第一件衬衫拉出来，湿衬衫沉甸甸地展开，滴着水。1.8秒时他把它举到一臂远。3.0秒时他把它丢在膝盖上，把其余衬衫缠成一团粉色地拉出来。4.2秒时他的肩膀一沉，呼出一口气。
+
+reference_identifiers:ref_man | ref_woman | ref_pink_shirts | ref_laundromat
+
+audio_event_identifiers:audio_laundromat_bed | audio_washer_fabric
+
+## shot_timeline2
+
+shot_identifier:shot_02_red_shorts
+
+time_range_seconds:5.0 | 9.0
+scene_reference_identifier:ref_laundromat
+shot_caption:切到穿褪色牛仔夹克、深棕色短发的男人的中近景，他仍蹲在洗衣机前；他把那团五件被染成淡粉色的男式衬衫扯开，从里面拉出一条带白色滚边的鲜红色棉质跑步短裤；他用两根手指拎着腰头把它举起来，看了一眼，然后转头看向折叠台旁的女人，说出他的台词。
+camera_lighting_and_composition:中近景，左前方，平视，85mm焦距效果，浅景深；固定机位，带轻微的手持漂移；红色短裤举在画面左侧，他的脸在右三分之一处；穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人在他肩后的折叠台旁，虚焦柔和；日光灯的白光从上方均匀照下。
+motion_and_physical_logic:5.3秒时他的手指在粉色衣团里摸到红色短裤。6.0秒时他拎着腰头把它提起来，短裤垂着，滴着水。6.8秒时他把头转向折叠台。7.2秒时他的嘴唇张开，8.2秒时合上。8.3秒时他的眉毛扬起并保持扬起。
+
+reference_identifiers:ref_man | ref_red_shorts | ref_pink_shirts | ref_woman | ref_laundromat
+
+audio_event_identifiers:audio_laundromat_bed | audio_line_01
+
+## shot_timeline3
+
+shot_identifier:shot_03_her_comeback
+
+time_range_seconds:9.0 | 14.0
+scene_reference_identifier:ref_laundromat
+shot_caption:切到穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人的特写，她站在折叠台旁，手里拿着一条叠了一半的毛巾；她看到红色短裤，愣了一拍，脸颊微微泛红；接着她抿了抿嘴唇，歪了歪头，带着狡黠的半笑说出她的台词。
+camera_lighting_and_composition:特写，右前方，平视，85mm焦距效果，浅景深；镜头缓慢推近；她的脸位于左三分之一处；自动售货机的暖琥珀色光从后方勾勒出她的发丝，日光灯的柔和白光从前方照亮她的脸；背景的洗衣机虚化成柔和的光斑。
+motion_and_physical_logic:9.2秒时她叠毛巾的手停住。9.8秒时她的眼睛微微睁大，目光扫向短裤又回到他身上。10.6秒时她抿起嘴唇，头微微一歪。11.0秒时她的嘴唇张开，12.8秒时合上。13.0秒时一个半笑在她脸上停留下来。
+
+reference_identifiers:ref_woman | ref_laundromat
+
+audio_event_identifiers:audio_laundromat_bed | audio_line_02
+
+## shot_timeline4
+
+shot_identifier:shot_04_five_shirts
+
+time_range_seconds:14.0 | 18.5
+scene_reference_identifier:ref_laundromat
+shot_caption:切到过肩中景：穿褪色牛仔夹克、深棕色短发的男人已经走到折叠台前，隔着台子站在穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人对面，一手拿着一件五件被染成淡粉色的男式衬衫中的衬衫，一手拿着一条带白色滚边的鲜红色棉质跑步短裤；他语气平淡地说出他的台词，把红色短裤递给她；她接过短裤。
+camera_lighting_and_composition:中景，从女人的左后方越过她的肩膀拍摄，平视，50mm焦距效果；她的肩膀和鲨鱼夹在左侧前景中虚焦；他以四分之三侧脸朝向镜头；固定机位，带轻微漂移；日光灯的白光均匀照亮两人，后方窗户昏暗。
+motion_and_physical_logic:14.3秒时他把粉色衬衫放在折叠台上。15.0秒时他的嘴唇张开，16.6秒时合上。16.8秒时他把红色短裤递过去。17.4秒时她的手抓住短裤的腰头，他在她抓牢之后才松手。17.9秒时她把短裤收到身侧。
+
+reference_identifiers:ref_man | ref_woman | ref_pink_shirts | ref_red_shorts | ref_laundromat
+
+audio_event_identifiers:audio_laundromat_bed | audio_line_03
+
+## shot_timeline5
+
+shot_identifier:shot_05_dinner_offer
+
+time_range_seconds:18.5 | 23.0
+scene_reference_identifier:ref_laundromat
+shot_caption:切到穿宽大奶油色开衫、栗色头发用鲨鱼夹盘起的女人的特写；她把红色短裤藏到身后，身体微微前倾靠近他，挑起一边眉毛，说出她的台词。
+camera_lighting_and_composition:特写，左前方，平视，85mm焦距效果，浅景深；固定机位，带轻微的手持漂移；她的脸位于右三分之一处；自动售货机的琥珀色光从后方照亮她的发丝，日光灯的柔和白光照亮她的脸。
+motion_and_physical_logic:18.8秒时她把短裤藏到身后。19.2秒时她身体微微前倾。19.6秒时她的嘴唇张开，21.2秒时合上。21.4秒时她的一边眉毛扬起，嘴角上扬并保持。
+
+reference_identifiers:ref_woman | ref_red_shorts | ref_laundromat
+
+audio_event_identifiers:audio_laundromat_bed | audio_line_04
+
+## shot_timeline6
+
+shot_identifier:shot_06_two_dinners
+
+time_range_seconds:23.0 | 30.0
+scene_reference_identifier:ref_laundromat
+shot_caption:切到穿褪色牛仔夹克、深棕色短发的男人的特写；他拿起一件五件被染成淡粉色的男式衬衫中的衬衫贴在胸前，低头看了看颜色，又抬眼看她，停顿片刻，说出他的台词；笑容在他脸上慢慢展开，他轻轻摇了摇头，把粉色衬衫在胸前抚平，动作一直持续到最后一帧。
+camera_lighting_and_composition:特写，右前方，平视，85mm焦距效果，浅景深；镜头缓慢推近；他的脸位于左三分之一处，粉色衬衫在画面下方；日光灯的柔和白光照亮他的脸，背景的自动售货机虚化成暖琥珀色的椭圆光斑。
+motion_and_physical_logic:23.4秒时他举起衬衫贴在胸前，低头看它。24.6秒时他抬眼看向她。25.6秒时他的嘴唇张开，26.8秒时合上。27.0秒时笑容在他脸上展开。28.0秒时他轻轻摇头，用一只手把粉色衬衫在胸前抚平，笑容不变，动作一直延续到最后一帧。
+
+reference_identifiers:ref_man | ref_pink_shirts | ref_laundromat
+
+audio_event_identifiers:audio_laundromat_bed | audio_line_05
+
+# audio_event_timeline
+
+## audio_event_timeline1
+
+audio_event_identifier:audio_laundromat_bed
+event_type:ambient
+
+time_range_seconds:0.0 | 30.0
+source_reference_identifier:ref_laundromat
+audio_caption:烘干机持续运转的低沉嗡嗡声和滚筒有节奏的翻转声，音量低而稳定，在整个场景中保持不变。
+synchronization_note:贯穿所有镜头，在每次硬切时保持连续。
+
+## audio_event_timeline2
+
+audio_event_identifier:audio_washer_fabric
+event_type:foley
+
+time_range_seconds:0.0 | 5.0
+source_reference_identifier:ref_pink_shirts
+audio_caption:洗衣机门的一声咔哒，随后是湿棉布被拉出时沉重柔和的啪嗒声和滴水声。
+synchronization_note:与shot_01_pink_reveal中男人从洗衣机里拉出每件衬衫的动作同步。
+
+## audio_event_timeline3
+
+audio_event_identifier:audio_line_01
+event_type:dialogue
+
+time_range_seconds:7.2 | 8.2
+source_reference_identifier:ref_man
+audio_caption:约28岁的男声，温暖的中音，语气困惑又有点无奈，近距离收音；用英语说出。
+spoken_text:Is that yours?
+synchronization_note:ref_man的唇形与shot_02_red_shorts中的每个词完全吻合；7.2秒前和8.2秒后嘴唇闭合；每次只有一个人说话。
+
+## audio_event_timeline4
+
+audio_event_identifier:audio_line_02
+event_type:dialogue
+
+time_range_seconds:11.0 | 12.8
+source_reference_identifier:ref_woman
+audio_caption:约27岁的女声，略带沙哑的温暖嗓音，俏皮、自信，带着压住的笑意，近距离收音；用英语说出。
+spoken_text:Pink's a strong color on you.
+synchronization_note:ref_woman的唇形与shot_03_her_comeback中的每个词完全吻合；11.0秒前和12.8秒后嘴唇保持不动；每次只有一个人说话。
+
+## audio_event_timeline5
+
+audio_event_identifier:audio_line_03
+event_type:dialogue
+
+time_range_seconds:15.0 | 16.6
+source_reference_identifier:ref_man
+audio_caption:同一个男声，语气平淡、故作严肃，近距离收音；用英语说出。
+spoken_text:You owe me five shirts.
+synchronization_note:ref_man的唇形与shot_04_five_shirts中的每个词完全吻合；15.0秒前和16.6秒后嘴唇闭合；每次只有一个人说话。
+
+## audio_event_timeline6
+
+audio_event_identifier:audio_line_04
+event_type:dialogue
+
+time_range_seconds:19.6 | 21.2
+source_reference_identifier:ref_woman
+audio_caption:同一个女声，轻柔、调皮，语调上扬，近距离收音；用英语说出。
+spoken_text:How about one dinner?
+synchronization_note:ref_woman的唇形与shot_05_dinner_offer中的每个词完全吻合；19.6秒前和21.2秒后嘴唇保持不动；每次只有一个人说话。
+
+## audio_event_timeline7
+
+audio_event_identifier:audio_line_05
+event_type:dialogue
+
+time_range_seconds:25.6 | 26.8
+source_reference_identifier:ref_man
+audio_caption:同一个男声，停顿之后慢慢说出，带着刚刚浮现的笑意，近距离收音；用英语说出。
+spoken_text:Two dinners.
+synchronization_note:ref_man的唇形与shot_06_two_dinners中的每个词完全吻合；25.6秒前和26.8秒后嘴唇保持不动；每次只有一个人说话。
+
+generation_requirements:纯文本生成，无输入图像 | 剪切：五次，在5.0秒、9.0秒、14.0秒、18.5秒和23.0秒 | 台词：五句，全部用英语说出；音乐：无 | 1990年代35毫米彩色负片浪漫喜剧画面风格 | 可见文字数量：0；画面中没有字幕、没有水印；最后一帧动作仍在继续，没有定格，没有淡出，没有黑屏

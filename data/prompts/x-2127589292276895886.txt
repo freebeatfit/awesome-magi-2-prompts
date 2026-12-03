@@ -1,0 +1,145 @@
+# global_caption
+
+core_caption:一段18秒的冬季萌宠喜剧短片，共五个镜头：在阳光明媚的雪后后院，戴红色项圈的黑色拉布拉多幼犬第一次见到雪，它小心翼翼地闻雪，打了个喷嚏，试探着用爪子拍雪，然后全速冲刺，一头扎进一个大雪堆，最后从雪堆里钻出来，全身沾满白雪，开心地喘着气，情绪从好奇的犹豫转为纯粹的狂喜。
+format_and_structure:18秒，9:16，实时运动。五个镜头以硬切连接，切点在3.5秒、7.5秒、11.0秒和15.0秒。
+narrative_and_emotional_design:门打开，小狗站在门槛上愣住，看着满院的白雪；它低头闻雪，雪粘在鼻子上，它打了个喷嚏；它用一只爪子试探地拍了拍雪，然后跳起来扑雪；它突然全速冲向雪堆，一头扎进去消失不见，只有尾巴露在外面摇；它从雪堆里钻出来，全身雪白，只有黑鼻子和眼睛露在外面，张嘴喘气，一副快乐的样子；情绪由小狗的身体语言和越来越大的动作传达。
+visual_design:电影级真人实拍质感，带有细腻的胶片颗粒；明亮的冬日色调，白雪在阳光下闪着细小的光点，蓝天，饱和度自然；主光是低角度的冬日早晨阳光，从侧后方照来，给小狗的黑毛勾出一道亮边；低机位贴近地面，中景使用35mm焦距效果，特写使用85mm焦距效果，浅景深；雪粉在阳光中飞扬。
+audio_design:后门打开的吱呀声；小狗踩雪的轻轻嘎吱声；一声响亮又滑稽的小喷嚏；小狗兴奋的小叫声；扎进雪堆的噗的一声闷响；每一刻不超过三层声音；无音乐；无对白。
+
+continuity_requirements:戴红色项圈的黑色拉布拉多幼犬在每个镜头中保持相同的体型、毛色和红色项圈；从shot_04_dive起它身上沾满白雪 | 雪后后院保持相同的布局：后门和台阶在一侧，大雪堆在木栅栏旁 | 小狗的四条腿、耳朵、尾巴和身体在每个动作和剪切中保持形状，始终只有四条腿
+
+# reference_bank
+
+## reference_bank1
+
+reference_identifier:ref_puppy
+reference_type:character
+label:小狗
+role:第一次见到雪的小狗，故事的主角。
+description:戴红色项圈的黑色拉布拉多幼犬
+appearance_or_design:一只约四个月大的黑色拉布拉多幼犬，短短的乌黑发亮的毛，软软的耷拉耳朵，大大的爪子，粗粗的尾巴，深棕色的眼睛，脖子上戴着一个红色项圈。
+
+## reference_bank2
+
+reference_identifier:ref_yard
+reference_type:setting
+label:后院
+role:整个场景发生的地方。
+description:阳光明媚的雪后后院
+appearance_or_design:一栋房子的后院，白色木门和三级木台阶通向院子，院子里覆盖着厚厚的、平整的新雪，木栅栏旁堆着一个半人高的大雪堆，几棵积雪的松树，晴朗的蓝天。
+
+# shot_timeline
+
+## shot_timeline1
+
+shot_identifier:shot_01_threshold
+
+time_range_seconds:0.0 | 3.5
+scene_reference_identifier:ref_yard
+shot_caption:阳光明媚的雪后后院的白色木门被一只手推开，戴红色项圈的黑色拉布拉多幼犬走到门槛上，突然停住，歪着头看着满院的白雪，耳朵竖起来一点。
+camera_lighting_and_composition:中景，从院子里正对着门，低角度，35mm焦距效果；固定机位；小狗在画面中央的门槛上，门框围住它；早晨的阳光照亮门前的雪，门内略暗。
+motion_and_physical_logic:0.3秒时一只手从门内推开门。1.0秒时小狗小跑到门槛上。1.6秒时它突然停下，前爪停在门槛边缘。2.4秒时它的头歪向一边，耳朵微微抬起。
+
+reference_identifiers:ref_puppy | ref_yard
+
+audio_event_identifiers:audio_door | audio_puppy
+
+## shot_timeline2
+
+shot_identifier:shot_02_sniff_sneeze
+
+time_range_seconds:3.5 | 7.5
+scene_reference_identifier:ref_yard
+shot_caption:切到戴红色项圈的黑色拉布拉多幼犬的特写：它站在最下面一级台阶上，伸长脖子低头闻雪，鼻子碰到雪，鼻尖粘上了一小撮雪；它愣了一下，然后打了一个大大的喷嚏，用力甩头。
+camera_lighting_and_composition:特写，侧面，贴近雪面的低角度，85mm焦距效果，浅景深；固定机位；小狗的头和雪面在画面中，背景的院子虚化；阳光从侧后方照来，雪粒闪着细小的光。
+motion_and_physical_logic:3.8秒时它伸长脖子，鼻子慢慢靠近雪面。4.6秒时鼻尖碰到雪，粘上一小撮雪。5.4秒时它愣住，眼睛眨了眨。6.0秒时它打了一个喷嚏，头猛地一缩，雪从鼻子上飞掉。6.6秒时它用力甩头，耳朵甩动。
+
+reference_identifiers:ref_puppy | ref_yard
+
+audio_event_identifiers:audio_puppy | audio_snow_steps
+
+## shot_timeline3
+
+shot_identifier:shot_03_paw_pounce
+
+time_range_seconds:7.5 | 11.0
+scene_reference_identifier:ref_yard
+shot_caption:切到中景：戴红色项圈的黑色拉布拉多幼犬站在院子的雪地上，用一只前爪试探地拍了拍雪，又拍了一下，然后屁股翘起，尾巴狂摇，猛地扑向雪，雪粉飞起。
+camera_lighting_and_composition:中景，正面，贴近雪面的低角度，35mm焦距效果；固定机位；小狗在画面中央，身后是平整的雪地和松树；阳光照亮飞起的雪粉。
+motion_and_physical_logic:7.8秒时它用右前爪轻轻拍雪。8.4秒时再拍一下，留下小小的爪印。9.0秒时它压低前身，屁股翘起，尾巴快速摇动。9.8秒时它向前一扑，前爪砸进雪里，雪粉飞起。
+
+reference_identifiers:ref_puppy | ref_yard
+
+audio_event_identifiers:audio_puppy | audio_snow_steps
+
+## shot_timeline4
+
+shot_identifier:shot_04_dive
+
+time_range_seconds:11.0 | 15.0
+scene_reference_identifier:ref_yard
+shot_caption:切到全景：戴红色项圈的黑色拉布拉多幼犬全速冲过雪地，耳朵向后飞，一头扎进木栅栏旁的大雪堆，整个身体消失在雪堆里，只剩下尾巴露在外面疯狂地摇。
+camera_lighting_and_composition:全景，侧面，低角度，24mm焦距效果；镜头随小狗快速横移，最后停在雪堆前；阳光下雪堆闪闪发光，扎进去时雪粉在空中爆开。
+motion_and_physical_logic:11.2秒时小狗开始冲刺，雪从爪下飞溅。12.4秒时它跃起，头朝前扎进雪堆。12.8秒时雪粉在雪堆上方炸开。13.4秒时它的身体完全消失，只有尾巴露在雪堆外面快速摇动。
+
+reference_identifiers:ref_puppy | ref_yard
+
+audio_event_identifiers:audio_snow_steps | audio_plop
+
+## shot_timeline5
+
+shot_identifier:shot_05_snow_puppy
+
+time_range_seconds:15.0 | 18.0
+scene_reference_identifier:ref_yard
+shot_caption:切到雪堆的特写：戴红色项圈的黑色拉布拉多幼犬从雪堆里钻出来，从头到脚沾满白雪，只有黑鼻子、眼睛和红色项圈露在外面，它张着嘴开心地喘气，舌头伸出来，然后用力抖动全身，雪粉四溅，动作一直持续到最后一帧。
+camera_lighting_and_composition:特写，正面，贴近雪面的低角度，85mm焦距效果，浅景深；固定机位；小狗的脸在画面中央，阳光从侧后方照来，抖落的雪粉在逆光中闪闪发光。
+motion_and_physical_logic:15.2秒时小狗的头从雪堆里钻出来。15.8秒时它的整个身体爬出来，全身雪白。16.4秒时它张嘴喘气，舌头伸出来。17.0秒时它用力抖动全身，雪粉向四周飞散，动作延续到最后一帧。
+
+reference_identifiers:ref_puppy | ref_yard
+
+audio_event_identifiers:audio_puppy | audio_plop
+
+# audio_event_timeline
+
+## audio_event_timeline1
+
+audio_event_identifier:audio_door
+event_type:foley
+
+time_range_seconds:0.3 | 1.2
+source_reference_identifier:ref_yard
+audio_caption:白色木门被推开时的吱呀声。
+synchronization_note:落在0.3秒门被推开时。
+
+## audio_event_timeline2
+
+audio_event_identifier:audio_puppy
+event_type:foley
+
+time_range_seconds:0.0 | 18.0
+source_reference_identifier:ref_puppy
+audio_caption:小狗好奇的呜呜声，一声响亮滑稽的小喷嚏，兴奋的小叫声，最后开心的喘气声。
+synchronization_note:喷嚏落在6.0秒，喘气声跟随shot_05_snow_puppy。
+
+## audio_event_timeline3
+
+audio_event_identifier:audio_snow_steps
+event_type:foley
+
+time_range_seconds:3.5 | 15.0
+source_reference_identifier:ref_yard
+audio_caption:小爪子踩在新雪上的轻轻嘎吱声，冲刺时变得又快又密。
+synchronization_note:跟随小狗的每一步和每一次扑雪。
+
+## audio_event_timeline4
+
+audio_event_identifier:audio_plop
+event_type:sound effect
+
+time_range_seconds:12.4 | 18.0
+source_reference_identifier:ref_yard
+audio_caption:扎进雪堆时噗的一声闷响，钻出来时雪块散落的沙沙声，抖动时雪粉四溅的声音。
+synchronization_note:闷响落在12.4秒扎进雪堆时，沙沙声跟随15.2秒钻出和17.0秒抖动。
+
+generation_requirements:纯文本生成，无输入图像 | 剪切：四次，在3.5秒、7.5秒、11.0秒和15.0秒 | 台词：无；音乐：无 | 明亮的冬日萌宠喜剧电影级真人实拍风格，胶片颗粒 | 可见文字数量：0；画面中没有字幕、没有水印；小狗始终只有四条腿；最后一帧动作仍在继续，没有定格，没有淡出，没有黑屏

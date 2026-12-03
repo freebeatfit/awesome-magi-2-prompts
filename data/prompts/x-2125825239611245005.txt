@@ -1,0 +1,155 @@
+# global_caption
+core_caption:一段 30 秒、共 9 个镜头的电影大片质感序列，讲述狂风骤雨的黑夜里，穿黄油布雨衣的守塔人在海崖石砌风暴灯塔内拉下锈铸铁黄铜闸刀箱、重启黄铜玻璃菲涅尔透镜组，使整座断电灯塔重新划破暴风雨夜海面，情绪从突发断电的危机骤紧过渡到破暗照明的震撼释然。
+format_and_structure:30 秒，16:9，真实时间运动。9 个镜头分别在 3.5s、6.8s、8.5s、12.2s、15.8s、17.5s、21.5s 与 25.0s 处通过硬切衔接。
+narrative_and_emotional_design:暴雨夜灯塔骤然断电陷入全黑，应急红灯急促闪烁加剧紧迫感，守塔人稳住身形眼神锁紧并用力合闸拉出电弧，巨大棱镜逐层点亮旋转投出强光刺穿雨夜海浪；情绪由红转白的强光跳变、湿透躯体动态、重型机械手感与风暴电弧声效共同推进。
+visual_design:35mm 变形宽银幕电影画质配细腻潮湿胶片颗粒；深青黑暴雨夜色被急促闪烁的猩红应急灯、蓝白电弧火花与耀眼暖白强光柱依次打破，高对比度，饱满自然饱和度；主光由闪电与红灯警报过渡至强力旋转棱镜光束；依次运用 24mm、35mm、50mm、65mm 与 85mm 焦段视角配合中等到浅景深；狂风裹挟斜织雨线与海浪水雾。
+audio_design:怒吼的大西洋狂风与暴雨猛烈抽打厚玻璃灯室声；干脆的断电继电器咔哒声、沉重黄铜拉杆卡合伴随电弧噼啪炸响以及逐渐攀升的发电机齿轮嗡鸣声；无配乐；无对白。
+continuity_requirements:穿黄油布雨衣的守塔人全程保持一致的带胡茬湿面容、贴额湿黑发、未扣兜帽、湿透亮黄雨衣与黑橡胶手套 | 海崖石砌风暴灯塔全程保持一致的斜框玻璃灯室窗格、铁质外走道与受浪拍打的礁石 | 锈铸铁黄铜闸刀箱全程保持墙面固定安装位置与手柄朝向一致 | 黄铜玻璃菲涅尔透镜组在所有切镜中保持环形棱镜层级与中心电弧灯泡完全一致
+# reference_bank
+## reference_bank1
+reference_identifier:ref_keeper
+reference_type:character
+label:守塔人
+role:在狂风冲击的灯室内手动恢复灯塔供电的唯一值守者。
+description:穿黄油布雨衣的守塔人
+appearance_or_design:四十岁末期男性，饱经风霜带胡茬的湿润面容，湿透黑发紧贴额头，厚重湿透的亮黄色防水油布雨衣高领系紧内搭深色羊毛衫，双手在 0.0s 时戴着厚实黑色绝缘橡胶手套。
+## reference_bank2
+reference_identifier:ref_breaker
+reference_type:object
+label:黄铜闸刀箱
+role:手动合闸以重启灯塔发电机的应急供电开关。
+description:锈铸铁黄铜闸刀箱
+appearance_or_design:固定在铁墙上的灰棕色铸铁配电箱，表面带有海盐锈迹，配有一根抛光厚实黄铜拉杆，在 0.0s 时处于上方断开位置。
+## reference_bank3
+reference_identifier:ref_lens
+reference_type:object
+label:菲涅尔透镜组
+role:投射出双道雪白探照强光柱的巨型旋转光学装置。
+description:黄铜玻璃菲涅尔透镜组
+appearance_or_design:两米高的圆柱形阶梯同心玻璃棱镜阵列，外嵌做旧黄铜骨架并架设于齿轮转盘上，在 0.0s 时于灯室中央熄灭静止。
+## reference_bank4
+reference_identifier:ref_lighthouse
+reference_type:setting
+label:海崖灯塔
+role:矗立于狂风黑浪之上的花岗岩高塔与玻璃灯室空间。
+description:海崖石砌风暴灯塔
+appearance_or_design:室外为黑湿花岗岩高塔立于白浪翻滚的锯齿海崖；室内为圆形灯室，四周镶满倾泻雨水的斜格钢框玻璃窗、潮湿涂漆铁墙、门旁急促闪烁的红色应急壁灯，窗外是漆黑暴风大海。
+# shot_timeline
+## shot_timeline1
+shot_identifier:shot_01_blackout_exterior
+time_range_seconds:0.0 | 3.5
+scene_reference_identifier:ref_lighthouse
+shot_caption:海崖石砌风暴灯塔矗立在漆黑风暴夜空下，顶端玻璃灯室微泛暖光；一道锯齿闪电劈亮拍岸白浪；在 1.4s 时灯室照明骤然熄灭陷入全黑，仅余玻璃窗内一抹微小红灯脉冲闪烁至切镜。
+camera_lighting_and_composition:左前方视角低角度仰拍全景，24mm 焦段深景深视角；固定机位牢牢仰锁崖边灯塔顶端；0.7s 处短暂冷蓝闪电劈亮随后归于黑云剪影，下方白浪翻涌；居中竖向构图。
+motion_and_physical_logic:在 0.4s 时，一道巨大白浪狠狠砸上海崖石砌风暴灯塔底端礁石。在 1.4s 时，顶层灯室照明在一帧内彻底断灭。密集的横向暴雨从左向右抽打过漆黑画面并持续至 3.5s。
+reference_identifiers:ref_lighthouse
+audio_event_identifiers:audio_gale_storm | audio_power_cut
+## shot_timeline2
+shot_identifier:shot_02_red_room_brace
+time_range_seconds:3.5 | 6.8
+scene_reference_identifier:ref_lighthouse
+shot_caption:切至海崖石砌风暴灯塔昏暗内部，仅靠猩红壁灯闪烁照明；穿黄油布雨衣的守塔人用戴手套的手撑住震颤的铁墙稳住身形，转头锁定墙上的锈铸铁黄铜闸刀箱，随后大步迈向前就位直至切镜。
+camera_lighting_and_composition:右前方视角平视机位中景，35mm 焦段中等景深视角；轻微平稳的手持微晃随他侧向迈步跟拍一步；闪烁的猩红应急光扫过湿亮黄雨衣与身后流雨的玻璃窗；斜向纵深构图引向墙面闸刀箱。
+motion_and_physical_logic:在 3.8s 时，穿黄油布雨衣的守塔人抬起戴手套的左手离开湿冷铁栏，双靴在风暴震动中大步踩稳。在 4.9s 时，他转身面向锈铸铁黄铜闸刀箱稳健迈进两步，在 6.4s 时站定于箱前保持至 6.8s。
+reference_identifiers:ref_keeper | ref_breaker | ref_lighthouse
+audio_event_identifiers:audio_gale_storm | audio_red_pulse
+## shot_timeline3
+shot_identifier:shot_03_keeper_resolve
+time_range_seconds:6.8 | 8.5
+scene_reference_identifier:ref_lighthouse
+shot_caption:切至海崖石砌风暴灯塔内的面部大特写，穿黄油布雨衣的守塔人顶着猩红频闪灯光紧绷站定；雨水自他眉骨滑落，下颌线咬紧绷直，在发力前急促深吸一口气。
+camera_lighting_and_composition:左前方视角平视机位特写，85mm 焦段浅景深视角；固定机位牢牢锁死他的双眼与下颌；有节奏的猩红灯光打亮半张湿润面孔，身后挂满雨珠的灯室玻璃虚化；左三分之一紧致视线构图。
+motion_and_physical_logic:在 7.0s 时，冷冽雨水珠顺着穿黄油布雨衣的守塔人的脸颊干脆滑落。在 7.4s 时，他的咬肌骤然收紧、眉峰下压聚神；在 7.9s 时，他的胸口快速吸气抬升并稳稳憋住至 8.5s。
+reference_identifiers:ref_keeper | ref_lighthouse
+audio_event_identifiers:audio_gale_storm | audio_red_pulse
+## shot_timeline4
+shot_identifier:shot_04_throw_breaker
+time_range_seconds:8.5 | 12.2
+scene_reference_identifier:ref_lighthouse
+shot_caption:切至装在海崖石砌风暴灯塔内墙上的锈铸铁黄铜闸刀箱近景特写；穿黄油布雨衣的守塔人用戴黑手套的右手紧握上方高举的黄铜拉杆并狠狠拉到底；箱槽爆出蓝白电火花，头顶白炽工作灯闪烁亮起直至切镜。
+camera_lighting_and_composition:右前方视角平视机位特写，65mm 焦段中等景深视角；随发力蓄势缓慢平滑向前推轨逼近黄铜拉杆；10.1s 前由红闪主导，合闸瞬间骤然爆出蓝白电弧强光并接通头顶暖白工作灯；紧凑前景构图。
+motion_and_physical_logic:在 8.8s 时，穿黄油布雨衣的守塔人戴黑手套的手稳稳包住锈铸铁黄铜闸刀箱上方的拉柄。在 9.4s 时，他的小臂绷紧肌肉并压上全身重量笔直向下狠拉；在 10.1s 时，拉杆卡入底槽并爆出一簇蓝白火花，手套紧握拉杆保持至 12.2s。
+reference_identifiers:ref_keeper | ref_breaker | ref_lighthouse
+audio_event_identifiers:audio_gale_storm | audio_breaker_slam
+## shot_timeline5
+shot_identifier:shot_05_lens_ignition
+time_range_seconds:12.2 | 15.8
+scene_reference_identifier:ref_lighthouse
+shot_caption:切至海崖石砌风暴灯塔内低角度仰拍中景，正对着黄铜玻璃菲涅尔透镜组，穿黄油布雨衣的守塔人退步仰望；中央电弧灯丝从暗橙迅速升腾至耀眼纯白，把明亮的旋转光带泼洒在湿润铁壁与雨衣上。
+camera_lighting_and_composition:左前方视角低角度仰拍中景，35mm 焦段中等景深视角；随透镜点亮平稳缓慢向左横移轨；强烈纯白中心眩光穿过同心玻璃棱镜环，在他的黄色油布雨衣上投下高速掠过的明亮光带；极具压迫感的仰角建筑构图。
+motion_and_physical_logic:在 12.5s 时，黄铜玻璃菲涅尔透镜组核心电弧灯从琥珀色急速飙亮为刺眼纯白，底座转盘同时顺时针启动旋转。在 13.8s 时，穿黄油布雨衣的守塔人抬起一只小臂微挡强光并向墙边退后一步，站定至 15.8s。
+reference_identifiers:ref_keeper | ref_lens | ref_lighthouse
+audio_event_identifiers:audio_gale_storm | audio_turbine_spool
+## shot_timeline6
+shot_identifier:shot_06_gear_sweep
+time_range_seconds:15.8 | 17.5
+scene_reference_identifier:ref_lighthouse
+shot_caption:切至海崖石砌风暴灯塔内黄铜玻璃菲涅尔透镜组底座的黄铜驱动齿轮微距特写；涂油的黄铜齿牙匀速稳健咬合转动，一道耀眼白光柱直接横扫过摄影机正面带来干净的光学眩光过渡直至切镜。
+camera_lighting_and_composition:左侧面视角平视机位特写，85mm 焦段浅景深视角；固定机位牢牢锁定咬合的黄铜齿轮；细腻金属高光在油亮齿面上流转，直到 17.1s 一道炽白棱镜光束横扫画面；紧凑细节构图。
+motion_and_physical_logic:在 16.0s 时，黄铜玻璃菲涅尔透镜组下方厚重的黄铜伞齿轮匀速稳定咬合旋转，平稳带动上方环阵顺时针加速而不晃动。在 17.1s 时，一道明亮棱镜反光横扫漆黑画面直到 17.5s。
+reference_identifiers:ref_lens | ref_lighthouse
+audio_event_identifiers:audio_gale_storm | audio_turbine_spool
+## shot_timeline7
+shot_identifier:shot_07_beam_pierces_gale
+time_range_seconds:17.5 | 21.5
+scene_reference_identifier:ref_lighthouse
+shot_caption:切至海崖石砌风暴灯塔玻璃灯室外侧的铁质走道外景，内部黄铜玻璃菲涅尔透镜组正高速旋转；一道凝实刺目的雪白探照强光柱猛然刺出玻璃窗射入暴风夜空，把狂暴斜飞的雨水照成无数银亮光丝。
+camera_lighting_and_composition:右前方视角平视机位全景，35mm 焦段深景深视角；沿着湿滑铁走道从发光灯室前平稳缓慢向后拉轨；炽烈冷白光柱斜切穿破画面，雨滴在光锥中剧烈闪烁飞溅；凌厉对角线构图。
+motion_and_physical_logic:在 17.7s 时，黄铜玻璃菲涅尔透镜组投出的双道雪白强光柱扫过海崖石砌风暴灯塔湿润外墙与夜空。密集暴雨斜劈穿过发光光锥，朝开阔大海闪耀倾泻直到 21.5s。
+reference_identifiers:ref_lens | ref_lighthouse
+audio_event_identifiers:audio_gale_storm
+## shot_timeline8
+shot_identifier:shot_08_keeper_relief
+time_range_seconds:21.5 | 25.0
+scene_reference_identifier:ref_lighthouse
+shot_caption:切至海崖石砌风暴灯塔内部侧面中景，呈现穿黄油布雨衣的守塔人站在正在旋转的黄铜玻璃菲涅尔透镜组旁；纯净旋转光束掠过他挂满水珠的脸庞，他松手搭住护栏长舒一口气。
+camera_lighting_and_composition:右侧面视角平视机位中景，50mm 焦段中等景深视角；固定机位稳稳收入他的侧脸轮廓与身旁旋转玻璃棱镜边缘；明亮扫射的白光依次刷过湿黄雨衣与窗上镀银雨痕；干净的三分法侧面构图。
+motion_and_physical_logic:在 21.9s 时，穿黄油布雨衣的守塔人将戴手套的双手松弛搭在黄铜玻璃菲涅尔透镜组旁的铁护栏上。在 22.8s 时，他的双肩随呼气缓缓下沉，目送光柱扫向窗外，雨水从雨衣下摆不断滴落至 25.0s。
+reference_identifiers:ref_keeper | ref_lens | ref_lighthouse
+audio_event_identifiers:audio_gale_storm
+## shot_timeline9
+shot_identifier:shot_09_cliff_finale
+time_range_seconds:25.0 | 30.0
+scene_reference_identifier:ref_lighthouse
+shot_caption:切至高角度航拍大全景俯瞰狂暴风暴中的海崖石砌风暴灯塔，黄铜玻璃菲涅尔透镜组高踞黑礁之上；双道笔直耀眼的雪白探照强光柱平稳横扫沸腾白浪与漆黑海面，最后 1.0s 宏大对称构图保持平稳定格。
+camera_lighting_and_composition:左前方视角高角度俯拍全景，24mm 焦段深景深视角；平稳缓慢的空中向后拉远运镜，从崖顶灯塔逐渐拉向漆黑暴风夜空；炽烈双白光柱横扫翻涌白浪与湿黑悬崖岩石；宏大对称海岸构图并在最后 1.0s 保持稳定。
+motion_and_physical_logic:在 25.3s 时，汹涌白浪狠狠拍碎在海崖石砌风暴灯塔黑礁基座上，同时塔冠内由黄铜玻璃菲涅尔透镜组驱动的双道雪白光柱平稳扫过海面。在 28.8s 时，双光柱斜向稳稳掠过海浪白沫，构图平静收束至 30.0s。
+reference_identifiers:ref_lens | ref_lighthouse
+audio_event_identifiers:audio_gale_storm
+# audio_event_timeline
+## audio_event_timeline1
+audio_event_identifier:audio_gale_storm
+event_type:ambient
+time_range_seconds:0.0 | 30.0
+source_reference_identifier:ref_lighthouse
+audio_caption:低沉怒吼的海洋狂风、拍碎悬崖的巨浪与狂暴抽打雨声，室外镜头中饱满开阔，进入厚铁框玻璃灯室的室内镜头后转为低闷隔音质感。
+synchronization_note:音量与高频明暗随 3.5s、17.5s、21.5s 与 25.0s 每次内外景硬切干脆切换。
+## audio_event_timeline2
+audio_event_identifier:audio_power_cut
+event_type:sound effect
+time_range_seconds:1.3 | 1.9
+source_reference_identifier:ref_lighthouse
+audio_caption:沉重的金属继电器「咔哒」跳闸声，紧接着电流低鸣急促下滑直至彻底静默。
+synchronization_note:跳闸声精准落在 1.4s 处，对应 shot_01_blackout_exterior 灯塔照明骤灭瞬间。
+## audio_event_timeline3
+audio_event_identifier:audio_red_pulse
+event_type:sound effect
+time_range_seconds:3.5 | 8.5
+source_reference_identifier:ref_lighthouse
+audio_caption:每 1.2s 响起一次的轻促电路继电器脉冲嘀嗒声，与猩红应急壁灯闪烁节奏严格同频。
+synchronization_note:每一次轻促嘀嗒声都对准 shot_02_red_room_brace 与 shot_03_keeper_resolve 中猩红应急灯闪亮瞬间。
+## audio_event_timeline4
+audio_event_identifier:audio_breaker_slam
+event_type:foley
+time_range_seconds:9.4 | 11.2
+source_reference_identifier:ref_breaker
+audio_caption:厚重金属拉杆沉闷滑落卡入底槽的工业重击声，伴随一记干脆刺耳的蓝白电弧噼啪炸响。
+synchronization_note:重击锁死声与电弧炸响在 10.1s 同时炸出，对应 shot_04_throw_breaker 闸刀到位瞬间。
+## audio_event_timeline5
+audio_event_identifier:audio_turbine_spool
+event_type:foley
+time_range_seconds:12.2 | 17.5
+source_reference_identifier:ref_lens
+audio_caption:低沉厚重的发电机启动轰鸣平滑攀升，化作转盘满速运转后均匀清脆的黄铜齿轮咬合轻响。
+synchronization_note:从 12.2s 开始在 shot_05_lens_ignition 内加速爬升，并在 shot_06_gear_sweep 中贴近呈现清脆金属齿响。
+generation_requirements:纯文生视频，守塔人、黄铜闸刀箱、菲涅尔透镜组与石砌灯塔全程高度一致 | 切镜次数：8 次，分别位于 3.5s、6.8s、8.5s、12.2s、15.8s、17.5s、21.5s 与 25.0s | 对白：0 句，无配乐，仅保留暴风海浪环境音与写实机械电弧拟音 | 风格：35mm 变形宽银幕电影画质，潮湿胶片颗粒 | 画面可见文字：0 处 | 画面无多余人物、无屏幕字幕、除第 2 镜外无手持晃动、无齿轮融化或光柱错位

@@ -1,0 +1,38 @@
+THE LAST BRIDGE — 30s
+
+REFERENCES:
+"Aster" — the woman in white armor, wingless version. Same person as "Aster_wings".
+"Aster_wings" — the same woman with her white wings.
+"Corvin" — the man in black armor, wingless version. Same person as "Corvin_wings".
+"Corvin_wings" — the same man with his black wings.
+"Rooftops" — the floating rooftop city and the long stone bridge.
+"SkyRuins" — the field of floating rocks and ruins above the clouds.
+"Shard" — the glowing crystal shard she carries.
+
+GLOBAL STYLE: High-end stylized 3D animation, AAA game cinematic trailer style, painterly hand-crafted textures, soft stylized skin shading, realistic adult proportions, warm golden late-afternoon sunlight, long shadows, sea of clouds below, rich cinematic color, fast high-energy action.
+
+KEEP UNCHANGED: Do not alter faces, hair, outfits, colors or designs from the references. Neither of them has wings until the leap off the bridge; after the leap both keep their wings to the end. Open MID-ACTION, no establishing shot.
+
+RULES:
+1. Characters are always shown in close-ups, medium close-ups and medium shots, large in the frame. No wide or distant shots of the characters; a wider shot is allowed only from directly behind them.
+2. He is always close behind her and gaining — never out of the shot for long during the chase.
+3. The bridge crumbles behind her — stones break loose and fall into the clouds as they run.
+4. Every floating rock stays in place for the whole shot — no rock appears, vanishes or pops in mid-shot; the rocks only drift slowly.
+5. Bodies stay anatomically correct at every moment, especially in flight: one head always on top of the neck, two arms, two legs, the wings attached to the upper back at the shoulder blades. During turns, rolls and dives the whole body rotates as one solid unit — limbs never swap places, bend the wrong way, stretch, merge or morph.
+
+BEATS:
+0–3s — Low-angle medium shot straight into the blazing sun: "Corvin", dark against the light, sprints along the roof ridge toward camera, his boots smashing loose tiles that fly past the lens. Whip pan to "Aster" ahead of him, "Shard" clutched to her chest.
+3–7s — Side tracking medium shot: she drops onto the steep tiled slope and slides down it on her boots, tiles shattering and spraying up in a trail of dust; he slides down right behind her, closing the gap. Close-up: his gloved hand reaches out and his fingertips brush the ends of her flying white hair. She vaults over a chimney; he crashes straight through the chimney's loose bricks after her, bursts out of the dust cloud and shouts after her, furious and fierce: "You can't hide from me!"
+7–10s — Rear tracking shot from behind both of them: she leaps the gap from the last rooftop onto the narrow stone bridge and keeps running, he lands right behind her. Low tracking shot at boot level: stones crack and drop away into the clouds under their heels.
+10–14s — Medium tracking shot from the side and slightly behind: the bridge ends in broken stone ahead. She runs straight off the edge into the open sky, and her huge white wings burst open from her back ("Aster_wings"). Rear shot: he reaches the very edge and leaps only at the last stone, his black wings unfurling with a heavy whoosh ("Corvin_wings"), while she is already flying ahead of him in the same frame, her white wings beating against the golden clouds.
+14–19s — Medium tracking shots in the air through "SkyRuins": she barrel-rolls between two floating rocks, he follows wing-tip to wing-tip and gains on her with every wingbeat. Close-up: his outstretched hand is inches from her boot, almost catching her.
+19–21s — Medium close-up: to escape his hand she cuts a razor-sharp turn and slams shoulder-first into a floating rock; white feathers burst from her wing on impact, and the jolt knocks the shard out of her hand. It spins away, glowing, and falls toward the clouds.
+21–25s — Both fold their wings and drop into a steep vertical dive after the falling shard; side tracking shot plunging down with them, clouds rushing up, hair and feathers whipping. Slow motion: their hands close on the shard at the same moment, palm over palm.
+25–28s — Mid-dive tug of war: neither lets go, both pulling, faces inches apart, defiant eyes locked. Extreme close-up of the shard: a crack splits across it with a sharp glassy snap and white-gold light bleeds through. They both look at the crack, then at each other, and say at exactly the same time, breathless: "Oh no."
+28–30s — The shard bursts into a blinding flash of white-gold energy that swallows them both completely; the light keeps swelling and swirling, loose white and black feathers spinning through it, the motion continuing.
+
+CAMERA: Low angle into the sun, whip pan, side and rear tracking at speed, boot-level tracking on the bridge, close aerial tracking through the rocks, a plunging side tracking shot down the dive, extreme close-ups on the crack and their eyes.
+LOOK: Warm gold sun against her white and his black, deep blue sky, soft clouds below, a white-gold flash flooding the frame at the end.
+AUDIO: Driving epic hybrid orchestral trailer soundtrack — pounding drums, fast pulsing strings and heavy brass hits, building in intensity through the rooftop chase, the leap and the dive; the music cuts out for a split second of near silence at the sharp glassy crack of the shard, then slams back with one huge hit on the burst of energy. Under the music: smashing and sliding roof tiles, running boots, crumbling chimney bricks, cracking and falling stones, the heavy whoosh of wings opening, rushing wind and wingbeats, the thud of her shoulder against rock. Both dialogue lines clear above the music.
+AVOID: text, subtitles, black bars, letterbox, fade to black, black frames, freeze frame, wide or distant shots of the characters from the front, wings before the leap, extra wings, duplicate characters, distorted faces, body deformation, upside-down or inverted bodies, legs in place of the head, extra or missing limbs, twisted or stretched limbs, rocks appearing or disappearing.
+FORMAT: 16:9, 30s, dynamic motion, sharp focus, edge-to-edge frame. The action keeps moving through the final half second.

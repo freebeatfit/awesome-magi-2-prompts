@@ -1,0 +1,79 @@
+[Generation Goal]
+One continuous fight in the late afternoon at a huge downtown intersection. A colossal stone beast smashes through the elevated train viaduct and charges down the avenue while a crowd flees past Nova. It attacks her again and again with its fists, a hurled taxi and two blasts of green plasma breath from its mouth. Nova dodges in the air, hits back with a volley of blasts, then meets its second breath head-on with her full beam. The two beams lock in the middle of the avenue; Nova overpowers the green breath, drives her beam into the beast's mouth and chest, and finishes with a diving strike that brings it crashing down in front of the tower of giant screens.
+
+[Reference Material Roles]
+@[Image 1] defines only Nova: a 25-year-old woman, 1.7 m tall, platinum white pixie cut with darker roots, pale ice-blue eyes, faint freckles, black boiled-leather armour plates on shoulders, chest, forearms and shins over a black quilted suit, a high leather collar, blued-steel gauntlet knuckles, fingerless gloves, a wide black belt with pouches, black boots, an old scar line across the left forearm plate. 100% matches the reference.
+@[Image 2 ]defines only the beast: an alligator-snapping-turtle head with a hooked, chipped dark horn beak and wet dark amber eyes, a silverback-gorilla body that charges on its knuckles, hexagonal charcoal basalt plates set like pangolin scales with thin dull orange molten seams between them, folded grey elephant-like hide at the elbows, wrists and neck, a snapped steel street-lamp pole and twisted rusty rebar embedded in its left shoulder, concrete and asphalt chunks stuck to its forearms. 100% matches the reference. Its body, surfaces and colours come from @[Image 2]; its surroundings come from @[Image 3].
+@[Image 3] defines only the place and its light: the downtown intersection, the skyscrapers, the elevated train viaduct across the far side, the tower wrapped in giant colour screens straight ahead, the abandoned yellow taxis with open doors on the left, the bus stopped across the lanes, the crosswalk stripes, and the low late-afternoon sun shining down the avenue between the towers.
+
+[Scale — the point of the shot]
+The beast is 30 m tall at the shoulder hump: as tall as a ten-storey building, twice the height of the elevated viaduct, half the height of the screen tower. Its head alone is the size of a city bus; each fist is bigger than a bus. Standing, Nova reaches only halfway up one of its planted knuckles. Even when she flies 5 m up she is smaller than its forearm. When it rears up its head is level with the tenth floor of the towers. The camera always looks up at it, and its body fills most of the frame height whenever it is close.
+
+[Fight Style Lock]
+The beast fights like an enraged silverback: every attack is heavy and committed, the whole body thrown behind it, with a short visible wind-up before each blow so every hit reads clearly. Its blows land with full weight: asphalt bursts, cars flip, glass explodes, the ground jumps. Nova never trades fist blows with it: she moves fast and light, staying out of reach by short bursts of flight, and strikes with energy from her palms; her strikes are as powerful as its blows. Every attack gets an immediate answer.
+
+[The Green Breath — drawn exactly this way every time]
+BUILD-UP: a deep green light kindles in the beast's throat and runs along every molten seam of its body from the tail end forward to the neck, turning the seams from dull orange to bright acid green, plate by plate, in one second; its beak opens wide and green light pours out between the teeth of the beak.
+BREATH: a thick, straight, roaring column of green plasma, as wide as a bus, pours from its open beak: a white-green core inside a churning acid-green sheath with ragged edges of heat shimmer. Everything it touches flashes, melts and bursts into green-tinged fire; the air around it ripples with heat.
+AFTER: when the breath stops, the seams fade back to dull orange from the neck backward, and green smoke curls out of its beak.
+
+[Nova's Energy — drawn exactly this way every time]
+CHARGE: pale blue-white light gathers in her palms into dense spheres; thin crackling arcs crawl over her blued-steel knuckles; her irises glow pale ice-blue.
+SHORT BLAST: a single bolt from one palm, a straight white-core, electric-blue line as thin as a wrist, gone in a quarter second.
+FULL BEAM: from both palms pressed together, a straight solid cylinder as thick as her torso, white-hot core, electric-blue sheath with fine spiralling filaments; it stays bright and cold blue against the warm sunlight and throws blue light on everything near it. At full power it swells to the width of a car.
+DIVE STRIKE: her whole body wrapped in a skin of blue-white light, both fists forward, she flies like a missile; on contact a ring of blue light blasts outward.
+IMPACT: a blue-white burst on the target; basalt plates crack and blow outward in heavy dark slabs, orange sparks and embers fountain, grey stone dust and smoke roll out.
+
+[Location Map]
+Foreground: the near crosswalk, damp asphalt with puddles, yellow taxis with open doors on the left.
+Every car, taxi and bus in the intersection is abandoned and parked: engines off, nobody inside, wheels still, each one standing exactly where @[Image 3] shows it.
+Midground: Nova in the open centre lanes; the bus stopped across the lanes on the right.
+Background: the elevated train viaduct crossing the avenue about 60 m ahead, and behind it the tower wrapped in giant colour screens; skyscrapers on every side rising out of the top of the frame. The low sun sits at the far end of the avenue, behind the towers.
+
+[First Frame]
+Low behind Nova's right shoulder at the near crosswalk: Nova in the lower right of frame, feet planted, facing up the avenue. Dozens of people are running toward and past the camera on both sides of her. Far ahead, the beast is already bursting through the elevated viaduct, its shoulders far above the broken deck: a whole span of concrete breaking around its chest, train-track girders bending, chunks falling to the street.
+
+[Format Mode]
+One continuous shot in real time; the camera does not cut on its own. Every change of view is a physical move of the camera.
+
+[Optics]
+84° FOV throughout: a wide worked low and close to Nova so the full height of the beast stays readable above her.
+
+[Camera]
+Handheld and fast, always on the action, at hip height and tilted up to the beast, jolted hard by every blow that lands. It travels with Nova in smooth fast arcs when she flies, keeping the horizon level apart from the jolts, so both Nova and the beast stay readable in every frame.
+
+[Event Script]
+0–3.0s — BREAKTHROUGH: the beast crashes through the viaduct, drops onto the avenue on its knuckles and charges toward Nova, the ground jumping with each stride, flattening a bus under one fist. The fleeing crowd streams past Nova and out of frame past the camera. Nova stands her ground, palms opening at her sides. END STATE: the street around Nova empty of people, the beast 25 m away and still coming, her palms glowing.
+3.0–6.0s — SMASH: the beast rears up, its head level with the tenth floor of the towers, and brings both fists down on the spot where she stands. At the last instant Nova launches upward and back 5 m into the air; the asphalt where she stood explodes into a crater wider than the avenue, cars on either side flip, slabs and puddle water spray outward. END STATE: Nova airborne beside the crater, small against the beast's buried fists.
+6.0–9.0s — SWIPE: the beast rips one fist out of the crater and swings its whole arm sideways at her, sweeping three cars across the lanes; she shoots straight up and the arm passes under her boots, the wind of it whipping her hair. END STATE: Nova hanging 5 m up to the beast's right, the beast turning its head after her.
+9.0–12.0s — FIRST BREATH: BUILD-UP, then the beast swings its head and sprays the GREEN BREATH in a sweeping arc across the avenue toward her. Nova flies sideways just ahead of the sweep; behind her a line of parked cars bursts into green-tinged fire one after another and the lower windows of a tower blow out. END STATE: the breath stops, AFTER; Nova unhurt, hovering beside the burning line of cars.
+12.0–15.0s — THROW: the beast grabs a yellow taxi and hurls it at her end over end. Nova fires a SHORT BLAST that splits the taxi in two mid-air; the burning halves fly past her on either side and smash into the asphalt behind. END STATE: Nova unhurt, already flying at the beast.
+15.0–18.0s — VOLLEY: Nova streaks along the beast's flank and fires SHORT BLASTS from both palms in rapid alternation, a dozen bolts into its face and eyes; plates burst off its cheek and skull, it rears back roaring, one eye clenched shut, and staggers two steps. END STATE: the beast reeling, head turned away; Nova hovering in front of it in the middle of the avenue, 20 m from its head.
+18.0–23.0s — BEAM CLASH: the beast turns back, BUILD-UP, and fires the GREEN BREATH straight at her. Nova presses both palms together and meets it with the FULL BEAM. The green column and the blue column collide halfway between them into a single blazing ball of churning blue and green light; a shockwave ring ripples out from it, peeling up asphalt and blowing out windows on both sides of the avenue. The green pushes the clash point toward her and Nova slides back through the air 3 m, arms shaking. Then her eyes blaze, she roars through clenched teeth, the FULL BEAM swells to the width of a car, and the blue drives the clash point back along the green column all the way into the beast's open beak. END STATE: the blue beam pouring into the beast's mouth and chest, the green breath gone.
+23.0–27.0s — FINISH: IMPACT across its face and chest: plates blast away in slabs, its head snaps back, it is thrown back on its hind legs into the base of the screen tower and the giant screens shatter and go dark in a cascade of sparks and falling panels. It drops onto one knee and both fists. Nova shoots forward in a DIVE STRIKE straight into the centre of its stripped chest; a ring of blue light blasts outward, the beast collapses forward onto its belly across the avenue, its head crashing down onto the asphalt. END STATE: the beast lying flat, chest cracked open, its seams fading from green to dull orange; dust and smoke rolling over the intersection.
+27.0–30.0s — AFTERMATH: Nova drops out of the dust and lands on a slab of broken asphalt right in front of the beast's head, which is as big as a bus beside her. Steam rises from her gloves; she breathes hard and stands upright, right palm still glowing, watching it. The beast's one open amber eye stays fixed on her, a last curl of green smoke rising from its beak. END STATE: Nova small and upright beside the enormous fallen head, the sun behind the towers rim-lighting her hair, both of them still.
+
+[Performance]
+Nova is fierce and controlled: jaw set, eyes locked on the beast, breath driven through her teeth on every move. In the beam clash her face shows real strain, arms shaking, then a fierce roar as she pushes through. The beast is pure rage: beak open on every blow, amber eyes fixed on her. The crowd runs in genuine panic, every person moving away from the beast.
+
+[Physics]
+Parked vehicles stay completely still in their places; a vehicle moves only at the moment the beast, a blast, the breath or a shockwave physically hits it, and then it is thrown, crushed or burns with real weight. Real mass and impact: each fist that lands throws up asphalt, water and dust and makes the camera jump; concrete and girders fall from the viaduct with gravity; cars flip and skid; burning wrecks smoke; dust hangs in the sunbeams. Nova's flight is fast and precise, with clear take-offs and hard landings. Every part of the beast stays solid and moves around the buildings, vehicles and viaduct it touches.
+
+[Lighting]
+Late afternoon, white balance fixed at 5000K so the low sun reads warm gold. The sun shines down the avenue from the far end, behind the towers, backlighting the action: long warm beams cut through the dust and smoke, rim-lighting Nova's hair and the edges of the beast's plates in gold, while the faces of the buildings and the street between the beams lie in cool blue shade. When the green breath fires it floods everything in front of the beast with acid-green light; Nova's beam floods everything near her with cold blue-white; in the clash the avenue is split between green and blue light.
+
+[Color Grade]
+About 35% warm gold and orange: sunbeams, lit dust and haze, rim light, molten seams and embers. About 25% cool blue-grey: shaded street and building faces. About 20% near-black: Nova's armour, the basalt plates, deep shadow. About 10% electric blue-white: Nova's energy and eyes. About 10% acid green: the beast's breath and its glowing seams.
+
+[Audio]
+Diegetic sound only. The crowd's screams and running feet fading away; the crash of the viaduct breaking; pounding knuckle impacts that shake the ground; car alarms; crushing metal; the explosion of the crater; the whoosh of the swiping arm; a deep rising hum from the beast's throat before each breath and the roaring hiss of the green breath; cars bursting into flame; the screech of the thrown taxi; the sharp cracks of the blasts; the whine and roar of the full beam; the grinding, crackling roar of the beam clash and its shockwave; the shatter of the giant screens; the boom of the dive strike; the ground-shaking thud of the beast falling; Nova's strained breaths and her roar in the clash. No music.
+
+[Style]
+Photoreal daylight action footage with fine organic film grain and soft halation around the sun, the beams and the blasts; real dust and haze in the light, real skin on Nova, real pitted stone and folded hide on the beast.
+
+[Maintain Consistency]
+Nova and the beast are the only two who fight; the fleeing crowd is gone from the frame by 3.0s.
+Every parked vehicle stays in its place, wheels still, until something physically hits it; the only vehicles that move are the ones being thrown, crushed or blasted.
+The beast stays 30 m tall in every frame, twice the height of the viaduct, with the lamp pole in its left shoulder.
+Nova's face, hair and armour match @[Image1] in every frame; her energy is always blue and comes from her palms; the beast's breath is always green and comes from its mouth.
+No subtitles, no on-screen text, no watermarks.

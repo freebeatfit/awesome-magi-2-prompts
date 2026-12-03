@@ -1,0 +1,110 @@
+DURATION: Exactly 15 seconds
+FORMAT: 16:9, 4K, 60fps
+GENRE: Action blockbuster
+VISUAL: Ultra-photorealistic live-action, ARRI Alexa 65, IMAX cinematic scale, anamorphic cinematography, physically realistic VFX.
+CHARACTER REFERENCE LOCK — IMAGE 1
+Use the uploaded female portrait as the absolute facial identity reference.
+Transform the illustrated character into a believable real human actress while preserving her recognizable facial characteristics:
+Identical face shape and facial proportions.
+Same expressive almond-shaped eyes.
+Same nose, lips and natural facial details.
+Distinctive short black bob haircut with straight bangs.
+Same hair length, silhouette and fringe.
+Natural realistic skin texture, visible pores and subtle skin imperfections.
+She is an adult woman with a fearless, confident expression.
+WARDROBE: Black fitted tactical action jacket, black combat trousers, black boots and fingerless tactical gloves. Functional, elegant, athletic. No armor, no crown, no fantasy costume.
+Her weapon is a long metallic staff infused with brilliant purple electrical energy.
+Her face, hairstyle, body proportions and outfit must remain identical throughout the entire sequence.
+ENVIRONMENT
+A vast golden alpine grassland surrounded by autumn trees, natural rock formations and towering snow-covered mountains beneath dramatic golden-hour sunlight.
+Fourteen identical-design hell monsters attack her. Charred black muscular bodies, enormous horns, dorsal spikes, glowing red eyes, molten-red cracks and massive claws.
+ACTION SEQUENCE
+0.0–3.0s — PURPLE LIGHTNING BLITZ
+START MID-BATTLE!
+Ground-level wide shot. Fourteen monstrous creatures charge toward the woman through the golden grass.
+She instantly disappears in a violent purple lightning flash.
+WHIP PAN!
+She materializes between the monsters, spinning her staff through three consecutive devastating strikes: horizontal smash, diagonal reversal, overhead crushing blow.
+Each impact launches monsters backward with realistic body momentum.
+Purple lightning illuminates her face. Grass, dirt and rocks explode outward.
+3.0–5.5s — TELEPORTATION COMBAT
+Aggressive 180-degree camera orbit.
+Three monsters attack simultaneously.
+She teleports behind the first, dodges the second monster’s enormous claw, then leaps above the third.
+Mid-air, she performs a powerful spinning staff strike.
+Six translucent purple spectral staffs materialize around her, intercepting incoming monsters with synchronized strikes.
+She lands in a low sliding stance, dragging her staff across the ground.
+A semicircular purple energy shockwave blasts through the surrounding enemies.
+5.5–8.0s — DIMENSIONAL RUPTURE
+Extreme close-up of her determined eyes.
+She drives her staff into the earth.
+BOOM!
+Purple electrical fractures spread across the ground. Rocks rise into the air. Grass bends outward under the pressure.
+Twelve spectral staffs materialize in a rotating formation around her.
+She pulls her weapon upward and swings horizontally.
+A gigantic purple dimensional rift tears open across the battlefield.
+Monsters are violently pulled into the rupture, disintegrating into black smoke and glowing particles.
+Camera rapidly pushes toward the rift, then whip-pans back to her.
+8.0–11.5s — TWELVE STAFF EXECUTION
+A massive horned monster leaps directly toward her.
+She instantly teleports through its attack, appearing behind its back.
+Twelve spectral staffs orbit her at incredible speed.
+She performs a rapid three-direction teleportation combo:
+LEFT — horizontal lightning strike.
+RIGHT — diagonal crushing strike.
+ABOVE — devastating aerial downward strike.
+Simultaneously, the spectral staffs fire concentrated purple lightning projectiles at the remaining monsters.
+Multiple explosions illuminate the mountains.
+She launches vertically into the sky, leaving a spiraling purple lightning trail.
+11.5–15.0s — DIVINE THUNDER ANNIHILATION
+EXTREME LOW-ANGLE SHOT!
+All twelve spectral staffs merge into one colossal purple lightning staff above her.
+She grabs the enormous weapon with both hands.
+Purple electrical storms spiral around her body and the weapon.
+She plunges vertically toward the battlefield at supernatural speed.
+CAMERA FOLLOWS HER DESCENT!
+At 13.2 seconds, the colossal staff SMASHES into the ground.
+CATASTROPHIC PURPLE THUNDER EXPLOSION!
+A gigantic circular shockwave tears through the golden grassland.
+Rocks, earth and debris blast outward. Every remaining monster disintegrates into black smoke and glowing particles.
+At 14.2 seconds, the camera rapidly pulls into an enormous aerial wide shot, revealing the expanding purple shockwave against the majestic snow-covered mountains.
+At 14.8 seconds, purple lightning, dust and atmospheric debris engulf the frame.
+END EXACTLY AT 15 SECONDS.
+CINEMATOGRAPHY
+Extremely kinetic Hollywood action cinematography.
+Aggressive low-angle tracking shots.
+Fast whip pans following teleportation.
+Extreme close-up facial shots.
+Rapid 180-degree orbital movements.
+Dynamic aerial pursuit shots.
+Crash zooms on weapon impacts.
+Controlled speed ramps.
+Dramatic perspective distortion.
+Precise action-match cuts.
+Every camera movement must follow the actual character movement. Maintain spatial continuity and readable choreography.
+PHOTOREALISM
+Ultra-photorealistic human actress, natural skin pores, realistic facial anatomy, physically accurate hair movement, realistic fabric simulation, natural body mechanics.
+Hollywood-grade practical lighting, volumetric atmosphere, realistic destruction physics, physically grounded explosions, detailed environmental interactions.
+Golden sunlight contrasts dramatically with electric purple lightning and molten-red monster details.
+No anime aesthetics, no manga rendering, no illustration, no plastic CGI, no video-game appearance.
+AUDIO & MUSIC
+130 BPM orchestral-electronic fantasy action soundtrack.
+Aggressive cinematic brass, powerful taiko percussion, rapid strings, deep sub-bass and escalating orchestral impacts.
+Synchronized sound effects:
+Electrical teleportation discharges.
+Heavy metallic staff impacts.
+Monster roars.
+Explosive shockwaves.
+Cracking earth.
+Purple lightning thunder.
+Massive final cinematic BRAAAM.
+Music escalates continuously throughout the 15-second sequence and reaches maximum intensity at the final impact.
+STRICT CONTINUITY & NEGATIVE
+One female protagonist only.
+Preserve the exact facial identity from IMAGE 1 in every shot.
+Same bob haircut, same bangs, same facial proportions, same outfit.
+No face morphing, no gender transformation, no duplicate protagonist, no extra limbs, no deformed hands, no weapon duplication outside the specified spectral staffs.
+No random teleportation, no disconnected choreography, no frozen poses, no static camera.
+No subtitles, typography, logos or watermarks.
+ACTION PRIORITY: Immediate combat → supernatural teleportation → spectral weapons → dimensional rupture → twelve-staff combat → colossal thunderstaff impact → catastrophic shockwave.
+END EXACTLY AT 15 SECONDS, 16:9.

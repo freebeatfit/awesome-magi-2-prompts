@@ -1,0 +1,26 @@
+name: Add a MAGI-2 prompt
+description: Share a full prompt and the creator's original X post.
+title: 'Add prompt: '
+body:
+  - type: input
+    id: original-post
+    attributes:
+      label: Creator’s original X post
+      description: Link to the post with the video. Include a separate prompt link below if the creator shared it in a reply.
+      placeholder: https://x.com/creator/status/123456789
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Full prompt
+      description: Paste the prompt exactly as the creator shared it. Include the creator’s reply URL if applicable.
+    validations:
+      required: true
+  - type: input
+    id: clip-title
+    attributes:
+      label: Short English title
+      description: Describe what the viewer sees.
+    validations:
+      required: true

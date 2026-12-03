@@ -1,0 +1,243 @@
+# global_caption
+
+core_caption:一段30秒、由10个镜头组成的电影级真人实拍科幻动作段落：一台红眼刃臂的黑曜石螳螂机甲从暴风云中坠落到雨夜霓虹城市的高架公路上，一架黑色战斗机在空中变形为炮铜色骑士机甲，两者挥刃对决，直到骑士将螳螂斩倒，情绪从震惊走向胜利。
+format_and_structure:30秒，21:9，实时运动。10个镜头，硬切点在2.6秒、7.4秒、10.0秒、13.6秒、15.6秒、18.4秒、23.6秒、26.6秒和28.6秒。
+narrative_and_emotional_design:安静的雨夜，然后螳螂坠地苏醒，战斗机赶到变形，双方对峙交锋，骑士一斩定胜负；情绪由体量、光线和配乐承载。
+visual_design:商业大片胶片质感，变形宽银幕，胶片颗粒；深蓝与黑色夜景，品红和青色霓虹，橙色火花，红色机甲眼睛，高反差，湿润反光的表面；主光来自霓虹和路灯，雨丝和金属上有硬轮廓光；广角表现体量，特写用85mm焦段，亮光处有水平光晕；大雨，路面蒸汽。
+audio_design:持续的大雨声；音效与画面事件对应：撞击、变形机械声、刀刃交击、倒地声；音乐：约120 BPM的管弦电子混合动作配乐，深沉鼓点和低音铜管；无对白。
+
+continuity_requirements:红眼刃臂的黑曜石螳螂机甲始终是黑色装甲、两条刃臂和两只红眼 | 带金色面罩的炮铜色骑士机甲成形后始终是深灰装甲、金色面罩和右臂长刃 | 两者同框时螳螂在左、骑士在右 | 每个镜头都在下雨
+
+# reference_bank
+
+## reference_bank1
+
+reference_identifier:ref_mantis
+reference_type:character
+label:螳螂
+role:从天而降并最终被击败的入侵者。
+description:红眼刃臂的黑曜石螳螂机甲
+appearance_or_design:约一百米高的昆虫形机甲，光亮的黑色装甲板，接缝透出细红光，三角形头部有两只大红眼，四条细腿带钢爪，胸前两条锯齿长刃前臂。
+
+## reference_bank2
+
+reference_identifier:ref_knight
+reference_type:character
+label:骑士
+role:以战斗机形态赶到并赢得对决的守护者。
+description:带金色面罩的炮铜色骑士机甲
+appearance_or_design:先是一架哑光黑色三角翼战斗机，有金色座舱罩；变形后是约八十米高的人形机甲，深灰装甲，机翼构成肩部，头盔有发光金色面罩，右前臂可滑出一把直长刃。
+
+## reference_bank3
+
+reference_identifier:ref_city
+reference_type:setting
+label:霓虹城市
+role:战场。
+description:雨水浸透、有一条八车道高架公路的霓虹城市
+appearance_or_design:夜晚密集的高楼，挂满没有文字的品红和青色霓虹，一条架在立柱上的八车道高架公路笔直穿过楼群，路上无车，湿沥青倒映霓虹。
+
+# shot_timeline
+
+## shot_timeline1
+
+shot_identifier:shot_01_red_streak
+
+time_range_seconds:0.0 | 2.6
+scene_reference_identifier:ref_city
+shot_caption:雨水浸透、有一条八车道高架公路的霓虹城市在暴风雨中一片寂静；一道红光撕开低垂的云层，朝高架公路坠落；红光在下落中越来越亮。
+camera_lighting_and_composition:全景，正面，在公路上的低角度，35mm广角，大景深；固定机位；公路在楼群之间通向画面中央，云层在上方三分之一；红光是画面中最亮的点。
+motion_and_physical_logic:雨垂直落下。0.8秒起红光以稳定速度从画面顶部落向公路远端。
+
+reference_identifiers:ref_city | ref_mantis
+
+audio_event_identifiers:audio_rain_bed | audio_score
+
+## shot_timeline2
+
+shot_identifier:shot_02_impact
+
+time_range_seconds:2.6 | 7.4
+scene_reference_identifier:ref_city
+shot_caption:切到红眼刃臂的黑曜石螳螂机甲重重砸落在公路上，呈蹲伏姿态；混凝土在它的爪下开裂，一圈雨水和尘土向外炸开；尘土落定后它抬起头，两只红眼亮起，盯着公路远方。
+camera_lighting_and_composition:全景，左前方，低角度，35mm广角；固定机位；螳螂在左半边，公路在它身后延伸；楼宇的霓虹光照在它湿润的黑色装甲上。
+motion_and_physical_logic:2.8秒它的爪子砸在沥青上。路面向外开裂，一圈水和尘土扩散后落下。身体沉入蹲伏，3.6秒停住。5.4秒到6.2秒头部抬起，6.2秒红眼亮起。
+
+reference_identifiers:ref_mantis | ref_city
+
+audio_event_identifiers:audio_rain_bed | audio_score | audio_impact
+
+## shot_timeline3
+
+shot_identifier:shot_04_jet_arrives
+
+time_range_seconds:7.4 | 10.0
+scene_reference_identifier:ref_city
+shot_caption:切到带金色面罩的炮铜色骑士机甲，此时仍是战斗机形态，在楼群之间低空飞向高架公路；它倾斜转弯一次，然后在公路上方改平。
+camera_lighting_and_composition:全景，左后方，与战斗机同高的平视角度，35mm广角；以战斗机的速度在其后方跟拍；霓虹楼宇从两侧飞掠而过；金色座舱罩反射着霓虹。
+motion_and_physical_logic:战斗机直线飞行。8.2秒向右倾斜转弯，9.2秒改平。雨丝划过机翼。尾焰留下一道发光的轨迹。
+
+reference_identifiers:ref_knight | ref_city
+
+audio_event_identifiers:audio_rain_bed | audio_score
+
+## shot_timeline4
+
+shot_identifier:shot_05_transformation
+
+time_range_seconds:10.0 | 13.6
+scene_reference_identifier:ref_city
+shot_caption:切到带金色面罩的炮铜色骑士机甲在公路上方展开；机翼向后折成肩部，双腿向下摆出，躯干立起；它以蹲伏姿态落在公路右侧。
+camera_lighting_and_composition:中景，右侧面，低角度，35mm广角；缓慢向下摇，跟随机甲落到路面；霓虹光在移动的装甲板上闪烁。
+motion_and_physical_logic:第一阶段，10.2秒到11.0秒：机翼向后摆并锁定为肩部。第二阶段，11.0秒到11.8秒：两条腿从机身向下展开。第三阶段，11.8秒到12.6秒：躯干立起，头盔从机头升起。12.8秒双脚落地，身体沉入蹲伏。
+
+reference_identifiers:ref_knight | ref_city
+
+audio_event_identifiers:audio_rain_bed | audio_score | audio_transform
+
+## shot_timeline5
+
+shot_identifier:shot_06_visor_blade
+
+time_range_seconds:13.6 | 15.6
+scene_reference_identifier:ref_city
+shot_caption:切到带金色面罩的炮铜色骑士机甲；金色面罩亮起，一把笔直的长刃从右前臂滑出；它把刃低垂持住。
+camera_lighting_and_composition:特写，左前方，平视角度，85mm焦段，浅景深；固定机位；焦点先在面罩上，随后是右下方的刃口；青色霓虹映在灰色装甲上。
+motion_and_physical_logic:13.8秒面罩亮起金光。14.2秒到15.0秒长刃滑出到全长后停住。雨水从刃上流下。
+
+reference_identifiers:ref_knight
+
+audio_event_identifiers:audio_rain_bed | audio_score | audio_transform
+
+## shot_timeline6
+
+shot_identifier:shot_07_standoff
+
+time_range_seconds:15.6 | 18.4
+scene_reference_identifier:ref_city
+shot_caption:切到霓虹高楼之间的高架公路；红眼刃臂的黑曜石螳螂机甲站在左边，带金色面罩的炮铜色骑士机甲站在右边，相隔很远，彼此对峙；螳螂展开两条刃臂；双方保持不动。
+camera_lighting_and_composition:全景，右侧面，与路面同高的平视角度，35mm广角，大景深；固定机位；完全对称的构图，公路横贯画面，背后是楼群；左边是红眼，右边是金色面罩。
+motion_and_physical_logic:16.2秒到17.2秒螳螂把刃臂向外向上展开。两者之间的沥青上升起蒸汽。雨垂直落下。
+
+reference_identifiers:ref_mantis | ref_knight | ref_city
+
+audio_event_identifiers:audio_rain_bed | audio_score
+
+## shot_timeline7
+
+shot_identifier:shot_08_clash
+
+time_range_seconds:18.4 | 23.6
+scene_reference_identifier:ref_city
+shot_caption:切到红眼刃臂的黑曜石螳螂机甲和带金色面罩的炮铜色骑士机甲沿公路冲向对方；螳螂用右刃向下劈，骑士在画面中央用刃挡住；火花迸出，两把刃死死抵住。
+camera_lighting_and_composition:全景，正面，在路面上的低角度，35mm广角；固定机位；螳螂在左，骑士在右，在中央相遇；迸发的橙色火花照亮两台机甲。
+motion_and_physical_logic:18.6秒到19.6秒双方迈着三步沉重的步子向前冲，每一步都踩裂路面。19.8秒两刃相接。火花一次性向外喷溅后落下。双方身体停住，刃抵着刃，微微颤抖，雨水打在灼热的金属上化成蒸汽，一直僵持到23.6秒。
+
+reference_identifiers:ref_mantis | ref_knight | ref_city
+
+audio_event_identifiers:audio_rain_bed | audio_score | audio_clash
+
+## shot_timeline8
+
+shot_identifier:shot_10_decisive_cut
+
+time_range_seconds:23.6 | 26.6
+scene_reference_identifier:ref_city
+shot_caption:切到带金色面罩的炮铜色骑士机甲从僵持中扭身脱出，把刃向上挥斩；红眼刃臂的黑曜石螳螂机甲的右刃前臂被斩断，落在公路上；骑士最后把刃高高举起。
+camera_lighting_and_composition:中景，左侧面，低角度，35mm广角；固定机位；骑士在右半边，螳螂在左半边；斩口处一道明亮的火花线。
+motion_and_physical_logic:23.8秒骑士向右跨步。24.2秒到24.8秒它的刃从低向高挥过。24.8秒螳螂的前臂断开落下，25.6秒砸在路面上弹起一次。骑士保持举刃。
+
+reference_identifiers:ref_mantis | ref_knight | ref_city
+
+audio_event_identifiers:audio_rain_bed | audio_score | audio_clash
+
+## shot_timeline9
+
+shot_identifier:shot_11_collapse
+
+time_range_seconds:26.6 | 28.6
+scene_reference_identifier:ref_city
+shot_caption:切到红眼刃臂的黑曜石螳螂机甲向前倒在公路上；它的红眼熄灭；它静静躺在飞溅的水花中。
+camera_lighting_and_composition:全景，左前方，贴近路面的低角度，35mm广角；固定机位；身体朝摄影机倒下；撞击激起一道雨水浪。
+motion_and_physical_logic:26.8秒到27.6秒身体向前倾倒。27.6秒砸在沥青上，水一次性向外溅成一道浪。28.0秒眼睛暗下去。
+
+reference_identifiers:ref_mantis | ref_city
+
+audio_event_identifiers:audio_rain_bed | audio_score | audio_collapse
+
+## shot_timeline10
+
+shot_identifier:shot_12_knight_stands
+
+time_range_seconds:28.6 | 30.0
+scene_reference_identifier:ref_city
+shot_caption:切到带金色面罩的炮铜色骑士机甲独自站在雨中的公路上，刃已垂下，身后是霓虹高楼；最后一秒它保持不动。
+camera_lighting_and_composition:全景，正面，低角度，35mm广角，大景深；固定机位；骑士在画面中央，金色面罩是最亮的点，湿润的路面倒映着它的轮廓。
+motion_and_physical_logic:28.8秒刃垂到身侧。装甲上升起蒸汽。雨水从肩上流下。
+
+reference_identifiers:ref_knight | ref_city
+
+audio_event_identifiers:audio_rain_bed | audio_score
+
+# audio_event_timeline
+
+## audio_event_timeline1
+
+audio_event_identifier:audio_rain_bed
+event_type:ambient
+
+time_range_seconds:0.0 | 30.0
+source_reference_identifier:ref_city
+audio_caption:持续的大雨声和远处城市嗡鸣。
+synchronization_note:贯穿全片。
+
+## audio_event_timeline2
+
+audio_event_identifier:audio_score
+event_type:music
+
+time_range_seconds:0.0 | 30.0
+audio_caption:约120 BPM的动作配乐：合成器脉冲开场，撞击时鼓点进入，交锋时重击，斩击时终止和弦。
+synchronization_note:鼓点在2.8秒，重击在19.8秒，终止和弦在24.8秒。
+
+## audio_event_timeline3
+
+audio_event_identifier:audio_impact
+event_type:sound effect
+
+time_range_seconds:2.6 | 4.2
+source_reference_identifier:ref_mantis
+audio_caption:音爆接着巨大的金属撞击和沥青开裂声。
+synchronization_note:落在2.8秒爪子触地。
+
+## audio_event_timeline4
+
+audio_event_identifier:audio_transform
+event_type:sound effect
+
+time_range_seconds:10.2 | 15.0
+source_reference_identifier:ref_knight
+audio_caption:装甲板锁定的机械声、液压声、落地声和刃滑出的金属鸣响。
+synchronization_note:落地声在12.8秒，刃鸣在14.2秒。
+
+## audio_event_timeline5
+
+audio_event_identifier:audio_clash
+event_type:sound effect
+
+time_range_seconds:19.8 | 25.6
+source_reference_identifier:ref_knight
+audio_caption:钢铁相击的鸣响、刃相抵的摩擦声、斩切声和断臂落地声。
+synchronization_note:交击在19.8秒，斩切在24.8秒，落地在25.6秒。
+
+## audio_event_timeline6
+
+audio_event_identifier:audio_collapse
+event_type:sound effect
+
+time_range_seconds:27.6 | 28.6
+source_reference_identifier:ref_mantis
+audio_caption:巨大金属身躯砸在湿沥青上的轰响和水花声。
+synchronization_note:落在27.6秒。
+
+generation_requirements:纯文本生成 | 切点：9个 | 台词：0句 | 画面文字：0个 | 风格：照片级真实的电影真人实拍 | 只有两台机甲，没有人和车辆

@@ -1,0 +1,392 @@
+DURATION: 30 SECONDS
+
+REFERENCE:
+@ image1 — Absolute protagonist identity, facial features, hairstyle, physique, and wardrobe. Maintain full character consistency.
+
+VISUAL CORE:
+Premium Japanese live-action supernatural combat, grounded cinematic photorealism, authentic stunt performance, hyperkinetic martial arts, escalating momentum, extreme speed ramping, precision editorial cutting, dynamic bullet time, macro–micro impact freezes, physically integrated supernatural VFX, and cinematic DOF.
+
+ENVIRONMENT:
+An enormous ancient desert with towering sandstone formations, buried temple ruins, fractured monoliths, abandoned structures, and endless golden dunes.
+
+Violent winds carry fine sand across the battlefield. Harsh sunlight creates volumetric golden shafts, directional shadows, natural heat distortion, and immense atmospheric depth.
+
+ENEMIES:
+Six supernatural desert serpents with armored scales, muscular elongated bodies, and enormous fangs.
+
+Three gigantic demonic scorpions with obsidian exoskeletons, articulated claws, and segmented venomous tails.
+
+One colossal 35-meter demonic desert serpent with black-gold armored scales, curved horns, crimson eyes, and supernatural energy beneath its armor.
+
+TONE / MOOD:
+Relentless, savage, mythological, oppressive, explosive, increasingly chaotic, and overwhelmingly powerful.
+
+30-SECOND ACTION SEQUENCE
+
+[00:00–00:04] — DESERT AMBUSH
+
+The protagonist sprints diagonally down a steep desert dune.
+
+The sand behind him erupts.
+
+A gigantic serpent bursts from beneath the surface, opening its jaws toward his upper body.
+
+He plants his leading foot, lowers his center of gravity, and slides beneath the incoming jaws.
+
+Using his sliding momentum, he rotates his hips, plants one palm against the sand, and drives an explosive rising heel kick into the serpent's lower jaw.
+
+IMPACT — DUARR!
+
+MICRO FREEZE — TWO FRAMES.
+
+Extreme macro detail of heel-to-scale contact, localized compression, vibrating scales, and suspended sand particles.
+
+Immediate velocity restoration.
+
+The serpent's head violently redirects upward, its body following through muscular inertia.
+
+The protagonist lands, stumbles half a step through loose sand, recovers his balance, and accelerates.
+
+CAMERA:
+24mm ground-skimming frontal tracking, aggressive lateral interception, 85mm contact insert, explosive environmental pullback.
+
+[00:04–00:08] — PREDATOR INTERCEPTION
+
+Two serpents emerge independently from opposite dunes.
+
+One strikes toward his torso while another sweeps its tail across his legs.
+
+He redirects the first serpent's head with both forearms, absorbing the collision through his shoulders before rotating away.
+
+He jumps over the sweeping tail, retracts both knees, rotates his torso, and delivers a descending axe kick into the second serpent's skull.
+
+IMPACT — BOOOOM!
+
+The creature's head crashes into the dune, erupting sand vertically.
+
+A third serpent attacks through the rising sand cloud.
+
+The protagonist pivots, slips outside its bite trajectory, and delivers a compact elbow into its exposed jaw hinge.
+
+IMPACT — CRACK!
+
+The serpent recoils sideways as he continues running through the collapsing sand cloud.
+
+CAMERA:
+35mm frontal overtaking pursuit, low-angle lateral tracking, descending diagonal crane, 70mm impact compression, rapid overhead reveal.
+
+EDITING:
+Aggressive 4–8-frame contact inserts within readable full-body choreography.
+
+[00:08–00:12] — SCORPION COLLISION
+
+Three enormous demonic scorpions emerge from beneath the ruins.
+
+The first swings its massive claw horizontally.
+
+The protagonist ducks, plants both feet, and redirects the claw upward through forearm contact and shoulder rotation.
+
+He steps inside its reach and drives a devastating punch into the exposed joint beneath its claw.
+
+IMPACT — THOOM!
+
+The damaged claw collapses into the sand.
+
+A second scorpion thrusts its segmented tail downward.
+
+He sidesteps the stinger as it penetrates the ground.
+
+Using the embedded tail as a foothold, he compresses his supporting leg and launches upward.
+
+His airborne rotation transitions into a spinning heel kick against the scorpion's armored head.
+
+IMPACT — DUARR!
+
+BULLET TIME ACTIVATION.
+
+A rapid 120-degree camera arc reveals exact heel-to-armor contact.
+
+Sand grains, armor fragments, and vibrating exoskeleton plates become suspended.
+
+Two-frame maximum-compression freeze.
+
+Sudden kinetic release.
+
+The scorpion rotates violently, crashing into and collapsing a sandstone column.
+
+CAMERA:
+Ground-level stinger interception, vertical ascending pursuit, 120-degree bullet-time arc, aggressive 24mm destruction reveal.
+
+[00:12–00:16] — HYPERKINETIC DESERT CHAOS
+
+The remaining serpents and scorpions converge with independent attack timing.
+The protagonist accelerates through physically connected defensive and offensive movements.
+
+A serpent lunges.
+
+He slips outside its jaws and drives a rising knee into its exposed lower head.
+
+THUD!
+
+A scorpion claw approaches from the opposite direction.
+He parries and redirects its momentum into an attacking serpent.
+
+CRAAASH!
+
+Another serpent sweeps its tail toward his waist.
+He performs an evasive aerial rotation, lands against a sloping sandstone surface, and rebounds toward the creature.
+His flying side kick connects against its armored neck.
+DUARR!
+MICRO FREEZE.
+MACRO RELEASE.
+
+A directional sand shockwave erupts from the collapsing serpent.
+
+He lands with bent knees, rolls beneath another descending stinger, and rises into a powerful upward elbow against the scorpion's exposed underside.
+
+BOOOOM!
+
+CAMERA:
+Aggressive pendulum repositioning, frontal interception, ground-skimming FPV pursuit, elevated diagonal tracking, 160-degree collision orbit, rapid macro inserts.
+EDITORIAL MOMENTUM:
+Accelerating choreography interrupted by precise contact freezes, each releasing into increasingly violent acceleration.
+
+[00:16–00:20] — THE DESERT GOD AWAKENS
+
+The entire desert trembles.
+Ancient sandstone monuments collapse sequentially.
+
+An enormous moving ridge approaches beneath the dunes.
+
+A colossal demonic serpent erupts vertically, rising above the ruins as millions of sand particles cascade from its scales.
+The creature roars and drives its enormous head toward the protagonist.
+
+He sprints directly toward it.
+
+The serpent crashes into the ground.
+
+BOOOOOOM!
+
+A massive sand eruption expands across the battlefield.
+
+He escapes the descending jaws by running diagonally along a collapsing sandstone slab.
+
+Launching from its edge, he rotates his hips and delivers an airborne kick against the serpent's cheek armor.
+
+IMPACT — DUARR!
+
+The serpent's head shifts slightly, its immense mass resisting the attack.
+
+The protagonist rebounds backward, slides several meters across the sand, and recovers into a low defensive stance.
+
+CAMERA:
+18mm environmental scale reveal, aggressive frontal retreat, diagonal ascending tracking, 70mm impact compression, violent wide-angle pullback.
+
+[00:20–00:24] — BREAKING THE COLOSSUS
+
+The colossal serpent coils around the protagonist, crushing surrounding sandstone structures.
+
+It swings its armored tail horizontally.
+
+He accelerates toward a fractured monolith, plants one foot against its surface, and performs an explosive wall-assisted aerial evasion.
+
+The tail destroys the monolith beneath him.
+
+CRAAAAASH!
+
+He lands against the serpent's moving body and sprints upward along its rising neck, dynamically balancing across shifting scales.
+
+The serpent violently twists its head.
+
+He jumps away, retracts his knees, and rotates into a descending double-foot strike against an exposed armor seam.
+
+FIRST MAJOR IMPACT — DUARR!
+
+EXTREME MICRO FREEZE.
+
+100mm macro captures scale deformation, vibrating armor, compressed sand, and supernatural energy beneath the damaged surface.
+
+Two-frame impact hold.
+
+MACRO EXPANSION.
+
+The camera explosively pulls backward into a 24mm environmental wide shot.
+
+A directional shockwave travels through the serpent's neck, fracturing armor plates sequentially.
+
+The serpent crashes sideways through an ancient stone archway.
+
+The protagonist rebounds toward the collapsing ruins.
+
+CAMERA:
+Vertical scale tracking, body-mounted pursuit, 135-degree descending impact arc, extreme macro insert, explosive environmental expansion.
+
+[00:24–00:27] — KINETIC OVERDRIVE
+
+The wounded serpent rises again.
+
+Crimson supernatural energy pulses through its fractured armor.
+
+It launches one final full-body strike.
+
+The protagonist accelerates across collapsing ruins, each footstep producing concentrated sand displacement.
+
+His breathing intensifies, shoulders loosen, and hips lower.
+
+He slips beneath the enormous jaws, plants his leading foot against solid sandstone, and transfers momentum through his ankle, knee, hips, torso, shoulder, and fist.
+
+He drives a devastating rising punch beneath the serpent's exposed jaw.
+
+SECOND MAJOR IMPACT — BOOOOOOM!
+
+MICRO CONTACT FREEZE.
+
+Extreme close-up of fist-to-armor compression, progressive scale fractures, and suspended dust.
+
+MACRO ENVIRONMENTAL FREEZE.
+
+Time nearly stops across the battlefield.
+
+The camera travels through a rapid 150-degree ascending bullet-time arc.
+
+The protagonist remains naturally extended through the strike.
+
+The serpent's head rotates upward, its neck follows, and its colossal body lifts from the dunes.
+
+Sudden restoration of real-time velocity.
+
+DUAAAAARRR!
+
+Accumulated kinetic force detonates upward.
+
+A massive directional sand column erupts beneath the serpent.
+
+The protagonist compresses his legs and launches himself after the airborne creature.
+
+[00:27–00:30] — FINAL EXECUTION: HEAVEN-SHATTERING KICK
+
+The protagonist ascends alongside the airborne serpent.
+
+The creature attempts one final desperate bite.
+
+He twists outside its jaws, retracts his leading knee, counterbalances with both arms, and explosively rotates through his hips.
+
+His extended heel connects against the previously fractured skull armor.
+
+FINAL IMPACT — COMPLETE BULLET TIME.
+
+EXTREME 100mm MACRO:
+
+Heel-to-scale contact.
+Armor compression.
+Progressive fractures.
+Suspended sand particles.
+Vibrating fabric fibers.
+Supernatural pressure concentrated around the impact point.
+
+TWO-FRAME ABSOLUTE CONTACT FREEZE.
+
+The camera violently expands from extreme macro into an enormous environmental wide shot.
+
+A dynamic 170-degree descending bullet-time arc reveals the protagonist suspended beside the colossal serpent.
+
+The entire desert becomes momentarily still.
+
+Sudden full-speed kinetic release.
+
+DUAAAAAAAAARRRRRR!
+
+The serpent's fractured armor catastrophically collapses.
+
+Its enormous body is driven downward into the desert.
+
+A colossal directional shockwave expands across the dunes.
+
+Sandstone formations fracture, buried ruins collapse, and a towering wall of sand erupts skyward.
+
+The protagonist completes his airborne rotation, descends naturally, and lands in a controlled low stance.
+
+FINAL HERO SHOT:
+
+Low-angle 35mm lateral dolly toward a three-quarter close-up.
+
+He slowly rises, breathing heavily as violent winds move his wardrobe and hair.
+
+Behind him, the colossal serpent disappears beneath collapsing dunes.
+
+The enormous sand cloud expands across the horizon.
+
+HARD CUT TO BLACK.
+
+MASTER EXECUTION
+
+HUMAN PERFORMANCE:
+Authentic live-action stunt choreography, flexible joints, natural spinal rotation, shoulder articulation, hip engagement, asymmetrical posture, reactive balance correction, muscular tension, and organic breathing.
+
+Every movement flows naturally through physical momentum and realistic recovery.
+
+KINETIC CHAIN:
+Every strike originates from believable foot placement, ground reaction force, weight transfer, hip rotation, torso engagement, limb acceleration, visible contact, force transfer, follow-through, and recovery.
+
+Adapt naturally to unstable sand, shifting terrain, moving creatures, and collapsing structures.
+
+ENEMY BEHAVIOR:
+Serpents attack through muscular extension, coiling, lunging, constriction, tail sweeps, and aggressive head strikes.
+
+Scorpions use articulated claws, defensive armor, lateral movement, and descending stingers.
+
+The colossal serpent's mass creates delayed rotational reactions, powerful inertia, sequential body movement, and environmental displacement.
+
+IMPACT SYSTEM:
+Every attack produces a distinct physical reaction corresponding to contact point, direction, intensity, and target mass.
+
+Compact strikes create localized recoil.
+Rotational kicks produce sequential body displacement.
+Supernatural finishers generate directional shockwaves.
+Environmental destruction originates from physical collisions.
+
+BULLET-TIME SYSTEM:
+Progressively escalate from localized two-frame micro freezes into complex spatial bullet time.
+
+Mid-sequence impacts introduce moving orbital bullet time.
+
+The final three impacts combine extreme macro photography, environmental time suspension, dynamic camera movement, and explosive velocity restoration.
+
+Freeze at maximum compression, then immediately release accumulated momentum.
+
+CAMERA SYSTEM:
+Aggressive frontal overtaking, ground-skimming pursuit, lateral interception, vertical ascending tracking, diagonal aerial descent, pendulum repositioning, partial orbital arcs, dynamic bullet-time traversal, extreme macro photography, and explosive environmental pullbacks.
+
+Camera movement continuously responds to attack trajectories, defensive reactions, collisions, and environmental destruction.
+
+LENS SYSTEM:
+18mm — Monumental desert scale.
+24mm — Environmental destruction and shockwaves.
+28mm — Hyperkinetic full-body combat.
+35mm — Dynamic close-range tracking.
+50mm — Character performance and spatial compression.
+70–85mm — Physical impact compression.
+100mm macro — Contact deformation, scale fractures, and micro-impact details.
+
+SHUTTER SYSTEM:
+180-degree shutter during continuous movement.
+90-degree shutter during rapid combat.
+45-degree shutter bursts during major impacts.
+Two-frame freezes at maximum compression.
+
+CINEMATIC DOF:
+Dynamic f/2.0–f/5.6 aperture according to subject distance, environmental scale, and combat readability.
+
+Precise focal transitions between approaching threats, protagonist reactions, contact points, and environmental consequences.
+
+SOUND DESIGN:
+Continuous desert wind, shifting sand, creature breathing, armored scale friction, scorpion articulation, heavy footfalls, fabric movement, physical collisions, structural fractures, and environmental resonance.
+
+Every impact has distinct acoustic weight.
+
+Bullet time introduces localized acoustic compression, suspended low-frequency resonance, and explosive sound restoration.
+
+Physical impacts form the rhythmic foundation. Continuous environmental ambience bridges every editorial cut.
+
+QUALITY:
+Premium grounded live-action cinematic photorealism, authentic Japanese supernatural stunt choreography, believable creature anatomy, physically integrated supernatural VFX, realistic destruction, organic motion blur, cinematic DOF, volumetric desert atmosphere, and overwhelming kinetic momentum.

@@ -1,0 +1,38 @@
+7 shots, 25s: S1 0–3.5, S2 –5.5, S3 –9.5, S4 –12.5, S5 –17.5, S6 –20.0, S7 –25.0. Hard cuts, real-time, no slow motion. Opens mid-moment, no establishing hold.
+
+STYLE: 8K photorealism, shot on 35mm film, organic grain, warm halation on candle flames. NOT 3D render, NOT game engine, NOT cutscene, NOT cartoon, NOT anime. Operating style: classical martial-arts suspense, still compositions. Skin: pore-level, asymmetric, unsmoothed. Technical: 24fps, 180° shutter, natural motion blur, no morphing, no interpolation.
+
+NO ON-SCREEN TEXT — CRITICAL: no captions, subtitles, titles, logos, watermarks, Chinese characters or overlays of any kind, first frame to last.
+
+THE SCRIPT — CRITICAL: the only words spoken, by the woman, once, in shot 5, softly in Mandarin: "敬我师父。" Nothing added. The man never speaks; his mouth stays closed except to drink.
+
+LIVING BODIES — CRITICAL: Woman: slow controlled breath that catches once, irregular blinks, eyes reading both of his eyes, a fine tremor in her pouring wrist she cannot fully stop. Man: steady nasal breath, unhurried blinks, eyes flicking between her face and her hands, fingers resting loose near his sword.
+
+LIVING ENVIRONMENT — CRITICAL: heavy night rain pouring off the inn's eaves outside the open shutters; candle flames shuddering in each draught, light trembling across faces; a paper lantern swaying on its cord; steam curling from a clay teapot.
+
+ASSETS: Woman: 165cm, slender, fair warm skin, black hair in a low bun with a plain wooden pin, deep-brown eyes, faint red rims. Plain indigo cotton robe with a server's apron, a hollow silver ring on her right index finger. Man: 180cm, broad, weathered skin, black topknot, short beard, a thin old scar through his left brow, dark leather-trimmed robe, a long sword in a worn black scabbard lying on the table.
+
+GEOMETRY MAP: an empty roadside inn at night. A square wooden table centre frame; the man seated screen-left, the woman standing screen-right beside the table pouring; candles on the table between them; open shutters and the rain curtain deep background. Nobody else in frame.
+
+LENS LOCK: S1 63° (35mm). S2 12° (200mm). S3 18° (135mm) over his shoulder. S4 29° (85mm). S5 47° (50mm) profile two-shot. S6 12° (200mm). S7 84° (22mm) low, under the table edge.
+
+CAMERA: near-locked tripod weight, a barely perceptible 1–3° handheld breath, slow push-ins only, never gimbal-glide.
+
+LIGHT & COLOUR: three table candles as the only key, low and warm from between them, hard shadows climbing the walls; cool blue-grey rain light from the shutters behind as a rim. ~60% deep umber wood and shadow, ~30% candle amber on skin, ~10% cold rain blue. Rich contrast, warm blacks.
+
+ACTION TIMING:
+0.0–3.5s SHOT 1 wide: the man eats in silence; the woman approaches with a ceramic wine flask, rain roaring outside.
+3.5–5.5s SHOT 2 insert: her hand pouring wine into his cup; on her finger the hollow silver ring, its tiny lid open and empty.
+5.5–9.5s SHOT 3 on her past his soft shoulder: she sets the flask down and smiles warmly — the mouth warm, the eyes cold and still, lower lids tight; her gaze checks both his eyes for any sign he knows.
+9.5–12.5s SHOT 4 close-up on him: he lifts the cup, pauses; his eyes drop to her wrist, catching the tremor; a flash of understanding crosses his face for a fraction of a second, then is masked; he looks up slowly.
+12.5–17.5s SHOT 5 profile two-shot across the table, slow push-in: he smiles back; both smiling, neither meaning it; he raises the cup toward her; she says "敬我师父。" with a catch on the last word; a tear pools and spills down her cheek while her smile holds; she does not wipe it.
+17.5–20.0s SHOT 6 extreme close-up of his eyes: a slow blink, the scar shifting with his brow; his throat moves as he drinks the whole cup anyway.
+20.0–25.0s SHOT 7 low under the table edge: her left hand slides a short blade out of her sleeve; across from her, his hand already rests on the sword hilt beneath the tabletop; above, the candle flames shudder; both hold still.
+
+PHYSICS: real weight, wine stream arcing and splashing into the cup, the cup set down with a dull knock, sleeve cloth dragging over the blade. Nothing floats.
+
+ACTING: she plays the perfect hostess so he never suspects, reading him for knowledge; the tear is the one crack she lets through. He plays the grateful guest, deciding whether to let her finish. Gaze always engaged, never into the lens.
+
+AUDIO: diegetic only — heavy rain on the eaves, candle flutter, wine pouring, cup knocks, his swallow, cloth rustle, the faint scrape of steel in a sleeve, her breath and the single line. No music, no score, no swell, no pad, no off-frame voices.
+
+LOCKS: same faces, wardrobe, ring and sword across all cuts; candle light direction consistent; every shot a new angle. Skin true matte, fine pores, flattering. No CGI, no AI smoothness, no stabilized glide.

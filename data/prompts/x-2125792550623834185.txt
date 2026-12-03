@@ -1,0 +1,39 @@
+A 30-second emotional domestic drama. Late at night, a run-down, cramped living room in a small American house during heavy rain. A torn, ripped old sofa with stuffing coming out, a small coffee table covered with empty liquor bottles, laundry and trash on the floor, peeling wallpaper, a front door on the left side of the room. A tired husband who works as a party clown comes home to his drunk, hot-tempered wife. She abuses him, he never fights back, she leaves him, and he dies alone on the floor.
+
+ACTIVE REFERENCES:
+@[Image 1](image_1): Benny, the husband. Heavyset man in his mid-50s, curly orange, green and purple wig, smudged white greasepaint on real skin, red foam nose, painted red smile, small blue teardrop under his left eye, worn teal-and-purple patchwork jumpsuit, brown leather suspenders, black bow tie, oversized muddy clown shoes. Gentle, quiet, soft-spoken, exhausted, visibly unwell.
+@[Image 2](image_2): Linda, the wife. Woman in her early 30s, messy shoulder-length wavy dark brown hair, freckles, small silver hoop earrings, worn mustard-yellow corduroy jacket, white t-shirt, faded dark grey jeans, dirty white sneakers. Drunk, bitter, hot-tempered, loud.
+Both characters must match their reference images exactly in every shot. Benny keeps his wig and red nose on for the entire video.
+
+FORMAT MODE:
+Controlled multi-shot sequence, 5 shots, HARD CUTs at 6.0s, 12.0s, 19.0s and 24.0s. Each shot has one main action and one simple camera behavior.
+
+LENS LOCK:
+35mm cinema lens, eye-level unless stated, shallow depth of field, steady and grounded camera.
+
+LIGHT LOGIC:
+One warm yellow table lamp beside the sofa is the main light, bright enough to clearly read both faces. Cold blue rainy light comes through the window. Deep but readable shadows. Faces must always be clearly visible.
+
+SHOT 1 — 0.0s to 6.0s — MEDIUM SHOT, STATIC CAMERA:
+@[Image 1](image_1) Benny steps in through the front door, soaked from the rain, breathing heavily, one hand pressed against his chest. @[Image 2](image_2) Linda is slumped drunk on the torn sofa, a bottle in her hand. Linda, slurring and impatient: "Where's the money?" Benny slowly hands her a few crumpled dollar bills. Benny, softly: "That's all I have tonight."
+
+SHOT 2 — 6.0s to 12.0s — CLOSE TWO-SHOT, SUBTLE HANDHELD:
+Linda stands up and slaps Benny hard across the face; his head turns with the impact and he lowers his eyes. Linda, furious: "Liar! You're useless!" Benny, quietly pleading: "Please, Linda..."
+
+SHOT 3 — 12.0s to 19.0s — LOW-ANGLE SHOT, STATIC CAMERA:
+Linda shoves Benny back into the corner of the room. He slides down the wall to the floor and curls up, and she kicks at him while he covers his head, never fighting back. Linda, screaming: "You're NOTHING! A pathetic clown!"
+
+SHOT 4 — 19.0s to 24.0s — WIDE SHOT, STATIC CAMERA:
+Benny sits slumped in the corner in the foreground. Behind him, Linda grabs the crumpled money from the table and walks out without looking back. Linda, cold: "I'm done with you." She slams the front door; the lamp shade swings.
+
+SHOT 5 — 24.0s to 30.0s — CLOSE-UP ON BENNY, VERY SLOW PUSH-IN:
+Benny alone on the floor in the silent room, his back against the wall. Tears run through his white greasepaint, smearing the makeup. His breathing grows weaker. He whispers, barely audible, to the empty room: "I'm sorry, Linda... I failed you as a husband." His breathing stops, his hand slides slowly off his chest onto the floor, and his eyes gently close.
+
+PHYSICS:
+Realistic, weighted body motion. The slap turns his head naturally. His back hits the wall and he slides down slowly. The kicks are restrained and not fast. The door slam shakes the lamp and the bottles on the table. His final breaths are slow and shallow. No blood, no visible injuries, no gore.
+
+AUDIO:
+No music. Diegetic sound and dialogue only, in natural American English with lips precisely synced. Heavy rain outside, the creak of the door, Benny's heavy breathing, a sharp slap, his body thudding against the wall, Linda's shouting, the loud door slam, then near silence with only distant rain, Benny's fading breaths and his final whisper.
+
+STYLE:
+Cinematic, grounded, intimate drama. Ultra-sharp detail, natural realistic skin textures with visible pores, sweat, tears and smeared clown makeup. Warm yellow and cold blue color contrast, high contrast, subtle 35mm film grain. Real film footage, not CGI.
