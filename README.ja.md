@@ -6,7 +6,7 @@
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125373412910747712&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125373412910747712.jpg" width="240" alt="An FPV flight through the age of dinosaurs" title="An FPV flight through the age of dinosaurs"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125849409078645150&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125849409078645150.jpg" width="240" alt="The last train home" title="The last train home"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125791629982437711&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125791629982437711.jpg" width="240" alt="A blind swordsman in a dark folktale" title="A blind swordsman in a dark folktale"></a></p>
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125795679201304780&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125795679201304780.jpg" width="240" alt="The city bows down for a Parisian coffee" title="The city bows down for a Parisian coffee"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126310681766994319&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126310681766994319.jpg" width="240" alt="Time Freezes in a Japanese Alley" title="Time Freezes in a Japanese Alley"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125844812167569730&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125844812167569730.jpg" width="240" alt="A winter day from a camera roll" title="A winter day from a camera roll"></a></p>
 
-**66 人のクリエイターによる 138 件のプロンプトを毎日更新**
+**65 人のクリエイターによる 137 件のプロンプトを毎日更新**
 
 **[▶ 今すぐ動画を作る →](https://freebeat.ai/magi-2-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
 
@@ -31,7 +31,7 @@ Sand AI の MAGI-2 は、**音声付きの 1080p 動画を最長 30 秒**まで�
 - [広告・ファッション](#ads-fashion) (8)
 - [会話・コメディ](#dialogue-comedy) (24)
 - [日常](#everyday-life) (3)
-- [カメラワーク・エフェクト](#camera-effects) (2)
+- [カメラワーク・エフェクト](#camera-effects) (1)
 - [スキルとしてインストール](#install-as-a-skill)
 - [プロンプトを追加](#add-a-prompt)
 
@@ -2647,26 +2647,6 @@ Create a 30-second, 1080p, 16:9 ultra-realistic early-2000s DV home video captur
 
 <a id="camera-effects"></a>
 ## カメラワーク・エフェクト
-
-<a id="x-2127357072467710285"></a>
-### Camera flying through eight Three.js worlds
-
-<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127357072467710285&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127357072467710285.jpg" width="260" alt="Camera flying through eight Three.js worlds" title="Camera flying through eight Three.js worlds"></a>
-
-[@MengTo](https://x.com/MengTo/status/2127357072467710285) · **[Freebeat で試す →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127357072467710285&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
-
-<details>
-<summary>プロンプト</summary>
-
-```text
-"One unbroken camera move, 5 seconds, no cuts. Start in [world A] on the first frame. Fly into [a screen, fire, the sun, water]. It fills the frame and becomes [world B] on the last frame. Fast dolly, motion blur, cinematic."
-
-Try it from @VivixLabs_…
-```
-
-[プロンプト全文を見る](prompts/camera-effects.md#x-2127357072467710285)
-
-</details>
 
 <a id="x-2126534486795960588"></a>
 ### At-Home Outfit Changes

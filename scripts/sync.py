@@ -29,6 +29,7 @@ REFS = re.compile(
 )
 IMAGE_START = re.compile(r"(?i)\b(?:start(?:ing)?|first|opening) frame\b|首帧|ファーストフレーム")
 OTHER_REFERENCE = re.compile(r"(?i)@(?:video|audio)|\b(?:reference|uploaded) (?:video|audio)\b|参考(?:视频|音频)")
+WEB_LINK = re.compile(r"(?i)(?:https?://\S+|(?<![A-Za-z0-9_])www\.[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+)")
 # The mapping is between the categories used by the sources and the categories in this gallery.
 CATEGORIES = {
     "music-videos": ("music-video", "dance", "music-videos"),
@@ -85,6 +86,10 @@ def media_path(url):
 
 def full_prompt(text):
     return text.strip() if isinstance(text, str) and len(text.strip()) >= 80 else ""
+
+
+def prompt_has_web_link(text):
+    return bool(isinstance(text, str) and WEB_LINK.search(text))
 
 
 def prompt_from_caption(text):
@@ -282,6 +287,8 @@ def choose_entry(post_id, candidates, verified, titles, added):
     prompt = selected.prompt if selected else verified["prompt"]
     if not prompt:
         return "no full prompt", None
+    if any(prompt_has_web_link(text) for text in (verified.get("prompt", ""), *(entry.prompt for entry in matched))):
+        return "prompt contains web link", None
     title = titles.get(post_id) or next((entry.title for entry in matched if entry.title and not EAST_ASIAN.search(entry.title)), "")
     if not title:
         return "no English title", None

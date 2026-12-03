@@ -94,6 +94,39 @@ class SyncTests(unittest.TestCase):
         download.assert_not_called()
         self.assertIn("author mismatch: 1", self.output.getvalue())
 
+    @patch.object(sync, "download_preview")
+    @patch.object(sync, "verify_post", return_value=verified())
+    @patch.object(sync, "read_json")
+    def test_prompt_with_web_link_is_not_added(self, read, verify, download):
+        ad_candidate = sync.Candidate(
+            "https://x.com/Singer/status/42", "Singer", "Singer in Blue Light", "music-video",
+            PROMPT + "\n\nTry it here: https://platform.example.ai/r/abc123",
+        )
+        read.return_value = [ad_candidate]
+        self.assertEqual(self.run_sync("working-url"), 0)
+        self.assertEqual(self.entries(), [])
+        self.assertFalse((self.root / "data/prompts/x-42.txt").exists())
+        download.assert_not_called()
+        self.assertIn("prompt contains web link: 1", self.output.getvalue())
+
+        www_candidate = sync.Candidate(
+            "https://x.com/Singer/status/43", "Singer", "Singer in Blue Light", "music-video",
+            PROMPT + " Visit www.example.com for more.",
+        )
+        self.assertEqual(sync.choose_entry("43", [www_candidate], verified(), {}, "2026-12-03"), ("prompt contains web link", None))
+
+        from_post = sync.Candidate("https://x.com/Singer/status/44", "Singer", "Singer in Blue Light", "music-video", "", from_post_text=True)
+        verified_with_link = {**verified(), "prompt": PROMPT + " https://example.com/ref"}
+        self.assertEqual(sync.choose_entry("44", [from_post], verified_with_link, {}, "2026-12-03"), ("prompt contains web link", None))
+
+        clean_candidate = sync.Candidate(
+            "https://x.com/Singer/status/45", "Singer", "Singer in Blue Light", "music-video",
+            PROMPT + " Rendered in Three.js using mage.png.",
+        )
+        status, entry = sync.choose_entry("45", [clean_candidate], verified(), {}, "2026-12-03")
+        self.assertEqual(status, "ready")
+        self.assertEqual(entry["id"], "x-45")
+
     def test_caption_requires_full_prompt(self):
         caption = "I tested a new video model.\n\nPrompt → blue lighting. Watch the first shot and the cut at 5s."
         self.assertEqual(sync.prompt_from_caption(caption), "")

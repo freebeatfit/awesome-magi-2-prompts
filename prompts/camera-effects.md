@@ -2,26 +2,6 @@
 
 [Back to the gallery](../README.md#camera-effects)
 
-<a id="x-2127357072467710285"></a>
-### Camera flying through eight Three.js worlds
-
-<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127357072467710285&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2127357072467710285.jpg" width="260" alt="Camera flying through eight Three.js worlds" title="Camera flying through eight Three.js worlds"></a>
-
-[@MengTo](https://x.com/MengTo/status/2127357072467710285) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127357072467710285&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
-
-<details>
-<summary>Prompt</summary>
-
-```text
-"One unbroken camera move, 5 seconds, no cuts. Start in [world A] on the first frame. Fly into [a screen, fire, the sun, water]. It fills the frame and becomes [world B] on the last frame. Fast dolly, motion blur, cinematic."
-
-Try it from @VivixLabs_HQ: https://platform.vivix.ai/r/RZfJmE3L
-
-https://x.com/vivixlabs_hq/status/2126380451220926918
-```
-
-</details>
-
 <a id="x-2126534486795960588"></a>
 ### At-Home Outfit Changes
 
