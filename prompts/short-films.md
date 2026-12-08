@@ -950,6 +950,22 @@ Photorealistic comedy short, 16:9. The full frame shows third-person open-world 
 
 </details>
 
+<a id="x-2126751519718731791"></a>
+### Crystal bird shattering and reassembling
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126751519718731791&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2126751519718731791.jpg" width="260" alt="Crystal bird shattering and reassembling" title="Crystal bird shattering and reassembling"></a>
+
+[@nicravesh](https://x.com/nicravesh/status/2126751519718731791) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126751519718731791&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A glassblower's workshop at night, warm furnace glow. A blob of molten orange glass is shaped mid-air into a delicate hummingbird with a long beak and fine wing feathers. It cools from glowing orange to transparent crystal, then the wings shatter into a thousand tiny prisms. The shards swirl back together and the glass bird takes flight toward the camera. Slow push-in, shallow depth of field, cinematic lighting.
+```
+
+</details>
+
 <a id="x-2127364801500471364"></a>
 ### Mecha Raid in the Rain
 

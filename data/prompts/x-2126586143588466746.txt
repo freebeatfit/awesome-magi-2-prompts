@@ -1,0 +1,219 @@
+A high-speed luxury craftsmanship trailer driven by fast physical camera travel, accelerated manufacturing action and sharp cuts on impact. ARRI Alexa Mini LF camera feel with close-focus probe-lens perspectives for manufacturing and a 50mm product-portrait feel for the final reveal.
+
+Strong directional light from the upper left grazes the denim weave and diagonal quilted stitching; restrained frontal fill preserves textile detail, and narrow highlights define the mixed silver-tone and champagne-gold hardware.
+
+Washed denim blue paired with navy, charcoal black, cold silver, and restrained champagne-gold highlights. Rich detailed shadows, controlled contrast, accurate textile color, and natural directional motion blur. Tactile, intense, and precise. Maintain this exact visual style throughout.
+
+## [REFERENCES]
+
+@Image 1 = The exact blue denim Chanel shoulder bag in the attached photograph. This is the ONLY reference image. The bag must match exactly in every completed-product shot.
+
+Use @Image 1 to determine the product's exact appearance, silhouette, textile construction, quilting, flap, chain-and-leather strap, metal hardware, and front emblem.
+
+Ignore its white background and catalogue lighting. Create the workshop, manufacturing actions, camera paths, and final display entirely from the written instructions below.
+
+## [PRODUCT @Image 1]
+
+A compact, horizontally elongated shoulder bag with rounded lower corners, a nearly straight base, and a softly curved front flap.
+
+The main body is washed medium-blue denim-like woven textile. Visible diagonal yarn structure and precisely stitched diagonal geometric quilting cover the body and flap. Match the reference's exact motif size, spacing, direction, arrangement, and tonal contrast. Preserve the same quilting scale from manufacturing panels to finished bag.
+
+The front flap is matching blue quilted denim with a gently curved lower edge and accurate construction.
+
+The front features the exact silver-tone interlocking CC emblem and surrounding chain detailing shown in @Image 1.
+
+One continuous shoulder strap consists of interwoven silver-tone and champagne-gold chain links with narrow navy-blue leather inserts. The strap forms a natural arch and drapes diagonally across the front exactly as photographed. It is attached at both sides and remains physically connected.
+
+The strap is distinct from the bag body. Metal links remain rigid, individually connected, and naturally articulated. Navy leather inserts bend realistically between links.
+
+Lock the reference silhouette, width-to-height ratio, curved flap, denim quilting, front emblem, mixed-metal chain, navy leather inserts, attachment positions, and strap drape.
+
+Do not invent a separate U-shaped front chain, hangtag, charm, tassel, additional pocket, extra logo, or decorative hardware.
+
+## [SETTING]
+
+A dark artisan workshop with a charcoal cutting mat, dark workbench, heavy steel tailor's shears, and an industrial sewing machine. Only a craftsperson's hands appear during production.
+
+Manufacturing inserts show substantial washed-blue denim textile, matching quilted panels, and ready-made chain-and-leather strap hardware.
+
+Raw textile edges may show slight fraying; finished edges are clean and enclosed. Denim bends with resistance and retains its structure. Leather bends with resistance without stretching. Metal remains rigid.
+
+The final display is a matte-black display surface against a clean dark background. The exact completed bag rests securely on the plinth. Its chain-and-leather shoulder strap is arranged in the exact reference drape, with concealed support if required. A fixed rear-side light defines its outline.
+
+## [CAMERA]
+
+PRIMARY PRIORITY: FAST CAMERA CHOREOGRAPHY.
+
+The camera actively races alongside cutting, follows advancing seams, sweeps around connections, and descends beside moving chain links.
+
+Every manufacturing shot changes BOTH viewing angle AND camera-to-subject distance. Show unmistakable foreground parallax: nearby tools and material move across the frame while the background shifts behind them.
+
+Use one continuous, decisive physical path per shot. Start already moving and cut before the camera stops. Keep the active tool contact readable despite speed.
+
+Do not confuse fast-moving hands with fast camera movement. Both the action and the camera must advance.
+
+Camera paths remain in open space, outside hands, blades, needles, and metal links. Never pass through solid material.
+
+## [TEMPO]
+
+Fast motion throughout the manufacturing section.
+
+Compress pauses between actions and keep cutting, stitching, and assembly brisk, while preserving the correct order of physical contact.
+
+No slow motion, no slow polishing, no lingering demonstrations.
+
+Hard cuts on blade closure, needle impact, material turn, hook closure, and chain contact.
+
+The final reveal begins with the strongest camera acceleration in the film. The only substantial deceleration occurs at the end, followed by approximately half a second of clear product visibility.
+
+## [SEQUENCE]
+
+### [0.0–2.2s — EXTREME MACRO / RACE ALONG THE CUT]
+
+Heavy tailor's shears are already cutting a curved panel from the exact reference-matching washed-blue denim. The textile has visible diagonal yarn structure and accurately marked quilting construction consistent with @Image 1.
+
+One hand holds the panel flat, clear of the blades. Consecutive blade closures advance the cut; a narrow offcut separates and bends away.
+
+CAMERA START: at textile-surface height beside the outside of the lower blade.
+
+CAMERA MOVE: race forward parallel to the cut, overtake the blade tip, and arc outward to look back toward the advancing shears.
+
+CAMERA END: the initial blade profile becomes an oblique view toward its tip. The newly separated offcut crosses the near foreground.
+
+Keep the cut physically visible, with individual yarns near the contact point.
+
+Hard cut on a scissor closure.
+
+Sound: crisp steel bites and dry textile friction.
+
+### [2.2–4.6s — EXTREME MACRO / CHASE THE NEEDLE]
+
+An industrial sewing-machine needle reciprocates vertically through aligned washed-blue denim textile layers. The presser foot holds them down while the feed mechanism advances them. A neat seam emerges behind the needle. Fingertips guide the curved edge outside the needle path.
+
+CAMERA START: low behind the presser foot, looking along the completed stitches.
+
+CAMERA MOVE: surge forward beside the seam, curve around the exposed outer side of the foot, and rise slightly, maintaining clearance from the machine.
+
+CAMERA END: a closer three-quarter side view of the needle entering the material.
+
+The weave streams through the foreground. The needle-contact area stays readable. Stitching follows the exact diagonal geometric quilting construction visible in @Image 1.
+
+Hard cut on a needle strike.
+
+Sound: a rapid, close mechanical stitching burst.
+
+### [4.6–6.8s — MACRO / SWEEP THE QUILTED EDGE]
+
+Matching blue denim panels feed beneath the sewing-machine foot. The textile construction follows the precise diagonal geometric quilting visible in the reference bag.
+
+Cropped fingertips gradually rotate the panel so the fine stitch line follows the curved construction edge. The textile stays smooth rather than gathering into pleats.
+
+CAMERA START: close to the advancing stitched edge ahead of the presser foot.
+
+CAMERA MOVE: travel backward around the outside of the curve as the material advances, then descend and move closer to the finished seam.
+
+CAMERA END: an extreme oblique view of neat stitches, denim yarns, and quilted textile meeting at the edge.
+
+The curved textile border sweeps across the near foreground.
+
+Hard cut as the guided panel turns.
+
+Sound: fast stitching, fabric movement, and a brief textile creak.
+
+### [6.8–8.6s — MACRO / SNAP INTO PLACE]
+
+A cropped thumb opens the metal attachment hardware on the exact mixed-metal chain-and-navy-leather shoulder strap. The hand guides the attachment over the bag's existing ring and releases the gate. A short pull seats the connection under tension.
+
+CAMERA START: beside the open attachment, showing its gap in profile.
+
+CAMERA MOVE: make a fast outward arc around the connection while approaching it.
+
+CAMERA END: a tight three-quarter frontal view of the closed attachment, visibly different in perspective and scale from the start.
+
+A narrow silver or champagne-gold highlight flashes as the viewing angle changes.
+
+Hard cut on gate closure.
+
+Sound: one sharp metallic click and a short leather creak.
+
+### [8.6–10.8s — EXTREME DETAIL / CHASE THE LINKS]
+
+The completed bag stands supported on the workbench. Its chain-and-leather shoulder strap is already attached at both ends. A hand supports a short section of links a few centimeters above their resting position, then releases them.
+
+The connected silver-tone and champagne-gold links rotate and settle sequentially under gravity. Navy-blue leather inserts articulate naturally between them. The strap returns to the reference's exact diagonal drape across the front.
+
+CAMERA START: tightly beside the upper chain attachment.
+
+CAMERA MOVE: track rapidly downward and diagonally alongside the moving chain, moving closer as the links descend.
+
+CAMERA END: extreme detail of the central metal links and navy leather inserts against the blue quilted denim. Keep the complete bag outside the frame.
+
+Hard cut as the links make contact and settle.
+
+Sound: a short cascade of distinct metallic contacts.
+
+### [10.8–15.0s — EXPLOSIVE REVEAL / THE COMPLETE BAG]
+
+Hard match cut to the same chain-and-leather links on the exact completed bag from @Image 1, now staged on the matte-black display surface.
+
+CAMERA START: extreme close-up. Silver-tone and champagne-gold links, navy leather, and a small area of washed-blue quilted denim fill the screen.
+
+CAMERA MOVE: accelerate into one rapid physical dolly backward while rising slightly and sweeping from an oblique angle into a centered frontal view.
+
+Reveal in quick succession:
+
+- The entire washed-blue quilted denim body
+- The softly curved front flap
+- The exact diagonal geometric quilting
+- The silver-tone interlocking CC emblem and surrounding chain detail
+- The complete chain-and-navy-leather shoulder strap
+- The exact natural diagonal strap drape and attachment positions
+- The rounded lower corners and original silhouette
+
+The bag stays stationary and structurally unchanged. The moving camera creates the dramatic expansion from tiny detail to complete product.
+
+The silhouette emerges decisively from the extreme close-up.
+
+CAMERA END: brake smoothly into a sharp frontal hero composition. The entire bag and strap are visible with clean margins and minimal empty space. The chain-and-leather strap maintains the exact reference arrangement across the front. The textile pattern remains large, clear, and faithful to @Image 1.
+
+The fixed rear-side light defines the silhouette; controlled frontal light reveals the weave, quilting, and mixed-metal links. Hold the completed composition for approximately half a second. End cleanly.
+
+Sound: a short, deep cinematic impact as the complete silhouette is revealed, followed by a delicate metallic resonance and silence.
+
+## [NEGATIVE]
+
+No nearly fixed manufacturing viewpoints.
+
+No slow camera drift, slow motion, or digital zoom replacing physical travel.
+
+No repetitive shots at the same distance and angle.
+
+No altered quilting motif, smaller or denser replacement pattern, or invented print.
+
+No prolonged frontal demonstration of the chain.
+
+No separate U-shaped front chain.
+
+No invented hangtag, charm, tassel, pocket, or extra decoration.
+
+No woman, wearing scene, elevator, or corridor.
+
+No distant, dim, or partially obscured final bag.
+
+No changing product geometry.
+
+No disconnected, floating, or incorrectly colored hardware.
+
+No camera passing through solid objects.
+
+No added captions, comparison graphics, or branding.
+
+## [DELIVERY]
+
+One full-screen 16:9 film, 15 seconds.
+
+No split-screen comparison, tutorial graphics, or added captions.
+
+Preserve the product's original branding.
+
+Synchronized craft sounds plus the single final reveal impact.

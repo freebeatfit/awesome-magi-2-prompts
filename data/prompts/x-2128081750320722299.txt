@@ -1,0 +1,31 @@
+15-second hyperrealistic live-action fight sequence, single continuous take, no cuts, 16:9, 35mm lens, reactive Steadicam camera, close and nervous, grounded cinematic realism.
+
+Use the provided references as follows:
+Zio: defines the MAIN FIGHTER: a man with a buzz cut, black rectangular glasses, trimmed facial hair, mustard-yellow hoodie, black jogger pants, white sneakers, wristwatch, average athletic build. He is the new protagonist and must remain the visual anchor throughout the whole sequence.
+Fighters: defines the OPPONENTS and SPECTATORS: preserve the overall variety of the nine-man lineup, their different builds, outfits and identities. Use them as the pool for the secondary fighters and background onlookers.
+Box Ring: defines the ENVIRONMENT: a low basement boxing gym with a metal staircase leading to a bright doorway, heavy bags along the wall, a raised boxing ring with ropes, wooden bleachers, old posters, green-tinted fluorescent tube lights, and a hard daylight shaft entering from above.
+
+The main fighter in the yellow hoodie is inside the ring from the start. He is calm, composed and always remains the visual center of the sequence. The camera constantly reacts to him and to the incoming threats, orbiting tightly around him, reframing quickly, changing height dynamically, and never becoming passive.
+
+The sequence is one continuous 15-second fight inside the ring against multiple opponents.
+
+0.0–4.0s:
+The fight is already active. A first opponent attacks aggressively. The main fighter in yellow reads the distance, redirects the attack, counters at close range and throws the opponent hard onto the canvas. The camera swings around the bodies and drops with the impact, then rises back with the protagonist.
+
+4.0–10.0s:
+A second opponent wearing a grey compression top rushes in. The protagonist engages him in a tight clinch. During the exchange, a third fighter briefly intrudes from the ropes and tries to exploit the distraction, but the protagonist quickly repels him with a single sharp kick without losing control of the clinch. He then redirects the grey-shirted opponent and throws him onto the mat. The camera orbits tightly, with natural foreground occlusion, motion blur and body-contact proximity.
+
+10.0–15.0s:
+A heavier opponent charges in aggressively. The protagonist walks calmly, barely changing pace, then turns to face him. A fast exchange follows: evasive movement, arm control, then a clean, cinematic finishing kick that collapses the attacker onto the canvas. The camera descends with the fall and ends low, with the fallen opponent dominating the foreground and the yellow-hooded protagonist standing stable behind him.
+
+Important constraints:
+- Keep the entire action inside the same boxing ring.
+- Keep the gym architecture, ring geometry, lighting and atmosphere identical throughout.
+- Keep the main fighter’s identity exact to Reference 1.
+- Preserve the yellow hoodie as his defining visual element.
+- The secondary fighters must feel grounded, distinct and physically believable.
+- Spectators remain outside the ropes and react naturally, but never intervene beyond the brief rope-side intrusion.
+- Realistic anatomy, realistic weight transfer, realistic stunt choreography, no cartoon physics.
+- Heavy fine film grain, dim greenish fluorescent ambient light mixed with a hard daylight shaft.
+- No music, no dialogue, no text overlays, no subtitles.
+- Diegetic sound only: footsteps on canvas, cloth movement, impacts, breathing, crowd murmur.

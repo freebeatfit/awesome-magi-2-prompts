@@ -647,6 +647,49 @@ NEGATIVE PROMPT: No subtitles, no on-screen text, no logos, no watermarks, no du
 
 </details>
 
+<a id="x-2127508046406627606"></a>
+### Two riders standoff at a rainy gas station
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127508046406627606&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2127508046406627606.jpg" width="260" alt="Two riders standoff at a rainy gas station" title="Two riders standoff at a rainy gas station"></a>
+
+[@HBCoop_](https://x.com/HBCoop_/status/2127508046406627606) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127508046406627606&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+ALL DIALOGUE IS SPOKEN IN ENGLISH. No other language.
+
+[EXT. HIGHWAY GAS STATION, RURAL GEORGIA - NIGHT, LIGHT RAIN - 25s - 6 SHOTS]
+
+REFERENCES: [Image 1] - ASH, face, twists, phoenix tattoo and leather jacket authority. Ignore the white backdrop. [Image 2] - ASH, body and costume from every side. Ignore the white backdrop and the caption text. [Image 3] - THE RIVAL, face and jacket authority. Ignore the white backdrop.
+
+GEOGRAPHY LOCK: a full-size highway gas station, open all night. One long flat white canopy with a glowing plain white edge band and rows of bright square ceiling lights. Under it, FOUR fuel islands stand in ONE straight line, end to end, every island pointing the same direction. EIGHT identical pumps, all turned exactly the same way: each pump's screen and nozzles face the open lot, none turned sideways, none at an angle. Concrete bollards and a trash bin at every island. Behind the canopy: a low convenience store, brightly lit, wide windows glowing warm white with shelves and coolers inside. Pole lights at the edges of the wet lot, a highway with sodium streetlights beyond. Ash fuels at the SECOND island; the rival stops at the THIRD island, beside him, facing the same way. The highway exit is screen-right.
+ASH LOCK: tall Black man, about 30, deep brown skin, strong jaw, short groomed beard, shoulder-length dark brown twists tied back in a low ponytail, phoenix tattoo in orange and red with black outlines on the RIGHT side of his neck, black leather moto jacket over a charcoal henley, dark jeans, black riding boots. His matte-black sport motorcycle, no logos, helmet on the seat. CONDITION: calm, rain on his shoulders, nowhere to be.
+RIVAL LOCK: wiry white man, late 30s, shorter and slighter than Ash, dirty-blond buzz cut, gaunt freckled face, thin scar through his right eyebrow, two-day stubble, scuffed black riding jacket with oxblood-red shoulder and side panels, black gloves. His battered black dual-sport motorcycle with one round headlight, no logos. CONDITION: soaked, pleased with himself after a long hunt.
+STORY: the rival has been hunting Ash and wants him to know he has found his family's house. Ash never raises his voice. Ash wins by thinking: while the rival talks, Ash has taken the key from the rival's ignition.
+KEY LOCK: the rival's key is ONE motorcycle ignition key: a chunky black rubber head and a short steel blade, on its own. No keyring, no house keys, no fob, no second key.
+LOOK LOCK: photoreal, handheld verite, long lens, cool steel-blue and slate tones, lifted blacks, fine film grain, natural skin texture with visible pores. 16:9.
+LIGHT: bright white canopy light from above, the store's warm glow behind, rain streaks in every light; red taillights and sodium streetlights add warm color. NO SIGNS ANYWHERE: plain unbranded canopy, pumps, store and helmets, no logos, no stickers, no prices, no posters, no lettering.
+
+SHOT 1 (0-4s) - WIDE, long lens from the edge of the lot: the straight row of islands under the canopy, every pump facing the lot. Ash, unhurried, fuels his bike at the second island. A single headlight swings in from the highway; the rival rolls up to the third island beside him, kills the engine and leaves his black-headed key in the ignition.
+SHOT 2 (4-8s) - MEDIUM CLOSE-UP on the rival (smug, NOT grinning). Lead-in: he pulls his helmet off and hangs it on his handlebar, rain running off his buzz cut, eyes on Ash. Meaning: I found you. RIVAL: English: {Took me three states to find you.}
+SHOT 3 (8-11s) - CLOSE-UP on Ash (dry, NOT smiling). His eyes stay on the pump numbers; he doesn't turn his head. Meaning: you don't scare me. ASH: English: {You could've called.}
+SHOT 4 (11-16s) - MEDIUM TWO-SHOT across the pumps, both in profile. The rival steps around his bike and leans one forearm on Ash's pump, close, quiet (friendly on the surface, NOT shouting). RIVAL: English: {Your sister still paints those birds.} He lets 1 s go by, then: RIVAL: English: {Nice house.} Listener: on the word "sister" Ash's hand stops on the nozzle; the pump clicks off; he slowly turns his head and looks at the rival for the first time.
+SHOT 5 (16-21s) - CLOSE-UP on Ash (cold and level, NOT angry). 1.5 s: he hangs up the nozzle without looking at it. Then he lifts one hand and holds up the rival's key, pinched between finger and thumb, black rubber head up: one motorcycle key, nothing else. Meaning: you're stranded. ASH: English: {Enjoy the walk.} Hold: he holds the rival's eyes for a beat. No smile.
+SHOT 6 (21-25s) - WIDE from the lot: the rival grabs at his empty ignition. Ash is already on his bike, helmet on, and rides out past the empty islands toward the highway, screen-right, and as he passes he tosses the key low and underhand into a puddle beside his front wheel. The rival stands alone under the canopy in the rain, Ash's red taillight shrinking down the highway.
+HARD CUT at 25s.
+
+DIALOGUE LOCK, ABSOLUTE: exactly 5 lines in this order, word for word: RIVAL "Took me three states to find you." then ASH "You could've called." then RIVAL "Your sister still paints those birds." then RIVAL "Nice house." then ASH "Enjoy the walk." No other words, no ad-libs, no muttering.
+
+VOICES: RIVAL - a dry, thin, slightly raspy voice, quiet and even, natural General American, NOT British. ASH - a low, calm, warm baritone with a light Southern Georgia drawl, unhurried, NOT British.
+
+Sound design: steady rain on the canopy, the fuel pump humming, an engine approaching and cutting off, the hot engine ticking, a helmet strap, the nozzle clicking off, the nozzle hung up, a key sliding out of an ignition, a sport bike starting and pulling away, a small splash, rain. No music, no subtitles, no on-screen text.
+Spoken language: English only.
+```
+
+</details>
+
 <a id="x-2125873134322733507"></a>
 ### A routine stop through a body camera
 

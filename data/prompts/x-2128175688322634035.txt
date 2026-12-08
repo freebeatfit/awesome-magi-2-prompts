@@ -1,0 +1,173 @@
+Miami — Built, Not Bought
+
+Model: MAGI-2 | Higgsfield
+
+Duration: 30 seconds
+
+Location: Miami, Florida — Wynwood
+
+Time: Sunny afternoon
+
+Character & Environment References
+Man.png: Man 1, the main character and co-owner of Wynwood Auto Works. Handsome, charismatic, athletic and approachable.
+Mechanic.png: Man 2, an experienced automotive mechanic wearing a dark gray jumpsuit with subtle grease marks and a small Wynwood Auto Works chest logo.
+Woman.png: Woman 1, the client. An exceptionally beautiful woman in her early 30s with model-like facial features, wearing a white blouse, a finely checkered black-and-white pencil skirt and modest black heels.
+
+Shop1.png: Exterior architectural reference for the workshop, glass frontage, entrance and surrounding sidewalk.
+
+Shop2.png: Primary interior workshop reference, vehicle placement, automotive equipment and natural lighting.
+Shop3.png: Additional interior workshop reference, spatial layout and the restored silver Porsche 911.
+Maintain exact facial identities, hairstyles, clothing and physical proportions from the character reference sheets. Treat all three workshop images as different perspectives of the same physical location.
+
+Scene 1 | 0–3s — Arrival in Wynwood
+
+Man 1 (Man.png) walks along a vibrant Wynwood sidewalk toward his automotive workshop. Colorful street murals, palm trees, converted industrial buildings and casually dressed pedestrians. Beautiful Miami afternoon sunlight.
+
+Signature camera move 1: A dynamic tracking shot moves alongside him before sweeping into a frontal three-quarter angle, using passing pedestrians and architectural elements to create cinematic foreground parallax.
+
+Scene 2 | 3–6s — Automotive Craftsmanship
+
+Inside Wynwood Auto Works (Shop2.png, Shop3.png), Man 1 examines the restored silver Porsche 911 alongside Man 2 (Mechanic.png).
+Man 1 carefully examines the bodywork while the mechanic wipes his hands with a shop towel.
+
+Man 1: “How's she looking?”
+
+Man 2: “Almost ready.”
+
+They exchange confident, satisfied expressions.
+
+Scene 3 | 6–9s — Final Inspection
+
+Man 1 opens the driver's door and examines the beautifully restored cognac leather interior, classic dashboard and steering wheel.
+
+Signature camera move 2: A fluid cinematic sweep follows the Porsche's reflective silver bodywork, moves past the open driver's door and transitions into a close-up of Man 1 examining the interior. Sophisticated rack focus and realistic reflections across the polished surfaces.
+
+His expression communicates pride in the quality of their work.
+
+Scene 4 | 9–13s — The Client Arrives
+
+Woman 1 (Woman.png) enters through the glass-fronted workshop entrance (Shop1.png). Man 1 approaches her with a welcoming smile.
+
+He gestures toward her restored Porsche.
+Woman 1: “Wow. It looks incredible.”
+
+Man 1: “Wait till you see the engine.”
+
+She smiles with genuine enthusiasm.
+
+Scene 5 | 13–18s — An Unexpected Connection
+
+Man 1 and Woman 1 lean over the Porsche's open rear engine compartment. He points out details of the completed restoration while she listens with genuine interest.
+Man 1: “We rebuilt this from the ground up.”
+
+She turns toward him just as he turns toward her. Their faces are unexpectedly close. Their eyes meet, and spontaneous, warm smiles develop.
+
+An intimate cinematic close-up captures the subtle emotional connection. Brief lingering eye contact, softened expressions and a genuine smile that reaches their eyes.
+
+Neither character consciously initiates the flirtation. The attraction emerges naturally from the moment.
+
+Scene 6 | 18–22s — Back to Business
+
+They suddenly become aware that their eye contact has lingered longer than expected.
+
+Both straighten up and briefly look away, slightly awkward and flustered. Man 1 gives a sheepish smile and redirects his attention toward the Porsche. Woman 1 briefly looks down, suppressing an affectionate, amused smile.
+Man 1: “So, uh... just a few finishing touches.”
+
+Woman 1: “Of course.”
+
+Their attempt to resume a professional posture creates a charming, vulnerable moment. Subtle and believable, never exaggerated or comedic.
+
+Scene 7 | 22–26s — Until Tomorrow
+
+Standing beside the Porsche, Man 1 regains his professional composure.
+
+Man 1: “It'll be ready first thing tomorrow morning.”
+
+Woman 1: “Perfect. Thank you.”
+She turns toward the workshop entrance.
+
+Man 1 watches her leave with a relaxed, affectionate expression.
+
+Scene 8 | 26–30s — The Knowing Smile
+
+Woman 1 reaches the glass entrance (Shop1.png). Just before leaving, she pauses and turns back toward Man 1.
+
+She gives him a subtle, knowing smile, silently acknowledging the unexpected connection they shared.
+
+Cut to an intimate close-up of Man 1 returning her smile. His expression combines warmth, happiness and slight vulnerability.
+
+Cut back to Woman 1 as she walks through the glass door into the sunny Miami afternoon.
+No dialogue during this final exchange.
+
+Hard cut to black.
+
+Workshop & Environmental Continuity
+
+Wynwood Auto Works is a spacious, upscale custom automotive workshop inside a converted industrial warehouse. High ceilings, exposed steel trusses, polished concrete floors, professional automotive lifts, organized tool cabinets and industrial lighting.
+
+The entire street-facing exterior wall consists of floor-to-ceiling glass divided by black metal framing.
+
+Exactly three vehicles inside the workshop: the client's restored metallic silver classic Porsche 911 prominently positioned in the foreground, a classic American muscle car and a vintage off-road vehicle being serviced in the background.
+
+Maintain consistent vehicle identities, colors, workshop geometry, equipment placement and lighting throughout the video. The Porsche has a rear-mounted engine and cognac leather upholstery.
+Outside the glass frontage, pedestrians walk naturally along the moderately busy sidewalk. Occasional vehicles pass in the street. Palm trees, colorful Wynwood murals and bright Miami sunshine remain visible.
+
+Use Shop2.png as the primary interior reference. Use Shop1.png and Shop3.png for supplementary architectural and environmental guidance.
+
+Photography & Cinematography
+
+Ultra-photorealistic footage captured with an ARRI Alexa 35 professional-grade cinema camera and premium cinematic lenses.
+
+Exceptional cinematography with artistic compositions, sophisticated foreground layering, varied focal lengths, controlled depth of field, natural motion blur and authentic optical reflections.
+
+Match the photographic exposure, rich natural colors and realistic editorial finish of the supplied reference images. Warm Miami sunlight streams through the glass frontage, creating realistic shadows and reflections on vehicles and polished concrete.
+
+Maintain natural photographic exposure on faces. No excessive HDR, artificial glow, oversaturation or CGI appearance.
+
+Motion & Pacing
+
+The majority of the video unfolds in real time at normal human movement speeds. Walking, gestures, conversations, mechanical work, facial expressions and background activity behave exactly as they would in real life.
+
+Prioritize spontaneous, purposeful movement and realistic physical interactions.
+
+Allow subtle slow motion in one or two intimate emotional close-ups only. All remaining shots play at natural real-world speed.
+
+No continuous slow motion, artificial speed ramps, floating movements or exaggerated pauses.
+
+Character Appearance & Realism
+
+All principal characters are exceptionally attractive with beautiful, model-like facial features and naturally proportioned physiques.
+
+Preserve the exact identities established in Man.png, Mechanic.png and Woman.png.
+
+Authentic human skin with visible pores, fine facial hair, subtle imperfections and natural tonal variation. No fake skin, waxy faces, plastic textures, oily surfaces, artificial smoothing or uncanny expressions.
+
+Supporting characters must have distinctly different faces, hairstyles, physiques and clothing. No character duplication or twinning.
+
+Realistic hands, accurate mechanical interactions, authentic automotive details, believable physics and natural fabric movement.
+
+Acting & Emotional Direction
+
+The emotional progression is professional confidence, genuine client satisfaction, unexpected attraction, mutual vulnerability and an unspoken possibility.
+
+Use subtle eyebrow movements, spontaneous smiles, softened eyes, brief downward glances, natural breathing and restrained nervous gestures.
+
+The romantic connection must feel spontaneous and authentic. No exaggerated flirting, winking, seductive posing, theatrical acting or prolonged staring.
+
+Their momentary awkwardness should be endearing rather than uncomfortable.
+
+All dialogue spoken in natural conversational American English with accurate lip synchronization. No yelling or exaggerated vocal delivery.
+
+Audio & Production Rules
+
+Natural location ambience only: workshop tools, subtle mechanical sounds, footsteps, conversations, distant street traffic and the sound of the glass entrance door opening and closing.
+
+Absolutely no music, soundtrack, score, beat, melody or instrumental audio.
+
+Hard cuts between scenes. Man 1 remains central to the narrative. No rear-facing tracking shots of the protagonist.
+
+All visible signage and environmental text must be correctly spelled, readable English. Preserve the exact workshop name: WYNWOOD AUTO WORKS.
+
+No misspellings, typographical errors, invented words or gibberish.
+
+No subtitles, captions, opening titles or on-screen text overlays.

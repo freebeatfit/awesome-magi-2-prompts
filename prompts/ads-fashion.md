@@ -151,6 +151,167 @@ The camera slowly pulls backward and rises above the factory floor, revealing th
 
 </details>
 
+<a id="x-2127038018364018763"></a>
+### Sand and liquid gold storm comparison
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127038018364018763&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2127038018364018763.jpg" width="260" alt="Sand and liquid gold storm comparison" title="Sand and liquid gold storm comparison"></a>
+
+[@nicravesh](https://x.com/nicravesh/status/2127038018364018763) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127038018364018763&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A vast desert at golden hour. A colossal tornado of sand rises from the dunes. As it spins, the grains melt into glowing liquid gold that streams upward in spiraling ribbons. The ribbons break apart into thousands of metallic birds that scatter across the sky. The camera starts low on the dunes, then rises fast and sweeps up through the swirling gold into the flock. Volumetric dust, sun rays, fine particle detail, epic nature VFX, cinematic color grade.
+```
+
+</details>
+
+<a id="x-2125299456316715315"></a>
+### Side-by-side comparison of Wan 3.0 and MAGI-2
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125299456316715315&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2125299456316715315.jpg" width="260" alt="Side-by-side comparison of Wan 3.0 and MAGI-2" title="Side-by-side comparison of Wan 3.0 and MAGI-2"></a>
+
+[@nicravesh](https://x.com/nicravesh/status/2125299456316715315) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125299456316715315&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A stained-glass hummingbird in a gothic cathedral window comes to life: the colored glass panes glow as sunlight streams through, the hummingbird lifts out of the lead-lined frame and hovers in the air, wings blurring, scattering shards of red, blue and gold light that settle back into the window. Slow dolly-in, rich jewel tones, volumetric light rays, dust motes floating.
+```
+
+</details>
+
+<a id="x-2128444142258925876"></a>
+### Live-action surf commercial featuring Pyroclash
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128444142258925876&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2128444142258925876.jpg" width="260" alt="Live-action surf commercial featuring Pyroclash" title="Live-action surf commercial featuring Pyroclash"></a>
+
+[@zioaxie](https://x.com/zioaxie/status/2128444142258925876) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128444142258925876&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a hyperrealistic live-action Super Bowl-style surf commercial combining buddy comedy, premium Rip Curl-inspired cinematography and spectacular Hollywood VFX.
+
+REFERENCES:
+- Zio: Zio's exact identity, physique, sunglasses and beach outfit.
+- Pyroclash: Pyroclash's exact volcanic anatomy, basalt armor and molten magma.
+- Miami beach:  Miami Beach location, lighting, lounger, coconut and sandcastle.
+
+SHOT 01 [0–3s]
+35mm tracking shot. Two adult women in conventional beach bikinis walk past the camera, revealing Zio drinking from a coconut on a lounger while Pyroclash builds a sandcastle.
+
+SHOT 02 [3–6s]
+Medium shot. Zio wipes his sweaty forehead and tells Pyroclash: "Yo, chill out! You almost fried me!"
+
+SHOT 03 [6–8s]
+Pyroclash finishes a crooked sandcastle, then looks at Zio with an unexpectedly endearing, apologetic expression.
+
+SHOT 04 [8–10s]
+Zio notices something offshore and physically lifts his sunglasses with his hand, reacting with disbelief.
+
+SHOT 05 [10–12s]
+Pyroclash turns toward the ocean in surprise. A colossal approaching wave is clearly visible in the background.
+
+SHOT 06 [12–15s]
+Diagonal wide shot. Both characters face the giant wave with stunned expressions while beachgoers run inland. Pyroclash is significantly taller and more massive than Zio.
+
+SHOT 07 [15–18s]
+Spectacular ultra-wide reveal of a colossal 140-meter turquoise wave dominating the horizon.
+
+SHOT 08 [18–19s]
+Zio manually lowers his sunglasses, looks at Pyroclash and smirks. Energetic surf rock begins.
+
+SHOT 09 [19–20s]
+Pyroclash returns his look with a determined nod.
+
+SHOT 10 [20–25s]
+Ground-level tracking shot. Both charge toward the giant wave carrying separate surfboards: turquoise-white for Zio, oversized black-orange for Pyroclash.
+
+Zio drops his linen shirt. Pyroclash advances through upright elemental propulsion, leaving scorched sand behind. They continue into the ocean until waist-deep before mounting their boards and paddling naturally.
+
+SHOT 11 [25–30s]
+Both surf the colossal wave. A spectacular aerial pullback reveals their tiny silhouettes against the monumental water mass. The wave is approximately 50 times taller than Pyroclash.
+
+CONTINUITY:
+Exact character identity, consistent relative scale, natural acting, realistic water physics and permanent wave visibility from Shot 05 onward whenever the ocean is in frame. Pyroclash remains an upright legless fire elemental. No reptilian movement, autonomous sunglasses movement or swapped surfboards.
+
+Authentic beach ambience, synchronized dialogue, escalating ocean roar and original energetic surf rock from second 18.
+
+Premium cinematic advertising, ARRI Alexa 35 look, vibrant summer colors, realistic materials, natural motion blur. No cartoon aesthetics, subtitles or watermarks.
+```
+
+</details>
+
+<a id="x-2128202625241792964"></a>
+### Anime festival sequence with synchronized audio
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128202625241792964&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2128202625241792964.jpg" width="260" alt="Anime festival sequence with synchronized audio" title="Anime festival sequence with synchronized audio"></a>
+
+[@LudovicCreator](https://x.com/LudovicCreator/status/2128202625241792964) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128202625241792964&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+2D Japanese anime feature film style, hand-drawn cel shading, clean line art, painted backgrounds, soft bloom on lights. A summer festival night in a small Japanese town. Deep indigo sky, warm orange and red lantern light, cool blue moonlight. One continuous story, 30 seconds, clean cuts.
+
+Main character (keep identical in every shot): a teenage anime girl with shoulder-length black hair tied at the side with a red ribbon, large amber eyes, wearing a navy blue yukata with a white morning-glory pattern, a yellow obi tied in a bow at the back, and wooden geta sandals.
+
+0 to 4 seconds: side tracking shot. The girl sprints through a narrow festival street under rows of glowing red and white paper lanterns, food stalls and crowd silhouettes sliding past. One hand holds up her yukata hem, her ribbon and sleeves stream behind her. Rapid geta clacks on stone, distant taiko drums, crowd chatter.
+
+4 to 8 seconds: low frontal shot. She keeps running toward the camera, determined face, cheeks flushed, breathing hard, lantern light flickering across her face.
+
+8 to 11 seconds: static low angle from behind. She skids to a stop at the foot of a long stone staircase under a tall vermilion torii gate, puts her hands on her knees, takes one deep breath, then straightens and looks up the stairs. The festival noise fades; cicadas and a soft breeze take over.
+
+11 to 17 seconds: tracking shot from behind and below. She climbs the stairs two at a time through a long tunnel of vermilion torii gates, small stone lanterns glowing on each side, fireflies drifting around her. Steady geta taps on stone, quick breathing.
+
+17 to 20 seconds: static frontal medium shot at the top of the stairs. She takes the final step onto the hilltop, stops, and turns her head toward the open sky, ribbon lifting in the wind. A soft relieved exhale.
+
+20 to 23 seconds: static shot from behind. She walks across the grass to a weathered wooden railing overlooking the glittering town, a river and dark mountains, and rests both hands on the rail.
+
+23 to 27 seconds: wide static shot, the girl a small silhouette in the lower right. A thin glowing streak rises from the town and bursts into a huge golden chrysanthemum firework with red tips, lighting the whole sky and town. Rising whistle, deep boom, crackling sparks.
+
+27 to 30 seconds: close-up of her face in three-quarter view, lit by gold and red firework light, the burst reflected in her eyes. She breaks into a wide, joyful smile and holds it until the end. A second distant boom.
+```
+
+</details>
+
+<a id="x-2126243684354068810"></a>
+### Multi-reference video test with multiple shots
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126243684354068810&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2126243684354068810.jpg" width="260" alt="Multi-reference video test with multiple shots" title="Multi-reference video test with multiple shots"></a>
+
+[@xmliisu](https://x.com/xmliisu/status/2126243684354068810) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126243684354068810&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+SHOT — rehearsal lounge with @A @B @C @D @E @F
+
+Style: large-format cinematic, razor-sharp, high dynamic range, true-to-life colour, faint organic film grain. Precise, restrained, nothing accidental. Strictly photoreal.
+
+TIMING (mandatory, absolute, total length 13 seconds):
+
+0.00–3.55s PHASE 1, the wide high-corner shot, locked off. @B reclines in the white swivel chair at left with arms crossed; @F stands beside him knitting; @D sits cross-legged on the floor at centre with the keytar; @A sits in the wooden armchair at centre right; @E sits on the floor at right hugging her knees; @C sits in the mustard egg chair at far right.
+
+3.55–8.22s PHASE 2, medium close-up of @A, the longest hold in the film, locked off. She squeezes the toy accordion once, then slowly turns her eyes to the camera with a deadpan smirk.
+
+8.22–10.57s PHASE 3, medium close-up of @B, locked off. He turns his head to the camera, unimpressed.
+
+10.57–13.00s PHASE 4, medium close-up of @C, locked off, holding to the last frame. She lowers her white sunglasses with one finger and raises an eyebrow.
+
+The three transitions are instant hard cuts at 3.55s, 8.22s and 10.57s.
+
+SOUND: natural on-set sound effects only. No music, no dialogue. Quiet room tone throughout.
+```
+
+</details>
+
 <a id="x-2127795019645915586"></a>
 ### Fashion brand creative director arrives at Armani Hotel Milano
 
@@ -263,6 +424,440 @@ Hard cuts between scenes. No rear-facing tracking shots. Protagonist visible in 
 Natural environmental audio, professional conversations, footsteps, camera shutters, fabric movement and subdued event ambience. No added musical soundtrack.
 
 Authentic, legible signage. No invented text or gibberish. No subtitles, captions or on-screen titles.
+```
+
+</details>
+
+<a id="x-2128081750320722299"></a>
+### Testing reactive orbital Steadicam movement with opponents
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128081750320722299&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2128081750320722299.jpg" width="260" alt="Testing reactive orbital Steadicam movement with opponents" title="Testing reactive orbital Steadicam movement with opponents"></a>
+
+[@zioaxie](https://x.com/zioaxie/status/2128081750320722299) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128081750320722299&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+15-second hyperrealistic live-action fight sequence, single continuous take, no cuts, 16:9, 35mm lens, reactive Steadicam camera, close and nervous, grounded cinematic realism.
+
+Use the provided references as follows:
+Zio: defines the MAIN FIGHTER: a man with a buzz cut, black rectangular glasses, trimmed facial hair, mustard-yellow hoodie, black jogger pants, white sneakers, wristwatch, average athletic build. He is the new protagonist and must remain the visual anchor throughout the whole sequence.
+Fighters: defines the OPPONENTS and SPECTATORS: preserve the overall variety of the nine-man lineup, their different builds, outfits and identities. Use them as the pool for the secondary fighters and background onlookers.
+Box Ring: defines the ENVIRONMENT: a low basement boxing gym with a metal staircase leading to a bright doorway, heavy bags along the wall, a raised boxing ring with ropes, wooden bleachers, old posters, green-tinted fluorescent tube lights, and a hard daylight shaft entering from above.
+
+The main fighter in the yellow hoodie is inside the ring from the start. He is calm, composed and always remains the visual center of the sequence. The camera constantly reacts to him and to the incoming threats, orbiting tightly around him, reframing quickly, changing height dynamically, and never becoming passive.
+
+The sequence is one continuous 15-second fight inside the ring against multiple opponents.
+
+0.0–4.0s:
+The fight is already active. A first opponent attacks aggressively. The main fighter in yellow reads the distance, redirects the attack, counters at close range and throws the opponent hard onto the canvas. The camera swings around the bodies and drops with the impact, then rises back with the protagonist.
+
+4.0–10.0s:
+A second opponent wearing a grey compression top rushes in. The protagonist engages him in a tight clinch. During the exchange, a third fighter briefly intrudes from the ropes and tries to exploit the distraction, but the protagonist quickly repels him with a single sharp kick without losing control of the clinch. He then redirects the grey-shirted opponent and throws him onto the mat. The camera orbits tightly, with natural foreground occlusion, motion blur and body-contact proximity.
+
+10.0–15.0s:
+A heavier opponent charges in aggressively. The protagonist walks calmly, barely changing pace, then turns to face him. A fast exchange follows: evasive movement, arm control, then a clean, cinematic finishing kick that collapses the attacker onto the canvas. The camera descends with the fall and ends low, with the fallen opponent dominating the foreground and the yellow-hooded protagonist standing stable behind him.
+
+Important constraints:
+- Keep the entire action inside the same boxing ring.
+- Keep the gym architecture, ring geometry, lighting and atmosphere identical throughout.
+- Keep the main fighter’s identity exact to Reference 1.
+- Preserve the yellow hoodie as his defining visual element.
+- The secondary fighters must feel grounded, distinct and physically believable.
+- Spectators remain outside the ropes and react naturally, but never intervene beyond the brief rope-side intrusion.
+- Realistic anatomy, realistic weight transfer, realistic stunt choreography, no cartoon physics.
+- Heavy fine film grain, dim greenish fluorescent ambient light mixed with a hard daylight shaft.
+- No music, no dialogue, no text overlays, no subtitles.
+- Diegetic sound only: footsteps on canvas, cloth movement, impacts, breathing, crowd murmur.
+```
+
+</details>
+
+<a id="x-2127905080359989655"></a>
+### Reconnaissance spacecraft flying over a gas giant
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127905080359989655&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2127905080359989655.jpg" width="260" alt="Reconnaissance spacecraft flying over a gas giant" title="Reconnaissance spacecraft flying over a gas giant"></a>
+
+[@AllaAisling](https://x.com/AllaAisling/status/2127905080359989655) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127905080359989655&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A small, sleek silver reconnaissance spacecraft with a clearly recognizable aerodynamic fuselage, swept wings, transparent cockpit and two powerful rear engines is racing just above the turbulent atmosphere of an enormous gas giant. The planet fills the entire background, with spectacular swirling bands of orange, deep red, cream and electric blue clouds.
+15-SECOND CINEMATIC SCI-FI BLOCKBUSTER.
+0–3 SECONDS:
+The spacecraft races through towering atmospheric storm clouds. Suddenly, an enormous dark silhouette shoots upward through the clouds directly ahead. The pilot banks sharply to avoid it. A colossal futuristic battleship emerges beneath the spacecraft, its gigantic engines illuminating the surrounding clouds.
+3–6 SECONDS:
+The camera swings around to reveal dozens of enormous spacecraft rising from the atmosphere. Massive battleships, angular cruisers and smaller fighter craft emerge in formation. Their engines ignite one after another, illuminating the clouds with brilliant blue-white light. The reconnaissance craft races between two enormous ships.
+6–10 SECONDS:
+The entire fleet accelerates upward toward space. Gigantic battleships break through the cloud tops, leaving enormous spiralling atmospheric trails behind them. Hundreds of smaller fighters sweep past the camera in tight formations. The camera races alongside the rising armada.
+10–13 SECONDS:
+The reconnaissance spacecraft breaks through the atmosphere into open space. The camera pulls back to reveal an immense fleet of hundreds of warships spreading across the planet's horizon. Their silhouettes stretch as far as the eye can see.
+13–15 SECONDS:
+The entire fleet suddenly activates its engines simultaneously. A spectacular wave of blue-white propulsion light sweeps across the armada. The ships accelerate together, transforming the dark space above the planet into a breathtaking field of moving lights.
+VISUAL STYLE:
+Premium photorealistic science-fiction cinema. Distinctive recognizable spacecraft designs, enormous battleships with believable proportions, intricate industrial detailing, spectacular gas giant atmosphere, colossal scale, beautiful planetary lighting, realistic propulsion effects. Grand, majestic and visually overwhelming.
+CAMERA:
+Fast atmospheric pursuit, aggressive banking, close passes between gigantic ships, aerial tracking alongside the ascending fleet and one enormous final wide reveal. No static shots.
+SOUND DESIGN:
+Precise realistic audio only. Powerful spacecraft engines, deep propulsion rumble, atmospheric turbulence, subtle cockpit vibration and layered mechanical engine sounds as the fleet launches. Clean, controlled cinematic sound with natural dynamics. No music, no orchestral score, no synthetic drones, no excessive bass impacts.
+Maintain consistent spacecraft geometry and recognizable ship silhouettes. The battleships must look like actual engineered spacecraft, not abstract floating objects. No text, no logos, no dialogue.
+```
+
+</details>
+
+<a id="x-2126354110232375732"></a>
+### Camera move comparison with a rider and gunman
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126354110232375732&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2126354110232375732.jpg" width="260" alt="Camera move comparison with a rider and gunman" title="Camera move comparison with a rider and gunman"></a>
+
+[@EvoLinkAi](https://x.com/EvoLinkAi/status/2126354110232375732) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126354110232375732&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Use [img1] as the clean start frame. Preserve the train, man, lighting, color, film grain, and composition from the start frame.
+
+Use [vid1] as a motion reference for camera choreography and timing. Match the timing and path of the camera move as closely as possible, including the shake, the pan right, the pan back, and the final push-in.
+
+The train is already at full speed on frame 1. Because the camera is attached to the side of the train, the train remains relatively stable while the environment, tracks, dirt, dust, and telegraph poles streak rapidly from right to left across the frame.
+
+The world rushes past at high speed. The railroad tracks, dirt, grass, dust, and nearby ground streak rapidly from right to left with strong horizontal motion blur. Railroad ties and foreground details whip past in a fast strobing blur. Distant mountains move much more slowly, creating strong parallax.
+
+Action:
+The man leaning out of the doorway ducks as a bullet strikes the side of the train, kicking up sparks and dust. He raises his pistol and fires several shots while the camera pans right.
+
+As the camera pans right, reveal a wild west sheriff on horseback in the same relative placement as the green box in [vid1]. The sheriff is galloping hard alongside the train. The landscape is still racing past. The sheriff gets shot and tumbles off the horse away from camera. The horse continues running.
+
+The camera then pans back to the man on the train and pushes forward toward him, keeping the same high-speed background streaking and heavy wind the entire time.
+
+Do not slow the train down. Do not make the train drift gently. Do not make the landscape move at walking speed. Do not make the shot feel like a slow scenic ride. Keep the train violently fast throughout. No music.
+```
+
+</details>
+
+<a id="x-2126485247684682220"></a>
+### Golf bunker shot physics test comparison
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126485247684682220&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2126485247684682220.jpg" width="260" alt="Golf bunker shot physics test comparison" title="Golf bunker shot physics test comparison"></a>
+
+[@Creatify_Labs](https://x.com/Creatify_Labs/status/2126485247684682220) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126485247684682220&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+0-2s: Hyper-clean sporting-goods commercial look, hard noon sun, bright saturated green grass, pale sand in a sand bunker. The camera sits low behind the edge of the bunker. In frame: a polished steel golf club rests behind a white golf ball in the sand. A second white ball sits on the green grass near the cup, the hole in the green.
+2-4s: The club swings through and knocks the first ball up out of the bunker in a wide spray of sand.
+4-6s: The first ball lands on the green and rolls toward the cup. The camera follows the rolling ball.
+6-8s: The rolling first ball bumps into the second ball that is waiting near the cup. The second ball tips over the edge and drops down into the cup.
+8-10s: The first ball stops just short of the rim of the cup. The shot ends tight on the cup: the second ball is inside the cup, and the first ball rests at the lip. One continuous follow with no cuts, and no third ball anywhere.
+```
+
+</details>
+
+<a id="x-2128175688322634035"></a>
+### A romantic spark at a Miami auto garage
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128175688322634035&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2128175688322634035.jpg" width="260" alt="A romantic spark at a Miami auto garage" title="A romantic spark at a Miami auto garage"></a>
+
+[@PrometheanAIX](https://x.com/PrometheanAIX/status/2128175688322634035) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128175688322634035&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Miami — Built, Not Bought
+
+Model: MAGI-2 | Higgsfield
+
+Duration: 30 seconds
+
+Location: Miami, Florida — Wynwood
+
+Time: Sunny afternoon
+
+Character & Environment References
+Man.png: Man 1, the main character and co-owner of Wynwood Auto Works. Handsome, charismatic, athletic and approachable.
+Mechanic.png: Man 2, an experienced automotive mechanic wearing a dark gray jumpsuit with subtle grease marks and a small Wynwood Auto Works chest logo.
+Woman.png: Woman 1, the client. An exceptionally beautiful woman in her early 30s with model-like facial features, wearing a white blouse, a finely checkered black-and-white pencil skirt and modest black heels.
+
+Shop1.png: Exterior architectural reference for the workshop, glass frontage, entrance and surrounding sidewalk.
+
+Shop2.png: Primary interior workshop reference, vehicle placement, automotive equipment and natural lighting.
+Shop3.png: Additional interior workshop reference, spatial layout and the restored silver Porsche 911.
+Maintain exact facial identities, hairstyles, clothing and physical proportions from the character reference sheets. Treat all three workshop images as different perspectives of the same physical location.
+
+Scene 1 | 0–3s — Arrival in Wynwood
+
+Man 1 (Man.png) walks along a vibrant Wynwood sidewalk toward his automotive workshop. Colorful street murals, palm trees, converted industrial buildings and casually dressed pedestrians. Beautiful Miami afternoon sunlight.
+
+Signature camera move 1: A dynamic tracking shot moves alongside him before sweeping into a frontal three-quarter angle, using passing pedestrians and architectural elements to create cinematic foreground parallax.
+
+Scene 2 | 3–6s — Automotive Craftsmanship
+
+Inside Wynwood Auto Works (Shop2.png, Shop3.png), Man 1 examines the restored silver Porsche 911 alongside Man 2 (Mechanic.png).
+Man 1 carefully examines the bodywork while the mechanic wipes his hands with a shop towel.
+
+Man 1: “How's she looking?”
+
+Man 2: “Almost ready.”
+
+They exchange confident, satisfied expressions.
+
+Scene 3 | 6–9s — Final Inspection
+
+Man 1 opens the driver's door and examines the beautifully restored cognac leather interior, classic dashboard and steering wheel.
+
+Signature camera move 2: A fluid cinematic sweep follows the Porsche's reflective silver bodywork, moves past the open driver's door and transitions into a close-up of Man 1 examining the interior. Sophisticated rack focus and realistic reflections across the polished surfaces.
+
+His expression communicates pride in the quality of their work.
+
+Scene 4 | 9–13s — The Client Arrives
+
+Woman 1 (Woman.png) enters through the glass-fronted workshop entrance (Shop1.png). Man 1 approaches her with a welcoming smile.
+
+He gestures toward her restored Porsche.
+Woman 1: “Wow. It looks incredible.”
+
+Man 1: “Wait till you see the engine.”
+
+She smiles with genuine enthusiasm.
+
+Scene 5 | 13–18s — An Unexpected Connection
+
+Man 1 and Woman 1 lean over the Porsche's open rear engine compartment. He points out details of the completed restoration while she listens with genuine interest.
+Man 1: “We rebuilt this from the ground up.”
+
+She turns toward him just as he turns toward her. Their faces are unexpectedly close. Their eyes meet, and spontaneous, warm smiles develop.
+
+An intimate cinematic close-up captures the subtle emotional connection. Brief lingering eye contact, softened expressions and a genuine smile that reaches their eyes.
+
+Neither character consciously initiates the flirtation. The attraction emerges naturally from the moment.
+
+Scene 6 | 18–22s — Back to Business
+
+They suddenly become aware that their eye contact has lingered longer than expected.
+
+Both straighten up and briefly look away, slightly awkward and flustered. Man 1 gives a sheepish smile and redirects his attention toward the Porsche. Woman 1 briefly looks down, suppressing an affectionate, amused smile.
+Man 1: “So, uh... just a few finishing touches.”
+
+Woman 1: “Of course.”
+
+Their attempt to resume a professional posture creates a charming, vulnerable moment. Subtle and believable, never exaggerated or comedic.
+
+Scene 7 | 22–26s — Until Tomorrow
+
+Standing beside the Porsche, Man 1 regains his professional composure.
+
+Man 1: “It'll be ready first thing tomorrow morning.”
+
+Woman 1: “Perfect. Thank you.”
+She turns toward the workshop entrance.
+
+Man 1 watches her leave with a relaxed, affectionate expression.
+
+Scene 8 | 26–30s — The Knowing Smile
+
+Woman 1 reaches the glass entrance (Shop1.png). Just before leaving, she pauses and turns back toward Man 1.
+
+She gives him a subtle, knowing smile, silently acknowledging the unexpected connection they shared.
+
+Cut to an intimate close-up of Man 1 returning her smile. His expression combines warmth, happiness and slight vulnerability.
+
+Cut back to Woman 1 as she walks through the glass door into the sunny Miami afternoon.
+No dialogue during this final exchange.
+
+Hard cut to black.
+
+Workshop & Environmental Continuity
+
+Wynwood Auto Works is a spacious, upscale custom automotive workshop inside a converted industrial warehouse. High ceilings, exposed steel trusses, polished concrete floors, professional automotive lifts, organized tool cabinets and industrial lighting.
+
+The entire street-facing exterior wall consists of floor-to-ceiling glass divided by black metal framing.
+
+Exactly three vehicles inside the workshop: the client's restored metallic silver classic Porsche 911 prominently positioned in the foreground, a classic American muscle car and a vintage off-road vehicle being serviced in the background.
+
+Maintain consistent vehicle identities, colors, workshop geometry, equipment placement and lighting throughout the video. The Porsche has a rear-mounted engine and cognac leather upholstery.
+Outside the glass frontage, pedestrians walk naturally along the moderately busy sidewalk. Occasional vehicles pass in the street. Palm trees, colorful Wynwood murals and bright Miami sunshine remain visible.
+
+Use Shop2.png as the primary interior reference. Use Shop1.png and Shop3.png for supplementary architectural and environmental guidance.
+
+Photography & Cinematography
+
+Ultra-photorealistic footage captured with an ARRI Alexa 35 professional-grade cinema camera and premium cinematic lenses.
+
+Exceptional cinematography with artistic compositions, sophisticated foreground layering, varied focal lengths, controlled depth of field, natural motion blur and authentic optical reflections.
+
+Match the photographic exposure, rich natural colors and realistic editorial finish of the supplied reference images. Warm Miami sunlight streams through the glass frontage, creating realistic shadows and reflections on vehicles and polished concrete.
+
+Maintain natural photographic exposure on faces. No excessive HDR, artificial glow, oversaturation or CGI appearance.
+
+Motion & Pacing
+
+The majority of the video unfolds in real time at normal human movement speeds. Walking, gestures, conversations, mechanical work, facial expressions and background activity behave exactly as they would in real life.
+
+Prioritize spontaneous, purposeful movement and realistic physical interactions.
+
+Allow subtle slow motion in one or two intimate emotional close-ups only. All remaining shots play at natural real-world speed.
+
+No continuous slow motion, artificial speed ramps, floating movements or exaggerated pauses.
+
+Character Appearance & Realism
+
+All principal characters are exceptionally attractive with beautiful, model-like facial features and naturally proportioned physiques.
+
+Preserve the exact identities established in Man.png, Mechanic.png and Woman.png.
+
+Authentic human skin with visible pores, fine facial hair, subtle imperfections and natural tonal variation. No fake skin, waxy faces, plastic textures, oily surfaces, artificial smoothing or uncanny expressions.
+
+Supporting characters must have distinctly different faces, hairstyles, physiques and clothing. No character duplication or twinning.
+
+Realistic hands, accurate mechanical interactions, authentic automotive details, believable physics and natural fabric movement.
+
+Acting & Emotional Direction
+
+The emotional progression is professional confidence, genuine client satisfaction, unexpected attraction, mutual vulnerability and an unspoken possibility.
+
+Use subtle eyebrow movements, spontaneous smiles, softened eyes, brief downward glances, natural breathing and restrained nervous gestures.
+
+The romantic connection must feel spontaneous and authentic. No exaggerated flirting, winking, seductive posing, theatrical acting or prolonged staring.
+
+Their momentary awkwardness should be endearing rather than uncomfortable.
+
+All dialogue spoken in natural conversational American English with accurate lip synchronization. No yelling or exaggerated vocal delivery.
+
+Audio & Production Rules
+
+Natural location ambience only: workshop tools, subtle mechanical sounds, footsteps, conversations, distant street traffic and the sound of the glass entrance door opening and closing.
+
+Absolutely no music, soundtrack, score, beat, melody or instrumental audio.
+
+Hard cuts between scenes. Man 1 remains central to the narrative. No rear-facing tracking shots of the protagonist.
+
+All visible signage and environmental text must be correctly spelled, readable English. Preserve the exact workshop name: WYNWOOD AUTO WORKS.
+
+No misspellings, typographical errors, invented words or gibberish.
+
+No subtitles, captions, opening titles or on-screen text overlays.
+```
+
+</details>
+
+<a id="x-2126491029935423717"></a>
+### Camera descending in a gallery test comparison
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126491029935423717&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2126491029935423717.jpg" width="260" alt="Camera descending in a gallery test comparison" title="Camera descending in a gallery test comparison"></a>
+
+[@Creatify_Labs](https://x.com/Creatify_Labs/status/2126491029935423717) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126491029935423717&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+One continuous photorealistic shot, no cuts, inside a huge restored stone hall set up for a coronation rehearsal. Cool daylight comes through tall windows and mixes with warm chandelier light.
+The camera starts high in a side gallery, looking down the full sixty-metre central aisle between rows of gilded chairs. Then the camera drops down and levels off at head height just inside the entrance doors.
+At the doors, two stewards in grey uniforms kick a thick red carpet roll to start it moving. The roll shoots down the stone aisle at very high speed, unrolling as it goes.
+The camera glides backward ahead of the unrolling roll, matching its speed. The long view down to the raised platform at the far end stays in sharp focus the whole way.
+As the roll unrolls, it gets visibly smaller and smaller, while the laid-out carpet grows longer behind it in one continuous red strip.
+Near the raised platform, the roll is now small and light, and it slows down. It stops completely against the step of the platform. It does not climb the step and does not pass it.
+At the exact moment the roll stops, petal cannons fire from both side galleries. White petals rise in arcs over the aisle, slow down at the tops of their arcs, and drift down over the chairs and the carpet.
+The camera holds at the platform as petals hang in the air and fall through the mixed light. The shot ends with the carpet flat and still.
+The carpet never rolls back up, and no second roll appears.
+```
+
+</details>
+
+<a id="x-2128372104793919518"></a>
+### UGC ad of a man unboxing multivitamins
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128372104793919518&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2128372104793919518.jpg" width="260" alt="UGC ad of a man unboxing multivitamins" title="UGC ad of a man unboxing multivitamins"></a>
+
+[@abs_crea8or](https://x.com/abs_crea8or/status/2128372104793919518) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128372104793919518&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a high-energy, realistic 15-second User Generated Content (UGC) product advertisement featuring a Zimbabwean man in his mid-to-late 20s unboxing and trying a premium daily multivitamin supplement.
+
+The video should feel like authentic smartphone footage captured at home, not a traditional commercial. Use rapid jump cuts, satisfying ASMR sounds, natural reactions, realistic movements, and cinematic product close-ups.
+
+PRODUCT: VITALEAF DAILY MULTIVITAMIN.
+
+A premium daily multivitamin supplement in a matte-forest-green bottle with a brushed gold cap, a clean white label with minimal typography, a tamper-proof foil seal, a child-resistant push-and-turn cap, soft oval capsules in warm amber, a small scoop-free pour spout, and a slim 30-day pill organizer included in the box.
+
+SHOT 1: THE ARRIVAL (0-2s)
+
+[Medium shot, eye-level]
+
+The man stands in his kitchen with a small delivery box branded "VITALEAF DAILY" on the counter. He tears the sealing tape open in one satisfying motion.
+
+SFX: Loud, crisp tape ripping sound.
+
+SHOT 2: THE REVEAL (2-4s)
+
+[Medium shot, slightly low angle]
+
+He lifts the lid, pulls out the green bottle, and reveals the clean label and gold cap. He looks genuinely impressed.
+
+Dialogue: "Okay, this finally came!"
+
+SFX: Cardboard movement, packaging rustling, bottle sliding out.
+
+SHOT 3: THE CLOSE LOOK (4-7s)
+
+[Full shot, clean jump cut]
+
+He holds the VITALEAF bottle up to the camera, runs his thumb along the gold cap, and peels off the foil seal. He pushes and twists the child-resistant cap open and the foil pops.
+
+Dialogue: "Look at this! The packaging feels so premium."
+
+SFX: Foil peeling, cap clicking open, soft capsule rattle.
+
+SHOT 4: THE DAILY ROUTINE (7-11s)
+
+[Close-up, 45-degree angle]
+
+He pours a capsule into his palm, shows it to the camera, then fills a glass of water. He fills one compartment of the pill organizer, then takes the capsule with a sip of water. He raises his eyebrows, clearly impressed by how easy it is to swallow.
+
+SFX: Capsules pouring, glass filling, pill organizer lid clicking, water sip.
+
+SHOT 5: THE FINAL EXPERIENCE (11-13s)
+
+[Medium shot, eye-level]
+
+He puts on his jacket, grabs his keys, glances at the bottle on the counter, and smiles directly at the camera.
+
+Dialogue: "Wait... this is the easiest part of my morning routine!"
+
+SHOT 6: HERO PRODUCT SHOT (13-15s)
+
+[Slow cinematic close-up]
+
+The VITALEAF DAILY bottle sits on the kitchen counter beside its open box, the pill organizer, a glass of water, and a bowl of fresh fruit. Soft natural window light reflects across the matte-forest-green bottle and gold cap.
+
+Final dialogue: "This is officially my new favourite daily habit."
+
+VIDEO STYLE:
+
+- Vertical 9:16 format.
+- Total duration: 15 seconds.
+- Ultra-realistic smartphone footage.
+- Natural human movements and expressions.
+- Fast-paced jump cuts.
+- Crisp product details.
+- Realistic foil peeling, capsule pouring, and cap opening.
+- Authentic ASMR sound design.
+- Natural indoor lighting.
+- No artificial-looking CGI.
+- Consistent product design across every shot.
+- Accurate hand movements and realistic product interactions.
+
+The final result should look like a genuine viral product-review video filmed by a real customer.
 ```
 
 </details>

@@ -6,7 +6,7 @@
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125373412910747712&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125373412910747712.jpg" width="240" alt="An FPV flight through the age of dinosaurs" title="An FPV flight through the age of dinosaurs"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125849409078645150&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125849409078645150.jpg" width="240" alt="The last train home" title="The last train home"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125791629982437711&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125791629982437711.jpg" width="240" alt="A blind swordsman in a dark folktale" title="A blind swordsman in a dark folktale"></a></p>
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125795679201304780&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125795679201304780.jpg" width="240" alt="The city bows down for a Parisian coffee" title="The city bows down for a Parisian coffee"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126310681766994319&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126310681766994319.jpg" width="240" alt="Time Freezes in a Japanese Alley" title="Time Freezes in a Japanese Alley"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125844812167569730&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125844812167569730.jpg" width="240" alt="A winter day from a camera roll" title="A winter day from a camera roll"></a></p>
 
-**137 prompts de 65 creadores, con actualizaciones diarias**
+**154 prompts de 74 creadores, con actualizaciones diarias**
 
 **[▶ Crea un vídeo ahora →](https://freebeat.ai/magi-2-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
 
@@ -26,12 +26,12 @@ MAGI-2 de Sand AI crea **vídeos en 1080p de hasta 30 segundos con sonido nativo
 
 - [Videoclips y actuaciones](#music-videos) (7)
 - [Acción y aventura](#action) (15)
-- [Cortometrajes](#short-films) (25)
+- [Cortometrajes](#short-films) (26)
 - [Animación y fantasía](#animation) (54)
-- [Publicidad y moda](#ads-fashion) (8)
-- [Diálogo y comedia](#dialogue-comedy) (24)
+- [Publicidad y moda](#ads-fashion) (20)
+- [Diálogo y comedia](#dialogue-comedy) (25)
 - [Vida cotidiana](#everyday-life) (3)
-- [Movimientos de cámara y efectos](#camera-effects) (1)
+- [Movimientos de cámara y efectos](#camera-effects) (4)
 - [Instala la skill](#install-as-a-skill)
 - [Añade un prompt](#add-a-prompt)
 
@@ -724,6 +724,24 @@ Photorealistic comedy short, 16:9. The full frame shows third-person open-world 
 ```
 
 [Lee el prompt completo](prompts/short-films.md#x-2128088641042043112)
+
+</details>
+
+<a id="x-2126751519718731791"></a>
+### Crystal bird shattering and reassembling
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126751519718731791&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126751519718731791.jpg" width="260" alt="Crystal bird shattering and reassembling" title="Crystal bird shattering and reassembling"></a>
+
+[@nicravesh](https://x.com/nicravesh/status/2126751519718731791) · **[Pruébalo en Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126751519718731791&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A glassblower's workshop at night, warm furnace glow. A blob of molten orange glass is shaped mid-air into a delicate hummingbird with a long beak and fine wing feathers. It cools from glowing orange to transparent crystal, then the wings shatter int…
+```
+
+[Lee el prompt completo](prompts/short-films.md#x-2126751519718731791)
 
 </details>
 
@@ -2058,6 +2076,100 @@ Create a heartwarming, ultra-cute 3D chibi animated commercial inside a massive,
 
 </details>
 
+<a id="x-2127038018364018763"></a>
+### Sand and liquid gold storm comparison
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127038018364018763&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127038018364018763.jpg" width="260" alt="Sand and liquid gold storm comparison" title="Sand and liquid gold storm comparison"></a>
+
+[@nicravesh](https://x.com/nicravesh/status/2127038018364018763) · **[Pruébalo en Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127038018364018763&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A vast desert at golden hour. A colossal tornado of sand rises from the dunes. As it spins, the grains melt into glowing liquid gold that streams upward in spiraling ribbons. The ribbons break apart into thousands of metallic birds that scatter acros…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2127038018364018763)
+
+</details>
+
+<a id="x-2125299456316715315"></a>
+### Side-by-side comparison of Wan 3.0 and MAGI-2
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125299456316715315&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125299456316715315.jpg" width="260" alt="Side-by-side comparison of Wan 3.0 and MAGI-2" title="Side-by-side comparison of Wan 3.0 and MAGI-2"></a>
+
+[@nicravesh](https://x.com/nicravesh/status/2125299456316715315) · **[Pruébalo en Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125299456316715315&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A stained-glass hummingbird in a gothic cathedral window comes to life: the colored glass panes glow as sunlight streams through, the hummingbird lifts out of the lead-lined frame and hovers in the air, wings blurring, scattering shards of red, blue …
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2125299456316715315)
+
+</details>
+
+<a id="x-2128444142258925876"></a>
+### Live-action surf commercial featuring Pyroclash
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128444142258925876&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2128444142258925876.jpg" width="260" alt="Live-action surf commercial featuring Pyroclash" title="Live-action surf commercial featuring Pyroclash"></a>
+
+[@zioaxie](https://x.com/zioaxie/status/2128444142258925876) · **[Pruébalo en Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128444142258925876&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a hyperrealistic live-action Super Bowl-style surf commercial combining buddy comedy, premium Rip Curl-inspired cinematography and spectacular Hollywood VFX.
+
+REFERENCES:…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2128444142258925876)
+
+</details>
+
+<a id="x-2128202625241792964"></a>
+### Anime festival sequence with synchronized audio
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128202625241792964&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2128202625241792964.jpg" width="260" alt="Anime festival sequence with synchronized audio" title="Anime festival sequence with synchronized audio"></a>
+
+[@LudovicCreator](https://x.com/LudovicCreator/status/2128202625241792964) · **[Pruébalo en Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128202625241792964&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+2D Japanese anime feature film style, hand-drawn cel shading, clean line art, painted backgrounds, soft bloom on lights. A summer festival night in a small Japanese town. Deep indigo sky, warm orange and red lantern light, cool blue moonlight. One co…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2128202625241792964)
+
+</details>
+
+<a id="x-2126243684354068810"></a>
+### Multi-reference video test with multiple shots
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126243684354068810&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126243684354068810.jpg" width="260" alt="Multi-reference video test with multiple shots" title="Multi-reference video test with multiple shots"></a>
+
+[@xmliisu](https://x.com/xmliisu/status/2126243684354068810) · **[Pruébalo en Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126243684354068810&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+SHOT — rehearsal lounge with @A @B @C @D @E @F
+
+Style: large-format cinematic, razor-sharp, high dynamic range, true-to-life colour, faint organic film grain. Precise, restrained, nothing accidental. Strictly photoreal.…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2126243684354068810)
+
+</details>
+
 <a id="x-2127795019645915586"></a>
 ### Fashion brand creative director arrives at Armani Hotel Milano
 
@@ -2075,6 +2187,141 @@ Model: MAGI-2 | Higgsfield…
 ```
 
 [Lee el prompt completo](prompts/ads-fashion.md#x-2127795019645915586)
+
+</details>
+
+<a id="x-2128081750320722299"></a>
+### Testing reactive orbital Steadicam movement with opponents
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128081750320722299&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2128081750320722299.jpg" width="260" alt="Testing reactive orbital Steadicam movement with opponents" title="Testing reactive orbital Steadicam movement with opponents"></a>
+
+[@zioaxie](https://x.com/zioaxie/status/2128081750320722299) · **[Pruébalo en Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128081750320722299&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+15-second hyperrealistic live-action fight sequence, single continuous take, no cuts, 16:9, 35mm lens, reactive Steadicam camera, close and nervous, grounded cinematic realism.
+
+Use the provided references as follows:…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2128081750320722299)
+
+</details>
+
+<a id="x-2127905080359989655"></a>
+### Reconnaissance spacecraft flying over a gas giant
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127905080359989655&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127905080359989655.jpg" width="260" alt="Reconnaissance spacecraft flying over a gas giant" title="Reconnaissance spacecraft flying over a gas giant"></a>
+
+[@AllaAisling](https://x.com/AllaAisling/status/2127905080359989655) · **[Pruébalo en Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127905080359989655&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A small, sleek silver reconnaissance spacecraft with a clearly recognizable aerodynamic fuselage, swept wings, transparent cockpit and two powerful rear engines is racing just above the turbulent atmosphere of an enormous gas giant. The planet fills …
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2127905080359989655)
+
+</details>
+
+<a id="x-2126354110232375732"></a>
+### Camera move comparison with a rider and gunman
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126354110232375732&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126354110232375732.jpg" width="260" alt="Camera move comparison with a rider and gunman" title="Camera move comparison with a rider and gunman"></a>
+
+[@EvoLinkAi](https://x.com/EvoLinkAi/status/2126354110232375732) · **[Pruébalo en Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126354110232375732&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Use [img1] as the clean start frame. Preserve the train, man, lighting, color, film grain, and composition from the start frame.
+
+Use [vid1] as a motion reference for camera choreography and timing. Match the timing and path of the camera move as clo…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2126354110232375732)
+
+</details>
+
+<a id="x-2126485247684682220"></a>
+### Golf bunker shot physics test comparison
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126485247684682220&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126485247684682220.jpg" width="260" alt="Golf bunker shot physics test comparison" title="Golf bunker shot physics test comparison"></a>
+
+[@Creatify_Labs](https://x.com/Creatify_Labs/status/2126485247684682220) · **[Pruébalo en Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126485247684682220&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+0-2s: Hyper-clean sporting-goods commercial look, hard noon sun, bright saturated green grass, pale sand in a sand bunker. The camera sits low behind the edge of the bunker. In frame: a polished steel golf club rests behind a white golf ball in the s…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2126485247684682220)
+
+</details>
+
+<a id="x-2128175688322634035"></a>
+### A romantic spark at a Miami auto garage
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128175688322634035&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2128175688322634035.jpg" width="260" alt="A romantic spark at a Miami auto garage" title="A romantic spark at a Miami auto garage"></a>
+
+[@PrometheanAIX](https://x.com/PrometheanAIX/status/2128175688322634035) · **[Pruébalo en Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128175688322634035&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Miami — Built, Not Bought
+
+Model: MAGI-2 | Higgsfield…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2128175688322634035)
+
+</details>
+
+<a id="x-2126491029935423717"></a>
+### Camera descending in a gallery test comparison
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126491029935423717&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126491029935423717.jpg" width="260" alt="Camera descending in a gallery test comparison" title="Camera descending in a gallery test comparison"></a>
+
+[@Creatify_Labs](https://x.com/Creatify_Labs/status/2126491029935423717) · **[Pruébalo en Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126491029935423717&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+One continuous photorealistic shot, no cuts, inside a huge restored stone hall set up for a coronation rehearsal. Cool daylight comes through tall windows and mixes with warm chandelier light.
+The camera starts high in a side gallery, looking down th…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2126491029935423717)
+
+</details>
+
+<a id="x-2128372104793919518"></a>
+### UGC ad of a man unboxing multivitamins
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128372104793919518&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2128372104793919518.jpg" width="260" alt="UGC ad of a man unboxing multivitamins" title="UGC ad of a man unboxing multivitamins"></a>
+
+[@abs_crea8or](https://x.com/abs_crea8or/status/2128372104793919518) · **[Pruébalo en Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128372104793919518&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a high-energy, realistic 15-second User Generated Content (UGC) product advertisement featuring a Zimbabwean man in his mid-to-late 20s unboxing and trying a premium daily multivitamin supplement.
+
+The video should feel like authentic smartpho…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2128372104793919518)
 
 </details>
 
@@ -2249,6 +2496,26 @@ ENVIRONMENT: Bedroom → bathroom → kitchen → apartment hallway → street �
 ```
 
 [Lee el prompt completo](prompts/dialogue-comedy.md#x-2125863211102802157)
+
+</details>
+
+<a id="x-2127508046406627606"></a>
+### Two riders standoff at a rainy gas station
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127508046406627606&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127508046406627606.jpg" width="260" alt="Two riders standoff at a rainy gas station" title="Two riders standoff at a rainy gas station"></a>
+
+[@HBCoop_](https://x.com/HBCoop_/status/2127508046406627606) · **[Pruébalo en Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127508046406627606&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+ALL DIALOGUE IS SPOKEN IN ENGLISH. No other language.
+
+[EXT. HIGHWAY GAS STATION, RURAL GEORGIA - NIGHT, LIGHT RAIN - 25s - 6 SHOTS]…
+```
+
+[Lee el prompt completo](prompts/dialogue-comedy.md#x-2127508046406627606)
 
 </details>
 
@@ -2648,6 +2915,44 @@ Create a 30-second, 1080p, 16:9 ultra-realistic early-2000s DV home video captur
 <a id="camera-effects"></a>
 ## Movimientos de cámara y efectos
 
+<a id="x-2126586143588466746"></a>
+### Product video created from a single photo
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126586143588466746&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126586143588466746.jpg" width="260" alt="Product video created from a single photo" title="Product video created from a single photo"></a>
+
+[@anjmaxx](https://x.com/anjmaxx/status/2126586143588466746) · **[Pruébalo en Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126586143588466746&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A high-speed luxury craftsmanship trailer driven by fast physical camera travel, accelerated manufacturing action and sharp cuts on impact. ARRI Alexa Mini LF camera feel with close-focus probe-lens perspectives for manufacturing and a 50mm product-p…
+```
+
+[Lee el prompt completo](prompts/camera-effects.md#x-2126586143588466746)
+
+</details>
+
+<a id="x-2128415711907418494"></a>
+### Video generated using GPT image and MAGI-2
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128415711907418494&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2128415711907418494.jpg" width="260" alt="Video generated using GPT image and MAGI-2" title="Video generated using GPT image and MAGI-2"></a>
+
+[@wquguru](https://x.com/wquguru/status/2128415711907418494) · **[Pruébalo en Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128415711907418494&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+MAGI-2 / 8套高频时尚平面交互卡点变装导演提示词
+
+基础参数…
+```
+
+[Lee el prompt completo](prompts/camera-effects.md#x-2128415711907418494)
+
+</details>
+
 <a id="x-2126534486795960588"></a>
 ### At-Home Outfit Changes
 
@@ -2665,6 +2970,26 @@ Aspect ratio：9:16竖屏…
 ```
 
 [Lee el prompt completo](prompts/camera-effects.md#x-2126534486795960588)
+
+</details>
+
+<a id="x-2127493958016090272"></a>
+### A Creative Life in Fukuoka Studio
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127493958016090272&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127493958016090272.jpg" width="260" alt="A Creative Life in Fukuoka Studio" title="A Creative Life in Fukuoka Studio"></a>
+
+[@PrometheanAIX](https://x.com/PrometheanAIX/status/2127493958016090272) · **[Pruébalo en Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127493958016090272&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A Creative Life in Fukuoka
+
+Model: MAGI-2 | Higgsfield platform…
+```
+
+[Lee el prompt completo](prompts/camera-effects.md#x-2127493958016090272)
 
 </details>
 
