@@ -2,6 +2,73 @@
 
 [Back to the gallery](../README.md#ads-fashion)
 
+<a id="x-2125526833785614640"></a>
+### A lucky moment with a Fanta drink
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125526833785614640&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2125526833785614640.jpg" width="260" alt="A lucky moment with a Fanta drink" title="A lucky moment with a Fanta drink"></a>
+
+[@Sheldon056](https://x.com/Sheldon056/status/2125526833785614640) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125526833785614640&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+30-second feature film quality 3D animation, premium cinematic family adventure, award-winning animated movie quality, Pixar-inspired emotional storytelling, DreamWorks expressive acting, Netflix-quality animation, handcrafted stylized realism, premium physically based rendering (PBR), ultra detailed textures, expressive facial animation, soft rounded character design, fluffy curly hair, warm orange color palette, cinematic lighting, volumetric sunlight, HDR, ray-traced reflections, realistic depth of field, beautiful composition, ultra polished, masterpiece, 4K UHD, 60fps.
+MAIN CHARACTER
+Cute 6-year-old boy, fluffy curly dark brown hair, large expressive brown eyes, soft round cheeks, oversized orange hoodie, beige shorts, white sneakers, adorable proportions, consistent appearance throughout the entire film.
+ENVIRONMENT
+Modern clean city sidewalk during warm golden afternoon. Bright orange Fanta vending machine beside the sidewalk. Everything is clean, colorful and cinematic.
+STORY — 30 SECONDS
+0–6 seconds:
+The little boy happily walks toward the orange Fanta vending machine. His eyes sparkle with excitement after seeing rows of cold Fanta Orange cans behind the glass.
+Boy (excited): “Yayyy! Fanta!”
+He smiles brightly and carefully inserts one coin.
+Show a close-up of the coin entering the correct coin slot. The coin disappears naturally inside the machine. Mechanical sounds play.
+6–11 seconds:
+The machine accepts the coin, but nothing comes out. The delivery slot remains empty.
+Boy (sad): “Aww… why won’t it come out? I just wanted a Fanta…”
+He sighs and slowly sits down beside the vending machine, leaning against it with lowered shoulders.
+========================
+
+CONTINUITY LOCK
+From this exact moment until the end of the film:
+The boy MUST remain beside the vending machine.
+Freeze character continuity. Lock character position. Lock sitting pose. Lock body orientation. Lock camera orientation. Lock spatial relationship with the vending machine.
+The boy NEVER stands up. The boy NEVER walks. The boy NEVER moves forward. The boy NEVER enters the street.
+The distance between the boy and the vending machine NEVER changes.
+Maintain identical sitting position for every remaining shot.
+11–17 seconds:
+Meanwhile, an orange Fanta delivery truck drives smoothly along the road.
+A cute chubby orange cat suddenly jumps onto the truck windshield.
+The driver is surprised and immediately performs an emergency brake.
+The truck DOES NOT crash. The truck DOES NOT hit anything. The truck DOES NOT flip. The truck remains completely intact.
+The sudden braking creates a powerful jolt.
+The rear container door accidentally swings open.
+17–22 seconds:
+Hundreds of perfectly clean, unopened Fanta Orange cans burst outward.
+Some cans remain inside the container. Some bounce onto the road.
+Several cans fly gracefully through the air using believable cartoon physics.
+One perfectly clean, unopened, factory-sealed Fanta Orange can flies directly toward the boy.
+22–26 seconds:
+Without changing his sitting position, without standing, and without moving away from the vending machine, the boy simply extends both hands and catches the sealed can in mid-air.
+The can NEVER touches the ground.
+The can remains completely unopened after being caught.
+Boy (excited): “Whoa! I think I just used all my luck for this year!”
+He laughs happily.
+26–30 seconds:
+Only AFTER catching the can, he looks at it.
+He slowly pulls the tab.
+The can opens with a refreshing fizz sound.
+He takes his very first sip.
+He smiles with pure joy.
+Golden sunlight fills the scene.
+End with a beautiful cinematic hero shot of the happy little boy still sitting beside the orange Fanta vending machine while holding the opened Fanta can.
+CAMERA
+Cinematic tracking shot. Smooth dolly movement. Close-up coin insertion. Close-up facial emotions. Smooth transition. Slow-motion flying can. Close-up catch. Hero ending.
+```
+
+</details>
+
 <a id="x-2125795679201304780"></a>
 ### The city bows down for a Parisian coffee
 
@@ -105,6 +172,84 @@ SHOT 03 | 6–9s: The chef tosses ingredients into a pan. A beautiful flame brie
 SHOT 04 | 9–12s: Delicate sauce is poured onto a handmade ceramic plate. Every ingredient is positioned with surgical precision.
 SHOT 05 | 12–15s: The completed dish rotates slowly under dramatic restaurant lighting. Steam rises as the camera pushes into the final presentation.
 BGM: Sophisticated jazz mixed with rhythmic kitchen sounds, knife impacts, sizzling butter and subtle orchestral accents.
+```
+
+</details>
+
+<a id="x-2129527055629140150"></a>
+### Avant-garde fashion film with visual effect bursts
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129527055629140150&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2129527055629140150.jpg" width="260" alt="Avant-garde fashion film with visual effect bursts" title="Avant-garde fashion film with visual effect bursts"></a>
+
+[@ai_lifehack55](https://x.com/ai_lifehack55/status/2129527055629140150) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129527055629140150&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+[DECLARATION]
+AVANT-GARDE FASHION FILM／GRAPHIC VISUAL EFFECTS。総尺15秒、アスペクト比4:3。ファッション広告のモデルである主人公が5つのポーズを決め、ポーズが決まるたびに、そのポーズの形と向きのとおりに、ポーズごとに違う種類の視覚効果が空間に炸裂し、最後にすべてが消えて静けさだけが残る映像。6つのカットをハードカットでつなぐ。カメラはカットごとに画の大きさと角度を変え、主人公の全身が画面の中央付近に入る画を基本にし、Shot 5 だけ胸から上の寄りにする。カメラが大きく動くのは2か所だけで、Shot 3 では止まった主人公のまわりを半周回り、Shot 6 では放射と一緒に一気に後ろへ引く。主人公の動きは鋭く、ポーズが決まった瞬間にぴたりと止まる。
+
+[REFERENCE]
+image1 は主人公。顔、髪型、体型、衣装、靴は、この画像に描かれているとおり。この画像の灰色の背景は、この作品の世界にはない。
+
+[CONDITION]
+主人公は、果てが見えないほど広い光の空間にひとりだけでいる。四角い照明のパネルがすき間なく格子に並び、壁・天井・床の区別はなく、どこまで行っても壁に突き当たらない。どこにカメラを向けても、中から白くやわらかく光る照明のパネルが続き、パネルの格子は遠くへ行くほど細かくなって、光の中に溶けて消えていく。主人公はその光にどこまでも包まれている。パネルの境目は淡い銀灰色の細いすき間で、足もとのパネルには主人公の姿がかすかに映る。この場所では、主人公の体の動きがそのまま光と図形になる。ポーズが決まった瞬間、その体の形から、光の線、半透明の分身、透明な輪、四角い破片、光の帯が生まれて空間に広がり、まわりの照明のパネルもその動きに応えて形や光り方を変え、次のポーズが始まると元の白い光に戻っていく。効果はどれも、白い光と、透明なガラスと、銀でできていて、その縁にだけ真珠のような淡い虹色の反射がかすかに光る。空間も効果も白と銀と明るい灰色でまとまり、色があるのは主人公の姿だけで、画面は静かに締まっている。ただ一度だけ、最後の決めのポーズで両腕が開く瞬間に、シアンとマゼンタの強い光が弾けて、すぐに消える。主人公の顔はいつもはっきり見え、どのポーズでも高級なファッション広告のように鋭く美しい。
+
+[SHOT FLOW]
+[Shot 1｜0.00~2.20秒]
+[START]
+正面のやや低い位置から、照明のパネルの光の中を奥から歩いてくる主人公の全身を写した引きの画。主人公の背後に、照明のパネルの格子が続いている。主人公は最初からカメラへ向かって歩いている。
+[MAIN EVENT]
+主人公が大きく一歩踏み込み、片腕を体の前から横へ鋭く払って、その腕を横に伸ばしたまま決める。払った腕の通った道に、同じ腕の半透明の残像が何本も弧になって残り、主人公の輪郭が白い光と淡い影に左右へずれて点滅する。決まった瞬間、主人公の背後の照明のパネルから、細い白い光の筋が放射状に一瞬開いて消え、筋の縁が淡い真珠色にかすかに光る。カメラは踏み込みに合わせて少しだけ前へ寄る。
+[END]
+照明のパネルの光の中で腕を横に伸ばして止まった主人公の全身と、薄れていく弧の残像。
+
+[Shot 2｜2.20~4.40秒]
+[START]
+横から、主人公の全身を写した画。主人公の向こうに、照明のパネルの格子が並んでいる。主人公は背中を少しカメラに向けている。
+[MAIN EVENT]
+主人公が素早くターンしてカメラに横顔を向け、片腕を肩の高さでまっすぐ前へ伸ばし、手のひらを立てて止まる。止まった瞬間、時間が止まる。主人公を囲んで、ガラスのような透明な輪が何重にも浮かび、伸ばした腕の線に沿って、同じ姿の半透明の分身が腕の高さで帯のように重なって並ぶ。まわりの照明のパネルが一枚ずつ外れて四角い破片になり、宙に浮いたまま止まる。主人公も、分身も、輪も、破片も動かない。
+[END]
+輪と分身と、宙に浮いたパネルの破片の中で、腕を前へ伸ばしたまま止まっている主人公の全身。
+
+[Shot 3｜4.40~6.60秒]
+[START]
+ハードカットで切り替わる。主人公の左斜め前の、少し低い位置から、止まったままの主人公の全身を写した画。主人公は片腕を肩の高さでまっすぐ前へ伸ばし、手のひらを立てたまま止まっている。主人公のまわりには、透明な輪と半透明の分身と、宙に浮いたパネルの破片が止まっている。
+[MAIN EVENT]
+主人公も、分身も、輪も、破片も止まったまま動かず、カメラだけが主人公を中心に、左斜め前から背中の側へ、ゆっくりと半周回り込む。回り込むにつれて、背後の照明のパネルの格子と、宙に浮いた破片が、横へ大きく流れていく。
+[END]
+主人公の右斜め後ろから見た、腕を前へ伸ばしたまま止まっている主人公の背中と、その腕の先に浮かぶ輪と分身。
+
+[Shot 4｜6.60~8.80秒]
+[START]
+正面の広い引きの画。背後に照明のパネルの格子が画面いっぱいに続き、主人公の全身が画面の左寄りに入り、左右の空間が大きく見えている。
+[MAIN EVENT]
+主人公が画面の左から中央へ、横向きのまま大きな歩幅で3歩、横へ滑るように進む。一歩ごとに、その場所に主人公と同じ姿の半透明の分身が残る。中央で主人公が正面を向き、片手を腰に当てて止まると、横一列に並んだ分身もみな同時に正面を向き、主人公と同じポーズで止まる。同時に、背後の照明のパネルが縦の列ごとに順に明るさを変えて光り、白から銀、淡い真珠色へと移る縦の光の帯が次々に入れ替わる。
+[END]
+画面の中央で片手を腰に当てて立つ主人公と、その左に横一列に並んで同じポーズをとる半透明の分身たち。背後の照明のパネルは縦の光の帯に光っている。
+
+[Shot 5｜8.80~11.00秒]
+[START]
+正面から、主人公の胸から上を写した寄り。主人公の頭の後ろには、照明のパネルの格子がやわらかくぼけて見え、半透明の分身と四角い破片がまだ浮いている。
+[MAIN EVENT]
+主人公が両手を胸の前に引き寄せ、手のひらを下に向けて、ゆっくりと下へ押し下げる。押し下げるにつれて、まわりの分身と四角い破片と光が渦を巻きながら主人公の胸の中心へ吸い込まれていき、胸の前で白い光とガラスの破片の渦が小さく固く集まる。カメラは主人公の顔へ向かってゆっくり寄っていく。
+[END]
+胸の前で両手を押し下げて止まり、まっすぐ前を見据える主人公の顔と胸。胸の前で光の渦が小さく光っている。
+
+[Shot 6｜11.00~15.00秒]
+[START]
+正面のやや低い位置から、主人公の全身を写した画。主人公のまわりに、足もとと背後の照明のパネルが見えている。主人公は少し身を低く構えている。
+[MAIN EVENT]
+開始直後、主人公が前へ一歩強く踏み出して止まり、胸を張って、両腕を体の横から斜め下へ大きく開き、手のひらを外へ向け、あごを上げてカメラを見据える、ランウェイの先端で決めるようなポーズ。踏み出しの勢いで服の裾が大きく流れ、静かに落ち着く。両腕が開ききったその瞬間、胸の光の渦がはじけ、シアンとマゼンタの太い光の帯が主人公の体から放射状に走ると同時に、空間じゅうの照明のパネルが、足もとも、背後も、頭上も、遠くのものまで一斉に外れ、何千枚もの光る四角い破片になって、主人公を中心に外へ猛烈な勢いで吹き飛ぶ。破片の一部はカメラに向かってまっすぐ飛んできて、画面の手前をかすめて追い越していく。同じ瞬間、カメラは飛び散る破片と一緒に、一気に後ろへ大きく引いていく。シアンとマゼンタの光はすぐに消える。パネルがすべて吹き飛んだあとには、壁も床も格子もない、果てのない真っ白な光の空間だけが残る。カメラが引ききると、その真っ白な光の空間の中央に、両腕を開いたままの主人公がひとり小さく立ち、足もとにだけかすかな影が落ちている。最後の破片が遠くへ消えて、すべてが静かになる。主人公は動かない。
+[END]
+果てのない真っ白な光の空間の中央に、両腕を開いて決めたまま小さく立つ主人公の全身。
+
+[SOUND]
+低く重い一撃と、空気を切る鋭い音、短い電子のノイズで始まる。Shot 2 で止まった瞬間、高く引き伸ばされた音だけが残り、ほかの音が消える。Shot 3 のあいだも、その引き伸ばされた音だけが続く。Shot 4 は一歩ごとにデジタルの刻む音が鳴る。Shot 5 は低くうなる音がだんだん強くなる。Shot 6 で両腕が開いた瞬間、いちばん大きな衝撃音が鳴り、カメラが引ききったところで突然すべての音が止まり、かすかな残響だけが残る。台詞はない。
+
+[NEGATIVE]
+音楽なし、声なし。文字なし、ロゴなし。
 ```
 
 </details>

@@ -4,9 +4,9 @@
 
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125557298135245012&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125557298135245012.jpg" width="240" alt="One Hit fashion lookbook" title="One Hit fashion lookbook"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125730219499962783&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125730219499962783.jpg" width="240" alt="Neon Night Run Music Video (128 BPM EDM)" title="Neon Night Run Music Video (128 BPM EDM)"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125802832838512782&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125802832838512782.jpg" width="240" alt="Cinematic Christmas music video after a party" title="Cinematic Christmas music video after a party"></a></p>
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125373412910747712&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125373412910747712.jpg" width="240" alt="An FPV flight through the age of dinosaurs" title="An FPV flight through the age of dinosaurs"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125849409078645150&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125849409078645150.jpg" width="240" alt="The last train home" title="The last train home"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125791629982437711&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125791629982437711.jpg" width="240" alt="A blind swordsman in a dark folktale" title="A blind swordsman in a dark folktale"></a></p>
-<p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125795679201304780&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125795679201304780.jpg" width="240" alt="The city bows down for a Parisian coffee" title="The city bows down for a Parisian coffee"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126310681766994319&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126310681766994319.jpg" width="240" alt="Time Freezes in a Japanese Alley" title="Time Freezes in a Japanese Alley"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125844812167569730&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125844812167569730.jpg" width="240" alt="A winter day from a camera roll" title="A winter day from a camera roll"></a></p>
+<p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125526833785614640&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125526833785614640.jpg" width="240" alt="A lucky moment with a Fanta drink" title="A lucky moment with a Fanta drink"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126310681766994319&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126310681766994319.jpg" width="240" alt="Time Freezes in a Japanese Alley" title="Time Freezes in a Japanese Alley"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125844812167569730&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125844812167569730.jpg" width="240" alt="A winter day from a camera roll" title="A winter day from a camera roll"></a></p>
 
-**154 prompts from 74 creators, updated daily**
+**158 prompts from 76 creators, updated daily**
 
 **[▶ Make one now →](https://freebeat.ai/magi-2-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
 
@@ -26,9 +26,9 @@ MAGI-2 by Sand AI makes **1080p videos up to 30 seconds with native sound**. It 
 
 - [Music Videos & Performance](#music-videos) (7)
 - [Action & Adventure](#action) (15)
-- [Short Films](#short-films) (26)
+- [Short Films](#short-films) (28)
 - [Animation & Fantasy](#animation) (54)
-- [Ads & Fashion](#ads-fashion) (20)
+- [Ads & Fashion](#ads-fashion) (22)
 - [Dialogue & Comedy](#dialogue-comedy) (25)
 - [Everyday Life](#everyday-life) (3)
 - [Camera Moves & Effects](#camera-effects) (4)
@@ -615,6 +615,25 @@ STRICT RULE: Absolutely no music, only diegetic sounds.…
 
 </details>
 
+<a id="x-2129881680190255293"></a>
+### Fantasy action battle to reclaim the throne
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129881680190255293&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2129881680190255293.jpg" width="260" alt="Fantasy action battle to reclaim the throne" title="Fantasy action battle to reclaim the throne"></a>
+
+[@ai_lifehack55](https://x.com/ai_lifehack55/status/2129881680190255293) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129881680190255293&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+[DECLARATION]
+PHOTOREAL CINEMATIC ACTION。総尺20秒、アスペクト比1:1。奪われた王城へひとりで戻った王女が、正門と兵の列を突破し、玉座の間で将軍と剣を交えて打ち負かす実写の短編。23の短いカットを、戦太鼓の拍に合わせたハードカットでたたみかける。1つのカットに1つの動作。極端な寄り（瞳、鍔、足もと）と、長い距離を見通す引きを交互に重ねる。この作品の見どころは速さの落差で、目に追えない速さ、すべてが止まる瞬間、ひとつだけがとてもゆっくり動く瞬間が、何度も入…
+```
+
+[Read the full prompt](prompts/short-films.md#x-2129881680190255293)
+
+</details>
+
 <a id="x-2125607851343409220"></a>
 ### Library Note — Silent High-School Youth Short
 
@@ -762,6 +781,24 @@ A glassblower's workshop at night, warm furnace glow. A blob of molten orange gl
 ```
 
 [Read the full prompt](prompts/short-films.md#x-2127364801500471364)
+
+</details>
+
+<a id="x-2130215285621719140"></a>
+### A domestic comedy about a misunderstanding
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2130215285621719140&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2130215285621719140.jpg" width="260" alt="A domestic comedy about a misunderstanding" title="A domestic comedy about a misunderstanding"></a>
+
+[@TrixiHQ](https://x.com/TrixiHQ/status/2130215285621719140) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2130215285621719140&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+15 seconds, vertical 9:16. A wordless domestic comedy in the cinematic 3D animation style of the two supplied character portraits. Expressive faces, warm daylight, believable weight and natural fabric motion. Play the misunderstanding sincerely. The …
+```
+
+[Read the full prompt](prompts/short-films.md#x-2130215285621719140)
 
 </details>
 
@@ -2001,6 +2038,24 @@ Style: Handmade miniature mechanical animation
 <a id="ads-fashion"></a>
 ## Ads & Fashion
 
+<a id="x-2125526833785614640"></a>
+### A lucky moment with a Fanta drink
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125526833785614640&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125526833785614640.jpg" width="260" alt="A lucky moment with a Fanta drink" title="A lucky moment with a Fanta drink"></a>
+
+[@Sheldon056](https://x.com/Sheldon056/status/2125526833785614640) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125526833785614640&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+30-second feature film quality 3D animation, premium cinematic family adventure, award-winning animated movie quality, Pixar-inspired emotional storytelling, DreamWorks expressive acting, Netflix-quality animation, handcrafted stylized realism, premi…
+```
+
+[Read the full prompt](prompts/ads-fashion.md#x-2125526833785614640)
+
+</details>
+
 <a id="x-2125795679201304780"></a>
 ### The city bows down for a Parisian coffee
 
@@ -2055,6 +2110,25 @@ SHOT 01 | 0–3s: Extreme macro shot of a r…
 ```
 
 [Read the full prompt](prompts/ads-fashion.md#x-2125853960187888050)
+
+</details>
+
+<a id="x-2129527055629140150"></a>
+### Avant-garde fashion film with visual effect bursts
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129527055629140150&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2129527055629140150.jpg" width="260" alt="Avant-garde fashion film with visual effect bursts" title="Avant-garde fashion film with visual effect bursts"></a>
+
+[@ai_lifehack55](https://x.com/ai_lifehack55/status/2129527055629140150) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129527055629140150&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+[DECLARATION]
+AVANT-GARDE FASHION FILM／GRAPHIC VISUAL EFFECTS。総尺15秒、アスペクト比4:3。ファッション広告のモデルである主人公が5つのポーズを決め、ポーズが決まるたびに、そのポーズの形と向きのとおりに、ポーズごとに違う種類の視覚効果が空間に炸裂し、最後にすべてが消えて静けさだけが残る映像。6つのカットをハードカットでつなぐ。カメラはカットごとに画の大きさと角度を変え、主人公の全身が画面の中央付近に入る画を基本にし、Shot 5 だ…
+```
+
+[Read the full prompt](prompts/ads-fashion.md#x-2129527055629140150)
 
 </details>
 

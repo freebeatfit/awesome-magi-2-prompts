@@ -629,6 +629,220 @@ Restrictions:
 
 </details>
 
+<a id="x-2129881680190255293"></a>
+### Fantasy action battle to reclaim the throne
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129881680190255293&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2129881680190255293.jpg" width="260" alt="Fantasy action battle to reclaim the throne" title="Fantasy action battle to reclaim the throne"></a>
+
+[@ai_lifehack55](https://x.com/ai_lifehack55/status/2129881680190255293) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129881680190255293&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+[DECLARATION]
+PHOTOREAL CINEMATIC ACTION。総尺20秒、アスペクト比1:1。奪われた王城へひとりで戻った王女が、正門と兵の列を突破し、玉座の間で将軍と剣を交えて打ち負かす実写の短編。23の短いカットを、戦太鼓の拍に合わせたハードカットでたたみかける。1つのカットに1つの動作。極端な寄り（瞳、鍔、足もと）と、長い距離を見通す引きを交互に重ねる。この作品の見どころは速さの落差で、目に追えない速さ、すべてが止まる瞬間、ひとつだけがとてもゆっくり動く瞬間が、何度も入れ替わる。速く動く瞬間は激しいモーションブラーで一瞬に過ぎる。剣が振られると、刃の通った跡に光の弧が一瞬だけ残る。王女は、正門から玉座の間まで、いつも城の奥へ向かって進む。
+
+[REFERENCE]
+image1 は、この作品の2人を並べたキャラクターシート。王女は、区画 01・02・04 に写っている人物で、顔、髪、体つき、衣装（深紅のサーコートと胸の中央の王冠の紋章、白い衣服とブーツ、銀の肩当てと籠手）、銀の片手剣は、この画像のとおり。将軍は、区画 03・05・06 に写っている人物で、顔、体つき、黒い鎧と胸の金の獅子の紋章、黒いマント、幅の広い両手剣は、この画像のとおり。区画 06 は、将軍が降伏するときの姿。シートの白い背景、区切りの線、題字、見出しの文字は、この作品の世界にはない。
+
+[CONDITION]
+将軍に奪われた古い石の王城。城の外には雲ひとつない昼の光の広い草原が広がり、その中を一本の石畳の道がまっすぐ城の正門まで続いている。道の両側には、将軍の黒い獅子の旗が等間隔に立ち並んでいる。門の内側の広場には、兜で顔の見えない兵たちが、槍と盾を構えて列をなしている。城のいちばん奥の玉座の間は、高い窓から冷たい青い光の筋が差し込む暗い広間で、両側に背の高い燭台の炎が並んで灯っている。将軍は黒い玉座に深く座って待っている。王女はひとりだけで、この作品に王女の姿は一度にひとつしか現れない。将軍は王女より頭ひとつ背が高く、肩も厚い。王女の剣の光の弧は深紅と白の細い三日月、将軍の剣の軌跡は鋼色の幅の広い楔の形。刃がぶつかるたびに金色の火花が散る。
+
+[SHOT FLOW]
+[Shot 1｜0.00~0.60秒｜03]
+[START]
+暗い玉座の間。黒い玉座に座る将軍を、斜め下の横から見上げた引きの画。冷たい青い光の筋が斜めに差し込んでいる。
+[MAIN EVENT]
+将軍は両手剣を床に立てて柄に両手を重ねており、その指が柄をゆっくり握り直す。
+[END]
+玉座に座る将軍の全身を斜め下から。
+
+[Shot 2｜0.60~1.20秒｜05]
+[START]
+将軍の顔を斜め横から写した寄り。顔はうつむいている。
+[MAIN EVENT]
+将軍が顔を上げ、こちらへ鋭く目を向ける。
+[END]
+斜め横からこちらを見据える将軍の顔。
+
+[Shot 3｜1.20~1.80秒｜03]
+[START]
+将軍の胸を斜めから写した寄り。黒い胸甲の中央に金の獅子の紋章。
+[MAIN EVENT]
+青い光が胸甲を横切り、獅子の紋章が鈍く光る。
+[END]
+斜めから見た金の獅子の紋章。
+
+[Shot 4｜1.80~2.30秒｜04]
+[START]
+王女の目元だけの極端な寄り。
+[MAIN EVENT]
+王女の目が静かに開き、前を見据える。
+[END]
+鋭い王女の瞳。
+
+[Shot 5｜2.30~2.80秒｜01]
+[START]
+王女の剣の金の鍔と、柄を握る手の寄り。
+[MAIN EVENT]
+手が柄を強く握り直す。
+[END]
+握られた柄と鍔。
+
+[Shot 6｜2.80~3.80秒｜01]
+[START]
+草原の中の石畳の道の上。カメラは道の上の、王女の正面の少し離れた位置にある。王女はカメラのほうを向いて立っている。画面の奥には、王女の背後に広がる草原と空と、遠くへ延びていく道だけが見える。
+[MAIN EVENT]
+王女が剣を一気に抜き放ち、刃の通った跡に白い光の弧が一瞬残る。そのまま剣を低く後ろへ引き、深く身を沈めて、動かずに溜める。
+[END]
+カメラのほうを向いて、低く身を沈めて止まっている王女の全身。
+
+[Shot 7｜3.80~4.80秒｜01]
+[START]
+斜め上の高い位置から、王女の背中越しに道の先を見た引きの画。手前に低く身を沈めた王女の背中。草原の中の一本の石畳の道が、奥へすぼまりながらずっと遠くまで続き、その突き当たりに城の閉じた正門が小さく見える。道の両側に将軍の黒い旗が並んでいる。
+[MAIN EVENT]
+王女が飛び出した瞬間、王女のいた場所に白い水蒸気の輪が円錐の形に一気に広がり、その場に残って薄れていく。王女の姿はモーションブラーの中で、もう道の奥に小さくなっている。道の両側の黒い旗が、手前から奥へ順に、外側へ激しく吹き倒されていく。
+[END]
+手前のスタート地点には誰もいない。薄れる水蒸気の輪と、奥へ向かって順に倒れていく旗の列の先、道の奥に、走っていく王女の背中が小さく見える。
+
+[Shot 8｜4.80~5.60秒｜01]
+[START]
+城の正門の前の地面すれすれの低い位置から、正門を斜め横に見上げた画。画面の片側に、閉じた大きな木の扉がそびえ、もう片側には、門へ向かって延びる道が奥まで見える。その道の奥から、王女が迫ってきている。
+[MAIN EVENT]
+王女が門に着くより先に、透明な空気のゆがみの壁が道を走ってきて扉にぶつかり、扉が門の内側へ破裂する。飛び散りはじめた木片と鉄の金具が、音とともに宙で完全に止まる。道の奥の王女も、走る姿勢のまま止まっている。
+[END]
+宙に止まった木片と鉄の金具と、道の奥で止まっている王女。
+
+[Shot 9｜5.60~6.40秒｜01]
+[START]
+城の中の広場から、破裂した正門を見た画。カメラは城の中にいて、門のほうを向いている。宙に止まった木片と金具の向こう、門の穴から外が見え、外には来た道と草原が広がっている。その道の上を、王女がカメラのほうへ走ってくる。
+[MAIN EVENT]
+止まっていた破片が一気に城の中へ吹き飛び、その真ん中の穴から、王女が速さを落とさずに城の中へ飛び込んでくる。王女の体は門に触れない。
+[END]
+破片の中を、カメラのすぐ手前まで突き抜けてくる王女の正面。
+
+[Shot 10｜6.40~7.40秒｜01]
+[START]
+門の内側の広場を、高い位置から見下ろした画。槍を構えた兵の列が何列も並んでいる。
+[MAIN EVENT]
+兵たちはふつうの速さで槍を前へ向ける。その列の間を、王女が目に追えない速さで縫うように抜けていく。王女が通った順に、槍の穂先が切り落とされて宙に舞い上がる。
+[END]
+宙に舞う槍の穂先と、まだ前を向いている兵たち。
+
+[Shot 11｜7.40~8.40秒｜01]
+[START]
+低い位置から見上げた、盾を並べた兵の壁と、その上の空。
+[MAIN EVENT]
+王女だけがとてもゆっくり、盾の壁の上を跳び越えていく。サーコートの裾がゆっくり広がる。下の兵たちはふつうの速さで槍を突き上げるが、王女には届かない。
+[END]
+盾の壁の上の宙にいる王女。
+
+[Shot 12｜8.40~9.20秒｜01]
+[START]
+兵の列の内側を横から見た画。着地する王女の全身。
+[MAIN EVENT]
+王女が着地しながら一回転し、深紅の三日月の光の弧が大きく円を描いて、まわりから突き出された槍を一斉に弾き飛ばす。
+[END]
+弾かれた槍が宙に散っている。
+
+[Shot 13｜9.20~9.80秒｜01・02]
+[START]
+兵の列の中央、王女の全身。
+[MAIN EVENT]
+兵たちが後ずさり、王女が剣を斜めに構えて止まる。
+[END]
+王女の斜めの決めの構え。
+
+[Shot 14｜9.80~10.70秒｜01・03]
+[START]
+玉座の間。向かい合う王女と将軍を横から写した全身。将軍が頭ひとつ高い。
+[MAIN EVENT]
+将軍が両手剣を重く振り下ろし、王女が低く身を沈めて受ける。金と白の十字の火花が散った瞬間、火花も2人も宙で止まる。
+[END]
+止まった火花と、噛み合った2本の剣。
+
+[Shot 15｜10.70~12.00秒｜01・03]
+[START]
+王女の上半身を横から写した寄り。将軍の鋼色の両手剣が、横から王女の顔へ迫っている。
+[MAIN EVENT]
+すべてがとてもゆっくりになる。王女が上体を大きく後ろへ反らし、将軍の刃が王女の顔のすれすれを、鼻先をかすめるようにゆっくり通り過ぎていく。刃の通った跡の鋼色の軌跡も、散る火花も、宙の塵も、とてもゆっくり流れる。王女の目だけが、すぐ上を通る刃を追っている。
+[END]
+体を反らした王女の顔の上を、通り過ぎていく刃。
+
+[Shot 16｜12.00~12.50秒｜01・03]
+[START]
+真上から見下ろした玉座の間の床。刃を振り抜いた将軍と、その前で体を反らした王女。
+[MAIN EVENT]
+王女が一歩も動かないまま、一瞬でその場から姿がなくなり、次の瞬間、将軍の背後に立っている。
+[END]
+将軍の背後に立つ王女。
+
+[Shot 17｜12.50~13.30秒｜01・03]
+[START]
+振り向いた将軍と王女の上半身を、正面から写した画。
+[MAIN EVENT]
+2人の刃が3度目にぶつかった瞬間、太鼓の音がぷつりと途切れ、散る火花も2人も、すべてが宙で完全に止まる。
+[END]
+すべてが止まった、ぶつかる刃と火花。
+
+[Shot 18｜13.30~13.70秒｜04]
+[START]
+王女の目元だけの極端な寄り。
+[MAIN EVENT]
+王女の目が鋭く細められる。
+[END]
+王女の鋭い瞳。
+
+[Shot 19｜13.70~14.20秒｜01]
+[START]
+石の床の上の、王女の白いブーツの寄り。
+[MAIN EVENT]
+王女の足に力が集まり、石の床がわずかに沈む。その一瞬だけとてもゆっくりになり、次の瞬間、速さが鋭く戻って、ブーツが床を強く踏み込む。
+[END]
+床を踏み込んだブーツ。
+
+[Shot 20｜14.20~15.00秒｜01・03]
+[START]
+玉座の間の床を、斜め上から見下ろした画。剣を交える王女と将軍。王女の足もと。
+[MAIN EVENT]
+王女が踏み込んだ点から、王家の王冠の紋章の形をした金色の光の紋様が、玉座の間の床一面へ速く広がる。両側の燭台の炎と将軍の黒いマントが外へはじかれ、将軍が半歩押し戻される。光は王女の脚から体を駆け上がり、剣の刃へ集まる。王女の背後に、光でできた大きな王冠の影が一瞬立ち上がって消える。
+[END]
+床一面に広がった王冠の光の紋様と、光をまとった王女の剣。
+
+[Shot 21｜15.00~15.80秒｜01・03]
+[START]
+斜め下から見上げた、2人の全身。
+[MAIN EVENT]
+太鼓が一気に戻り、王女が溜めを解いて斜めに斬り上げる。深紅と白の大きな光の弧が走り、金色の火花が放射状に散って、将軍の両手剣だけが手から弾き飛ばされる。将軍の体には刃は当たらない。
+[END]
+将軍の手から離れた両手剣。
+
+[Shot 22｜15.80~17.00秒｜06]
+[START]
+玉座の間の宙に、回る両手剣。奥に将軍。
+[MAIN EVENT]
+両手剣だけがとてもゆっくり回りながら落ちていく。まわりの火花はふつうの速さで落ちる。奥で将軍が片ひざをつき、頭を下げる。
+[END]
+床に落ちた両手剣と、片ひざをつく将軍。
+
+[Shot 23｜17.00~20.00秒｜01・04]
+[START]
+ハードカットで切り替わる。玉座の間の奥、王女を正面から写した全身。王女の背後の壁いっぱいに、大きな金の王冠の紋章を描いたステンドグラスがある。
+[MAIN EVENT]
+王女が足を肩幅に開いて立ち、剣を体の前にまっすぐ立てて、両手で柄頭を押さえ、あごを上げて前を見据える、英雄の決めのポーズ。背後の王冠の紋章が金色に輝き、そこから光が放射状に広がり続ける。そのまま切らずに、カメラがゆっくりと後ろへ、少し上へ引いていく。引くにつれて、王女の手前で片ひざをついて頭を下げる将軍、床に落ちた両手剣、両側の燭台、光の差し込む玉座の間の全体が見えてくる。
+[END]
+ステンドグラスの金色の光に照らされた玉座の間の全景。中央に決めのポーズで立つ王女と、その前でひざをつく将軍。
+
+[SOUND]
+低い戦太鼓の拍が全編で鳴り、カットの切り替えに合う。剣を抜く音、空気が裂ける轟音、門が破裂する音、槍が断たれる音、刃と刃がぶつかる音。Shot 8 で一瞬すべての音が止まり、Shot 9 で一気に戻る。Shot 15 は低く引き伸ばされた音の中で、刃が空気を裂く音だけが長く響く。Shot 17 で太鼓がぷつりと途切れ、Shot 18〜19 はほぼ無音。Shot 19 の踏み込みで、重く深い衝撃音が鳴り、Shot 20 で低い共鳴が広がる。Shot 21 で太鼓が一気に戻っていちばん大きくなり、両手剣が床に落ちる音のあと、Shot 23 で勝利の和音が鳴り、ゆっくり響きを残して終わる。台詞はない。
+
+[NEGATIVE]
+台詞なし、ナレーションなし。字幕なし、文字なし、ロゴなし。
+```
+
+</details>
+
 <a id="x-2125607851343409220"></a>
 ### Library Note — Silent High-School Youth Short
 
@@ -1008,6 +1222,52 @@ A glassblower's workshop at night, warm furnace glow. A blob of molten orange gl
 音：動画全体で音楽・BGM・劇伴なし。無線の声、豪雨、水を踏む重い金属の足音、噴射の轟音、マシンガンの連射、ミサイルの発射と爆発、レーダーの電子音、重い金属が開く音、センサーの唸り、着地の地響き、空撃ちのカチッ、刃の起動音と唸り、刃を振る音、滑る擦過音。最後は雨と遠くの爆発の余韻だけ。
 
 文字、数字、照準などの画面表示、紋章、透かしは無い。ただしコックピットの中の緑のレーダーの形と四角いターゲットの枠は除く。
+```
+
+</details>
+
+<a id="x-2130215285621719140"></a>
+### A domestic comedy about a misunderstanding
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2130215285621719140&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2130215285621719140.jpg" width="260" alt="A domestic comedy about a misunderstanding" title="A domestic comedy about a misunderstanding"></a>
+
+[@TrixiHQ](https://x.com/TrixiHQ/status/2130215285621719140) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2130215285621719140&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+15 seconds, vertical 9:16. A wordless domestic comedy in the cinematic 3D animation style of the two supplied character portraits. Expressive faces, warm daylight, believable weight and natural fabric motion. Play the misunderstanding sincerely. The audience discovers his secret only in the final shot.
+
+REFERENCES
+Image 1 = the man. Preserve his face, thick dark curls, eyebrows, light stubble and build. Keep his brown blazer with rolled cuffs and white pocket square, open black shirt, silver pendant, dark trousers, brown belt, watch and white sneakers.
+Image 2 = the woman. Preserve her face, freckles, green eyes, high lavender-pink ponytail and loose curls. Keep her shimmering lilac evening gown with thin straps, thigh slit and flowing hem, her jewelry and ankle-strap heels.
+Use only these two character images. Create the room, props and camera compositions from the descriptions below. Exactly two adult characters appear.
+
+LOCATION AND VISUAL CLUE
+A cream sofa with two adjoining seat cushions in a warm, sunlit living room. A short hallway with a pale wood floor leads to a paneled front door with a brass handle. A bright garden path is visible outside.
+The pair of briefs hidden in the sofa is vivid cherry-red lace with scalloped edges and a small red satin bow centered on the waistband. The man is already wearing a separate matching pair with an identical bow centered at the back. His blazer, shirt and trousers conceal the waistband completely until the final shot. Make the bow recognizable in both close-ups.
+
+0.00-0.85 | She spots something
+Seated eye-level two-shot. The man is on screen left, the woman on screen right, side by side. A sliver of red fabric peeks out of the cushion seam between them, beside her right thigh. She notices it, leans forward and reaches into the seam with her right hand. His eyes follow her hand.
+
+0.85-1.95 | The discovery
+Tight insert on the same seam. Her thumb and forefinger pinch the red edge and draw it upward in one continuous pull. The cushions compress, then spring back as the briefs come free. The lower part unfolds under its own weight.
+
+1.95-3.40 | She looks at him
+Medium close-up over his shoulder. She catches the opposite end of the waistband with her left hand and holds the briefs open at chest height, the little bow facing camera. Keep both her eyes and the red lace visible. Her mouth parts in surprise. Then her lips press together, her brows lower and her eyes shift from the briefs to the man. She holds his gaze.
+
+3.40-5.00 | His smile gives him away
+Reverse close-up of the man from her side. The red waistband is still in her hands at the lower edge of frame. He gives her a nervous smile. When she keeps staring, his smile collapses and both palms come up in a silent “wait” gesture. Hard cut as his palms reach chest height.
+
+5.00-6.70 | She packs
+Time jump. Overhead insert of an open navy-blue rolling suitcase on the hallway floor. A folded cream sweater is already inside. Her hands lay folded jeans on top. Cut to a low frontal angle as she presses the lid shut. Behind her, he leans forward with one hand extended. She keeps her eyes on the case.
+
+6.70-8.55 | She walks out
+Cut forward to the case fastened and upright, handle extended. Low tracking insert of the wheels rolling across the wood. Cut to a full-length view from outside the open front door. She strides through, looking straight ahead, pulling the suitcase beside and slightly behind her so its wheels stay clear of her gown. The wheels bump over the sill. Her train slides across the threshold. He remains inside, reaching after her.
+
+8.55-9.65 | The door closes
+His viewpoint from inside. His reaching hand is in the foreground. Beyond it, she is already on the path…
 ```
 
 </details>
