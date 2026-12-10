@@ -1,0 +1,156 @@
+[FORMAT AND CREATIVE PRIORITIES]
+Create a 30-second live-action neo-noir combat sequence, 16:9 landscape, composed of ten consecutive 3-second beats. One uninterrupted fight in one location, presented through motivated cuts on action. No opening standoff, introduction, time jumps, repeated actions, or pauses before the final checkmate.
+
+Priority order:
+1. Readable combat and clear cause-and-effect.
+2. Consistent faces, costumes, weapon shapes, handedness, and damage.
+3. Continuous geography and momentum.
+4. Rain, lighting, optical texture, and environmental detail.
+
+Target presentation: 3840×2160 UHD, 24fps. Crisp short-exposure action with controlled motion blur. Use brief high-speed-photography-style slow motion only at the decisive blade-to-gun impact in Beat 9; return immediately to real time. All beat timings refer to final screen time.
+
+Grounded body weight, planted feet, recoil, cloth drag, and recovery. Bullet deflection and barrel severing are deliberate heightened action-cinema moments, performed with otherwise believable biomechanics.
+
+[VISUAL STYLE]
+Large-format live-action cinematography with vintage anamorphic character: restrained horizontal cyan and amber flares, oval background bokeh, subtle edge distortion, fine film grain, natural wet skin, and detailed practical materials.
+
+High-contrast cyan, charcoal, slate grey, and crimson. Preserve detail in wet black clothing and bright reflections. Sparks occur briefly at contact points; muzzle flashes illuminate nearby surfaces for an instant. Neither effect obscures the fighters’ hands or weapon contact.
+
+[LOCATION AND GEOGRAPHY]
+A narrow Neo-Tokyo service alley at 2:15 AM during heavy autumn rain. Approximately 18 feet wide and 140 feet deep, with shallow puddles on cracked asphalt.
+
+Left wall: weathered concrete, corroded drainage pipes, a separate pressurized steam line with a weakened valve, blue plastic crates, and recessed metal doors.
+Right wall: soot-darkened brick, rusted fire escapes, AC units, dumpsters, and one vertical crimson neon sign.
+Deep background: cyan and amber practical lights, with white steam rising from floor grates.
+
+Rain falls diagonally from upper left to lower right throughout. Light sources remain fixed. Reflections respond to water movement without changing the alley’s geometry.
+
+Establish the Samurai on screen left facing right and the Gunman on screen right facing left. Maintain their screen relationship through lateral tracking and shallow camera arcs. Any axis crossing must be shown through a continuous neutral view.
+
+The fight travels deeper into the alley, then converges beside the left concrete wall. Both fighters remain on that side for the final exchange.
+
+[CHARACTER AND PROP LOCKS]
+SAMURAI:
+Lean East Asian man, late 30s, sharp cheekbones, dark focused eyes, faint scar across his left eyebrow. Wet black hair in a low knot with loose strands.
+Charcoal mid-length haori, slate high-collar kimono shirt, black obi, black hakama, leather forearm bracers, black tactical tabi boots.
+One curved 28-inch steel katana, subtle hamon, circular blackened-iron guard, black silk-wrapped handle. Black scabbard secured at his left hip.
+Right hand remains the primary sword hand; left hand supports when required. Grip changes must be visibly performed.
+
+GUNMAN:
+Tall, broad-shouldered man, mid-30s, short wet slicked-back dark hair, light stubble.
+Slate-grey calf-length trench coat, black turtleneck, charcoal trousers, black combat boots, fitted black leather gloves.
+One matte-black semiautomatic pistol with a compact ported compensator.
+Pistol stays in his right hand. Left hand supports, grapples, and reloads.
+Two spare magazines inside his left lapel.
+
+CONTINUITY:
+The pistol stays intact until Beat 9.
+Its slide locks open in Beat 5 and closes in Beat 6.
+The katana guard is chipped in Beat 8; the chip remains visible.
+The barrel and compensator separate only once, in Beat 9.
+The blade stays straight and intact.
+Discarded magazines, shattered crates, damaged pipes, and wall marks persist.
+No visible bodily wounds or blood.
+
+[00:00–00:03 | BEAT 1 — IMMEDIATE GUNFIRE]
+Composition: Samurai left midground, already charging right; Gunman right midground, firing left. Neon alley depth remains visible behind them.
+Action: Begin on the first muzzle flash. The Gunman fires three shots. The Samurai performs three compact blade deflections while advancing, each contact followed by a distinct blade recovery.
+[Three shots → three deflections → continued forward charge]
+Physical detail: Brass ejects from the pistol’s right side and falls. Brief sparks mark each blade impact; redirected fragments strike behind the Samurai. Boots throw low sheets of water. Samurai’s jaw stays set and eyes focused.
+Optics: 35mm anamorphic look, f/4; cyan backlight and brief warm muzzle illumination.
+Camera: Chest-height lateral track following the closing distance, ending with both fighters readable.
+Sound: Three gunshots, three sharp metallic rings, splashes, falling brass, continuous rain.
+
+[00:03–00:06 | BEAT 2 — LOW SLIDE]
+Composition: Low view of both fighters, Samurai left and Gunman right; blue crates visible against the left wall.
+Action: The Gunman backpedals and fires four suppressive shots. The Samurai drops into a short momentum-driven slide; two rounds strike the crates above him. He cuts one falling shard, plants his left palm, and rises into a floor-grate steam plume.
+[Backpedal fire → slide beneath shots → shard cut → palm-assisted recovery]
+Physical detail: Crate fragments fall under gravity. Water fans outward from the slide. His coat drags through the puddle and settles with weight.
+Optics: 24mm anamorphic look, f/5.6; cyan puddle reflections and warm muzzle pulses.
+Camera: Cut on the Samurai’s drop to a low backward track, ending beside the steam plume.
+Sound: Gunfire, plastic impacts, water hiss, palm splash, forceful exhale.
+
+[00:06–00:09 | BEAT 3 — STEAM AMBUSH]
+Composition: Tight two-shot, Samurai left facing right, Gunman right facing left, both within arm’s reach.
+Action: The Samurai emerges with a horizontal neck-level slash. The Gunman ducks and brings his pistol toward the Samurai’s ribs. The Samurai redirects the weapon wrist downward with the flat of his blade; the shot strikes the ground between them.
+[Slash → duck and close → wrist redirection → ground discharge]
+Physical detail: Steam parts around their bodies. The ground impact throws a localized burst of water and grit. The Gunman clenches his jaw.
+Optics: 40mm anamorphic look, f/4; crimson side-light and cyan rim.
+Camera: Shoulder-height push through steam, ending in a restrained shallow arc without crossing the action axis.
+Sound: Blade pass, cloth movement, wrist impact, one close gunshot, grit and water.
+
+[00:09–00:12 | BEAT 4 — CLOSE-RANGE DEADLOCK]
+Composition: Both torsos and weapon hands centered, knees visible in the lower frame.
+Action: The Samurai reverses into a rising cut. The Gunman checks the sword wrist with his left hand and braces his pistol slide against the blade’s spine. His knee strike meets the Samurai’s shin check. The Samurai counters with the pommel; the Gunman leans away, fires two passing shots, and shoves free.
+[Weapon bind → knee and shin check → pommel counter → firing separation]
+Physical detail: A short scrape and a few sparks mark the weapon bind. Both bodies absorb each impact before recovering. Wet coats swing after the shove.
+Optics: 40mm anamorphic look, f/4; steel-blue rim and crimson reflections.
+Camera: Continue a small handheld arc, tilt briefly to the knee contact, then return to the weapon line.
+Sound: Metal scrape, heavy contact, two shots, boot splashes, strained breathing.
+
+[00:12–00:15 | BEAT 5 — RELOAD UNDER ATTACK]
+Composition: Medium two-shot, Gunman right retreating, Samurai left advancing.
+Action: The pistol slide is visibly locked open. The Gunman releases the empty magazine, retrieves a fresh one with his left hand, and seats it. During the reload, the Samurai delivers a two-handed diagonal cut. The Gunman bends backward just enough for the blade to pass above his face.
+[Empty magazine drops → fresh magazine seats → diagonal cut → backward evasion]
+Physical detail: The empty magazine lands in a puddle. A small wet lock of hair separates at the blade pass. The Gunman’s eyes stay on his opponent. Slide remains open at the end.
+Optics: 35mm anamorphic look, f/4; cyan overhead light and a brief blade reflection.
+Camera: Lateral tracking alongside the retreat, keeping the magazine insertion and blade clearance visible.
+Sound: Magazine release, splash, insertion click, blade whistle, coat movement.
+
+[00:15–00:18 | BEAT 6 — TWO SHOTS, TWO DEFLECTIONS]
+Composition: Gunman’s right shoulder and pistol in the right foreground; Samurai centered beyond him, approaching the left wall.
+Action: The Gunman returns upright and releases the slide with his left thumb. He fires twice from hip level. The Samurai answers with two compact blade deflections and continues advancing, forcing him toward the wall.
+[Slide closes → two hip shots → two blade contacts → retreat toward wall]
+Physical detail: Each shot produces recoil and one ejected casing. Redirected impacts strike the asphalt and an iron pipe. The Samurai recovers his blade between contacts.
+Optics: 35mm anamorphic look, f/5.6; cyan ambient light and two warm muzzle flashes.
+Camera: Low over-shoulder forward track, stopping before either body blocks the other.
+Sound: Slide snap, two gunshots, two metal rings, pipe ping, splashing steps.
+
+[00:18–00:21 | BEAT 7 — WALL IMPACT AND STEAM]
+Composition: Both fighters beside the left concrete wall, weakened steam valve visible behind the Gunman.
+Action: The Gunman strikes the wall and breaks the valve. The Samurai attacks high-left, low-right, then horizontally. The Gunman deflects the first cut with his pistol slide, ducks the second as it scores the pipe, then pivots along the wall to evade the third.
+[Wall collision → steam release → three-cut combination → lateral escape]
+Physical detail: Steam jets from one fixed break. The scored pipe retains its mark. Sparks are brief. The Gunman grimaces at the collision and regains his footing.
+Optics: 50mm anamorphic look, f/4; crimson side-light with cyan light through steam.
+Camera: Cut on wall contact to a close lateral track, following his escape along the same wall.
+Sound: Heavy thud, valve crack, sustained steam hiss, weapon contacts, boots scraping wet asphalt.
+
+[00:21–00:24 | BEAT 8 — GUARD STRIKE AND BLADE TRAP]
+Composition: Both weapon hands clearly visible against the left concrete wall.
+Action: The Gunman fires once toward the sword hand; the round strikes and chips the iron guard. The Samurai recovers into a two-handed thrust. The Gunman sidesteps, controls the sword forearm with his left hand, and redirects the thrust into a damaged concrete seam.
+[Guard impact → thrust → sidestep and forearm control → blade lodges in wall]
+Physical detail: One visible chip leaves the guard. The blade tip lodges shallowly in the cracked seam. Wet concrete fragments fall; the blade does not bend.
+Optics: 50mm anamorphic look, f/5.6; crimson facial light and a brief central muzzle flash.
+Camera: Track with the hands, ending wide enough to show both faces and the trapped blade.
+Sound: One shot, sharp iron ping, stone impact, falling grit, steam and rain.
+
+[00:24–00:27 | BEAT 9 — COUNTER AND BARREL SEVER]
+Composition: Medium-wide view showing both fighters’ hips, feet, hands, and the wall contact.
+Action: The Gunman brings his pistol toward the Samurai’s temple. The Samurai drops beneath the firing line as the shot hits the wall, pulls his blade free, and pivots through a rising counter-cut. The katana contacts the junction behind the compensator and severs the pistol’s front section in one decisive strike.
+[Execution attempt → duck and blade release → planted pivot → rising disarm]
+Physical detail: Brief 120fps-style slow motion only around metal contact. Show blade approach, contact, separation, and follow-through in that order. One severed barrel-and-compensator piece spins away; the remaining pistol stays in the Gunman’s right hand. Brief sparks, rain spray, startled widening eyes.
+Optics: 35mm anamorphic look, f/5.6; cyan-white backlight and a sharp blade glint.
+Camera: Shallow curved track, maintaining a clear view of the contact; no axis reversal.
+Sound: Gunshot, stone chips, blade extraction, one hard metallic shear, falling metal.
+
+[00:27–00:30 | BEAT 10 — CHECKMATE]
+Composition: Samurai in left profile, Gunman in right profile, both facing inward. The blade bridges the center; concrete wall remains behind them.
+Action: At real-time speed, the Samurai finishes his pivot and stops his blade tip two inches from the Gunman’s throat. The Gunman glances from the blade to his opponent and becomes still. By 00:28, both hold their final positions through the ending.
+[Pivot settles → blade stops short → glance → sustained stillness]
+Physical detail: The ruined pistol remains raised in the Gunman’s right hand. A thin smoke wisp fades. The chipped guard persists. During the final two seconds, only rain, dripping water, residual steam, and the fading smoke move.
+Optics: 85mm anamorphic look, f/4; cyan rim on Samurai, crimson light on Gunman.
+Camera: Very slow centered push, settling to a locked frame by 00:28. Hold through the final two seconds; hard cut to black at 00:30.
+Sound: Combat effects cease. Heavy rain, dripping water, fading steam hiss, and restrained breathing.
+
+[AUDIO]
+Synchronized gunfire, steel contacts, brass impacts, splashes, wet fabric, reload mechanics, steam, concrete chips, and the final metallic shear.
+Rain provides continuous acoustic continuity across cuts.
+No dialogue, narration, subtitles, captions, titles, or background music.
+
+[NEGATIVE CONSTRAINTS]
+No opening standoff or delayed first shot.
+No repeated choreography, teleports, unexplained position swaps, or camera-axis flips.
+No changing faces, clothing, weapon hands, weapon designs, or damage states.
+No duplicated weapons, extra limbs, malformed hands, bent blade, or regenerating pistol barrel.
+No floating brass, suspended debris, continuous showers of sparks, or neon flicker.
+No graphic injury, blood, plastic skin, animation shading, watermarks, borders, or split-screen.

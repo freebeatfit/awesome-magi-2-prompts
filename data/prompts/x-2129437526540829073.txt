@@ -1,0 +1,217 @@
+THE MOSQUITO HEIST — MISSION IMPOSSIBLE
+
+REFERENCE IMAGES
+
+@Image1 = Female Lead
+@Image2 = Environment
+
+Style: Ultra-photorealistic live-action footage, authentic early-2000s MiniDV consumer camcorder aesthetic, immersive insect survival game, dynamic mosquito-following perspective, humorous storytelling, realistic environmental physics, and interactive gaming HUD overlays.
+FEMALE LEAD — SITTING POSITION
+
+The Female Lead is sitting comfortably on a seat in the Environment in a naturally relaxed position.
+
+Her left leg is naturally extended, while her right leg is slightly bent. Both feet are barefoot. Her left foot extends slightly beyond the edge of the seat, allowing its toes, heel, arch, and sole to remain naturally visible from different camera perspectives.
+
+Her clothing is naturally arranged so that her feet remain visible.
+
+Her body language is relaxed, confident, playful, and naturally expressive.
+
+LOCATION AND ENVIRONMENT
+
+Faithfully reproduce the Environment throughout the entire video.
+MOSQUITO — MAIN GAME CHARACTER
+A tiny, anatomically accurate, photorealistic mosquito with translucent wings, slender legs, a segmented body, and realistic antennae.
+
+The mosquito remains visually consistent throughout the video. Its wings move at a believable frequency, and its flight includes natural hovering, sudden directional changes, brief landings, rapid escapes, and realistic reactions to human movement.
+
+The mosquito behaves like the playable character in a humorous insect survival video game.
+
+DYNAMIC CAMERA ANGLES
+
+The camera must not maintain a repetitive top-down perspective. It dynamically changes angles while following the mosquito's flight.
+
+Ground-level FPV: The camera flies extremely close to the ground surface, revealing both feet and the surrounding environment.
+
+Side-profile tracking: Capture the natural shape of the entire foot from toes to heel.
+
+180-degree orbital shot: Follow the mosquito as it flies around the left foot.
+
+Low frontal angle: Reveal both feet and the Female Lead's complete sitting position.
+Macro tracking: Clearly capture the mosquito's landings, takeoffs, and bite attempts.
+Rear three-quarter perspective: Reveal the heel and natural foot position.
+Wide-angle reveal: Capture the Female Lead's face, upper garment, legs, and both feet within the same frame.
+Camera movements should feel imperfect and spontaneous, combining immersive insect-following perspectives with authentic consumer camcorder characteristics.
+SCENE BREAKDOWN
+0–4 Seconds — The First Attack
+
+The video begins extremely close to the ground surface. The camera follows behind the mosquito as it rapidly approaches the Female Lead's bare feet.
+
+The mosquito performs a semicircular flight around her left foot. The camera naturally transitions between frontal, lateral, heel, and sole perspectives.
+
+The mosquito attempts to land, but the Female Lead unexpectedly moves her foot. The mosquito narrowly avoids a collision at the last moment and rapidly changes direction.
+
+HUD: “TARGET ACQUIRED — LEFT FOOT”
+Reward: +150 XP
+
+4–8 Seconds — Heel Checkpoint
+
+The mosquito flies alongside the Female Lead's left foot and approaches her heel.
+
+The camera maintains a low-angle tracking perspective, capturing the complete foot and its natural position.
+The mosquito lands briefly on the side of her heel and attempts to bite. Feeling slight irritation, the Female Lead naturally rotates her ankle and adjusts her foot position.
+
+The mosquito immediately takes off to avoid being disturbed.
+
+HUD: “CHECKPOINT — HEEL”
+HUD: “BITE INTERRUPTED”
+Reward: +250 XP
+
+8–12 Seconds — Ankle and Left Leg
+
+The mosquito circles her left ankle before flying upward alongside her left leg.
+
+The camera gradually pulls backward, revealing her extended left leg, both feet, clothing, and upper garment within a single composition.
+
+The mosquito lands briefly on her lower leg. The Female Lead notices the sensation and moves her hand toward the area.
+The mosquito rapidly escapes before her hand reaches it.
+HUD: “INCOMING HAND”
+Reward: +400 XP
+
+12–17 Seconds — The Clothing Expedition
+
+The mosquito follows the outer surface of her clothing and approaches her upper garment.
+
+The camera captures the details and fabric textures of her clothing in macro detail.
+
+The mosquito lands on the surface of her clothing.
+
+A gaming target scanner activates, detects the fabric, and indicates that the area is inaccessible. The mosquito immediately takes flight again.
+
+HUD: “FABRIC — NO ACCESS”
+Reward: +500 XP
+17–21 Seconds — Shoulder Attack
+
+The mosquito flies past the upper edge of her clothing and lands briefly on the Female Lead's exposed shoulder, attempting another bite.
+
+The Female Lead casually adjusts her hair. Moving hair strands create an unexpected obstacle for the mosquito.
+
+The mosquito narrowly avoids the moving strands and rapidly dives downward.
+
+The camera follows its descent, transitioning naturally from the Female Lead's face to her clothing, legs, and feet.
+
+HUD: “WARNING — HAIR TORNADO”
+Reward: +600 XP
+
+21–25 Seconds — The Final Chase
+The Female Lead finally notices the mosquito and attempts to wave it away with her hand.
+
+The mosquito narrowly avoids her moving hand before rapidly flying downward alongside her left leg.
+
+The camera performs an imperfect orbital movement around her left foot, revealing its upper surface, side profile, and heel from different perspectives.
+
+The Female Lead naturally adjusts the position of both feet while trying to locate the mosquito.
+
+HUD: “FINAL BOSS — HUMAN HAND”
+Reward: +1000 XP
+
+25–28 Seconds — Mission Successful
+
+The mosquito gently lands on the side of her left foot and performs a brief, realistic, non-graphic mosquito bite.
+The camera maintains a three-quarter side perspective, allowing the mosquito and complete foot to remain clearly visible.
+
+The mission progress indicator rapidly reaches 100%.
+
+HUD: “BITE SUCCESSFUL”
+HUD: “MISSION COMPLETED”
+Reward: +2000 XP
+
+28–30 Seconds — Game Over
+
+The Female Lead suddenly feels irritation, looks toward her foot with a naturally surprised expression, and reaches forward to wave the mosquito away.
+
+The mosquito desperately attempts to escape.
+
+The camera shakes abruptly, briefly loses focus, and freezes mid-flight.
+The retro gaming interface fills the screen.
+
+GAME OVER
+
+FINAL SCORE: 4900 XP
+
+CONTINUE?
+
+CAMCORDER AESTHETIC
+
+Authentic early-2000s MiniDV consumer camcorder footage, resembling a rediscovered home videotape recorded between 2002 and 2005.
+Include:
+Slight handheld camera shake.
+
+Imperfect and occasionally accidental framing.
+
+Natural autofocus hunting.
+
+Occasional automatic exposure pumping.
+
+Mildly blown highlights.
+
+Soft digital sharpness.
+
+Interlaced-looking motion characteristics.
+
+Subtle natural motion blur.
+
+Limited dynamic range.
+
+Faded, slightly warm colors.
+
+Realistic digital sensor noise.
+
+Tiny compression artifacts.
+
+Occasional accidental micro-zoom.
+Imperfect automatic white balance.
+Slight lens flare when a light source in the Environment hits the lens.
+Subtle focus breathing.
+Natural camera operator mistakes.
+Faint digital tape noise.
+Mild highlight bloom under the lighting of the Environment.
+Do not make the footage excessively degraded. The Female Lead's face, clothing, mosquito, and surrounding environment must remain clearly recognizable.
+The gaming HUD should resemble an early-2000s video game interface, featuring pixel-inspired typography, simple target scanners, XP counters, warning indicators, and mission progress bars.
+REALISM
+The most important goal is BELIEVABILITY.
+Avoid perfect symmetry, perfect lighting, perfectly smooth camera movements, hyper-sharp skin, artificial bokeh, glossy fashion photography, exaggerated facial expressions, cinematic color grading, or unnecessarily dramatic shots.
+The Female Lead must maintain identical facial identity, hairstyle, clothing, accessories, and body proportions throughout every shot.
+Hands must remain anatomically correct, with exactly five fingers on each hand. Clothing must move naturally with her body and surrounding airflow.
+Objects must remain physically consistent throughout the entire sequence.
+The mosquito's movement must follow believable insect flight behavior rather than cartoon physics.
+AUDIO
+Raw consumer camcorder microphone audio only.
+Include realistic environmental sounds appropriate to the Environment, such as:
+
+Natural mosquito wing buzzing.
+
+Natural outdoor ambience, when appropriate.
+
+Distant conversations, when appropriate.
+
+Subtle fabric movement.
+
+Natural breathing.
+
+Gentle footsteps in the background.
+
+Distant movement sounds, when appropriate.
+
+Faint background activity appropriate to the Environment.
+
+Wind occasionally hitting the microphone, when appropriate.
+
+Soft sounds of the seat moving as the Female Lead adjusts her position.
+
+Natural hand and body movements.
+
+No music.
+No narration.
+No modern voice-over.
+No cinematic sound design.
+No exaggerated electronic gaming sound effects.

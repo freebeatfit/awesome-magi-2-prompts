@@ -6,7 +6,7 @@
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125373412910747712&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125373412910747712.jpg" width="240" alt="An FPV flight through the age of dinosaurs" title="An FPV flight through the age of dinosaurs"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125849409078645150&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125849409078645150.jpg" width="240" alt="The last train home" title="The last train home"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125791629982437711&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125791629982437711.jpg" width="240" alt="A blind swordsman in a dark folktale" title="A blind swordsman in a dark folktale"></a></p>
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125526833785614640&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125526833785614640.jpg" width="240" alt="A lucky moment with a Fanta drink" title="A lucky moment with a Fanta drink"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126310681766994319&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126310681766994319.jpg" width="240" alt="Time Freezes in a Japanese Alley" title="Time Freezes in a Japanese Alley"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125844812167569730&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125844812167569730.jpg" width="240" alt="A winter day from a camera roll" title="A winter day from a camera roll"></a></p>
 
-**158 prompts de 76 créateurs, avec une mise à jour quotidienne**
+**179 prompts de 86 créateurs, avec une mise à jour quotidienne**
 
 **[▶ Créez une vidéo maintenant →](https://freebeat.ai/magi-2-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
 
@@ -26,12 +26,12 @@ MAGI-2 de Sand AI génère des **vidéos 1080p de 30 secondes maximum avec son n
 
 - [Clips musicaux et performances](#music-videos) (7)
 - [Action et aventure](#action) (15)
-- [Courts métrages](#short-films) (28)
+- [Courts métrages](#short-films) (34)
 - [Animation et fantastique](#animation) (54)
-- [Publicité et mode](#ads-fashion) (22)
-- [Dialogue et comédie](#dialogue-comedy) (25)
+- [Publicité et mode](#ads-fashion) (26)
+- [Dialogue et comédie](#dialogue-comedy) (26)
 - [Vie quotidienne](#everyday-life) (3)
-- [Mouvements de caméra et effets](#camera-effects) (4)
+- [Mouvements de caméra et effets](#camera-effects) (14)
 - [Installer comme skill](#install-as-a-skill)
 - [Ajouter un prompt](#add-a-prompt)
 
@@ -575,6 +575,25 @@ SHOT 1…
 
 </details>
 
+<a id="x-2129055603310125203"></a>
+### Live action kagura hall adaptation
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129055603310125203&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2129055603310125203.jpg" width="260" alt="Live action kagura hall adaptation" title="Live action kagura hall adaptation"></a>
+
+[@ai_lifehack55](https://x.com/ai_lifehack55/status/2129055603310125203) · **[Essayer sur Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129055603310125203&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+[DECLARATION]
+PHOTOREAL CINEMATIC JAPANESE FOLK ACTION。総尺30秒、アスペクト比1:1。山あいの大きな夏祭りの夜、普通の若い女性が止まった世界で黒い面の舞手に襲われ、屋台通り、石段、回廊、屋根を逃げ抜けて神楽殿の奥で狐の面をつけ、刀を持つ剣士に変わり、神楽舞台で舞手と戦ってとどめを刺し、止まっていた祭りが動き出すまでの実写の短編。25のカットをハードカットでつなぐ。引きの広角を多く使い、人物を画面いっぱいに詰めず、場所の広さと二人の位置関係が…
+```
+
+[Lire le prompt complet](prompts/short-films.md#x-2129055603310125203)
+
+</details>
+
 <a id="x-2125920173903184107"></a>
 ### The thirteenth floor chooses you
 
@@ -710,6 +729,24 @@ ALL DIALOGUE IS SPOKEN IN ENGLISH. No other language.
 
 </details>
 
+<a id="x-2127112099067265170"></a>
+### Lava meets ice across models
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127112099067265170&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127112099067265170.jpg" width="260" alt="Lava meets ice across models" title="Lava meets ice across models"></a>
+
+[@nicravesh](https://x.com/nicravesh/status/2127112099067265170) · **[Essayer sur Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127112099067265170&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A river of molten lava flows through a glacier canyon at night. A wall of ice slides into it, and the two collide in a burst of steam, sparks and shattering crystals. Shockwaves ripple outward, the steam turns into glowing aurora ribbons, and the cam…
+```
+
+[Lire le prompt complet](prompts/short-films.md#x-2127112099067265170)
+
+</details>
+
 <a id="x-2126931669081112858"></a>
 ### Deadpan comedy in a busy London market
 
@@ -761,6 +798,24 @@ A glassblower's workshop at night, warm furnace glow. A blob of molten orange gl
 ```
 
 [Lire le prompt complet](prompts/short-films.md#x-2126751519718731791)
+
+</details>
+
+<a id="x-2128136251278508179"></a>
+### Rain neon and a shattered cup
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128136251278508179&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2128136251278508179.jpg" width="260" alt="Rain neon and a shattered cup" title="Rain neon and a shattered cup"></a>
+
+[@nicravesh](https://x.com/nicravesh/status/2128136251278508179) · **[Essayer sur Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128136251278508179&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Night in Manhattan, heavy rain. A delivery cyclist in a yellow rain jacket speeds down a wet street past a corner bodega with a glowing neon OPEN sign, yellow taxis and steam rising from a street grate. A taxi splashes through a puddle, spraying wate…
+```
+
+[Lire le prompt complet](prompts/short-films.md#x-2128136251278508179)
 
 </details>
 
@@ -842,6 +897,24 @@ Overall style：90年代好莱坞冒险爱情片实拍质感，35mm柯达胶片�
 
 </details>
 
+<a id="x-2127473401560187389"></a>
+### Underwater lighting across two models
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127473401560187389&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127473401560187389.jpg" width="260" alt="Underwater lighting across two models" title="Underwater lighting across two models"></a>
+
+[@nicravesh](https://x.com/nicravesh/status/2127473401560187389) · **[Essayer sur Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127473401560187389&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Deep ocean abyss, a colossal bioluminescent jellyfish drifts through the ruins of an underwater cathedral; as it pulses, light ripples through the stone arches and thousands of glowing plankton swirl into spiral galaxies; volumetric god rays, deep bl…
+```
+
+[Lire le prompt complet](prompts/short-films.md#x-2127473401560187389)
+
+</details>
+
 <a id="x-2125431625991524398"></a>
 ### From a night schoolyard to a sunset wedding
 
@@ -882,6 +955,25 @@ format_and_structure:30 秒，16:9，真实时间运动。9 个镜头分别在 3
 
 </details>
 
+<a id="x-2126935935355162832"></a>
+### A Timed Neo-Noir Action Sequence
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126935935355162832&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126935935355162832.jpg" width="260" alt="A Timed Neo-Noir Action Sequence" title="A Timed Neo-Noir Action Sequence"></a>
+
+[@OxbfnoHome](https://x.com/OxbfnoHome/status/2126935935355162832) · **[Essayer sur Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126935935355162832&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+[FORMAT AND CREATIVE PRIORITIES]
+Create a 30-second live-action neo-noir combat sequence, 16:9 landscape, composed of ten consecutive 3-second beats. One uninterrupted fight in one location, presented through motivated cuts on action. No opening stan…
+```
+
+[Lire le prompt complet](prompts/short-films.md#x-2126935935355162832)
+
+</details>
+
 <a id="x-2125932574229111210"></a>
 ### An afternoon at a Japanese school baseball field
 
@@ -918,6 +1010,26 @@ One continuous fight in the late afternoon at a huge downtown intersection. A co
 ```
 
 [Lire le prompt complet](prompts/short-films.md#x-2127750955588571286)
+
+</details>
+
+<a id="x-2129547164804334006"></a>
+### Cinematic kendo with japanese dialogue
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129547164804334006&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2129547164804334006.jpg" width="260" alt="Cinematic kendo with japanese dialogue" title="Cinematic kendo with japanese dialogue"></a>
+
+[@apaajadesainin](https://x.com/apaajadesainin/status/2129547164804334006) · **[Essayer sur Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129547164804334006&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Use the exact female character from the reference image:
+- Short, messy layered magenta-red hair with bangs.
+- Beautiful Japanese-inspired facial features.…
+```
+
+[Lire le prompt complet](prompts/short-films.md#x-2129547164804334006)
 
 </details>
 
@@ -2168,6 +2280,26 @@ A vast desert at golden hour. A colossal tornado of sand rises from the dunes. A
 
 </details>
 
+<a id="x-2129471769249743234"></a>
+### The Felt Silk Road
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129471769249743234&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2129471769249743234.jpg" width="260" alt="The Felt Silk Road" title="The Felt Silk Road"></a>
+
+[@doctorwasif](https://x.com/doctorwasif/status/2129471769249743234) · **[Essayer sur Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129471769249743234&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create “Felt Silk Road”: a 30-second, 24fps, 1080p Three.js stop-motion animation in a handcrafted needle-felt and wool miniature aesthetic.
+
+Caravan: Five Bactrian camels carrying silk, carpets, porcelain and spices, led by a robed merchant with a s…
+```
+
+[Lire le prompt complet](prompts/ads-fashion.md#x-2129471769249743234)
+
+</details>
+
 <a id="x-2125299456316715315"></a>
 ### Side-by-side comparison of Wan 3.0 and MAGI-2
 
@@ -2203,6 +2335,26 @@ REFERENCES:…
 ```
 
 [Lire le prompt complet](prompts/ads-fashion.md#x-2128444142258925876)
+
+</details>
+
+<a id="x-2130043232058777903"></a>
+### A Bedroom Hug Across Models
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2130043232058777903&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2130043232058777903.jpg" width="260" alt="A Bedroom Hug Across Models" title="A Bedroom Hug Across Models"></a>
+
+[@YourAlphaMom](https://x.com/YourAlphaMom/status/2130043232058777903) · **[Essayer sur Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2130043232058777903&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A 15-second live-action domestic comedy, filmed with a “DV 16mm tape camcorder handheld feel.” Vertical 9:16. An intimate, believable home-video look, with natural human performances and precise visual comic timing. One continuous overhead shot.
+
+CAM…
+```
+
+[Lire le prompt complet](prompts/ads-fashion.md#x-2130043232058777903)
 
 </details>
 
@@ -2322,6 +2474,24 @@ Use [vid1] as a motion reference for camera choreography and timing. Match the t
 
 </details>
 
+<a id="x-2128876453924159797"></a>
+### Christmas at rockefeller center
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128876453924159797&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2128876453924159797.jpg" width="260" alt="Christmas at rockefeller center" title="Christmas at rockefeller center"></a>
+
+[@nicravesh](https://x.com/nicravesh/status/2128876453924159797) · **[Essayer sur Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128876453924159797&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Christmas evening, 2006, Rockefeller Center, New York City, the sky a deep bruised indigo just past the last blush of sunset. The camera begins low, almost touching the ice, as a figure skater's blade carves a long silver arc and throws up a fine, gl…
+```
+
+[Lire le prompt complet](prompts/ads-fashion.md#x-2128876453924159797)
+
+</details>
+
 <a id="x-2126485247684682220"></a>
 ### Golf bunker shot physics test comparison
 
@@ -2414,6 +2584,26 @@ The video should feel like authentic smartpho…
 ```
 
 [Lire le prompt complet](prompts/ads-fashion.md#x-2126727124916584781)
+
+</details>
+
+<a id="x-2128074198404997574"></a>
+### One Unbroken Night Scene
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128074198404997574&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2128074198404997574.jpg" width="260" alt="One Unbroken Night Scene" title="One Unbroken Night Scene"></a>
+
+[@anditiarizki](https://x.com/anditiarizki/status/2128074198404997574) · **[Essayer sur Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128074198404997574&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+16:9 HORIZONTAL. 30 SECONDS. ONE SINGLE CONTINUOUS TAKE - ZERO CUTS. No dialogue. NO MUSIC - real recorded sound only.
+
+READ THIS FIRST - ONE UNBROKEN SHOT FROM THE FIRST FRAME TO THE LAST: one camera, one continuous move, no cuts, no dissolves, no j…
+```
+
+[Lire le prompt complet](prompts/ads-fashion.md#x-2128074198404997574)
 
 </details>
 
@@ -2728,6 +2918,26 @@ core_caption:一段18秒的冬季萌宠喜剧短片，共五个镜头：在阳�
 
 </details>
 
+<a id="x-2127737483223826496"></a>
+### A romantic showtime clip
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127737483223826496&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127737483223826496.jpg" width="260" alt="A romantic showtime clip" title="A romantic showtime clip"></a>
+
+[@johnAGI168](https://x.com/johnAGI168/status/2127737483223826496) · **[Essayer sur Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127737483223826496&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+DIRECTOR PROMPT
+Duration: 15秒
+Aspect ratio: 9:16…
+```
+
+[Lire le prompt complet](prompts/dialogue-comedy.md#x-2127737483223826496)
+
+</details>
+
 <a id="x-2127559539738415615"></a>
 ### Turning white shirts pink and asking for dinner
 
@@ -2989,6 +3199,66 @@ Create a 30-second, 1080p, 16:9 ultra-realistic early-2000s DV home video captur
 <a id="camera-effects"></a>
 ## Mouvements de caméra et effets
 
+<a id="x-2130242307811361211"></a>
+### Realistic character generation test
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2130242307811361211&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2130242307811361211.jpg" width="260" alt="Realistic character generation test" title="Realistic character generation test"></a>
+
+[@msjiaozhu](https://x.com/msjiaozhu/status/2130242307811361211) · **[Essayer sur Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2130242307811361211&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+主体：@图片1 的女生，保持同一张脸、黑色高马尾、细框眼镜和黑色一字肩短上衣、深灰紧身短裤造型，用同一个人重新拍摄动态镜头，参考图不是首帧。
+场景：@图片1 的米色素墙和饭桌，16:9 横屏。
+机位：Shot 01–04、Shot 06–11 使用 @图片1 的饭桌主机位：手机放在饭桌同一个位置，低机位略仰拍，机位、高度、角度和焦距都不变。Shot 05 是一次单独的同轴脸部极近景插入，硬切进入，再硬切回 Shot 06 的原始饭桌构图；不要用推拉、变焦或重新移动手机来代替这次切镜。每个相邻 S…
+```
+
+[Lire le prompt complet](prompts/camera-effects.md#x-2130242307811361211)
+
+</details>
+
+<a id="x-2128023564679090450"></a>
+### A Second Take on Cat Styling
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128023564679090450&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2128023564679090450.jpg" width="260" alt="A Second Take on Cat Styling" title="A Second Take on Cat Styling"></a>
+
+[@lgwny0120](https://x.com/lgwny0120/status/2128023564679090450) · **[Essayer sur Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128023564679090450&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+【段1提示词｜起跳变装，5秒，参考视频为原片0–4.9秒，参考图为变装前抬头图、变装前低头图、变装后定妆图】
+严格复刻参考视频的机位、运镜、动作顺序和节奏，但人物与服装全部替换为参考图中的角色。不要出现参考视频里的人物、黑色水手服或黑猫耳。全程是同一位女生、同一张脸。
+场景：纯白无缝影棚，高调柔光，地面只有淡淡的柔和阴影。超广角镜头，透视夸张，竖屏9:16，真实实拍质感。…
+```
+
+[Lire le prompt complet](prompts/camera-effects.md#x-2128023564679090450)
+
+</details>
+
+<a id="x-2129437526540829073"></a>
+### Mosquito perspective game simulation test
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129437526540829073&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2129437526540829073.jpg" width="260" alt="Mosquito perspective game simulation test" title="Mosquito perspective game simulation test"></a>
+
+[@mi7_crypto](https://x.com/mi7_crypto/status/2129437526540829073) · **[Essayer sur Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129437526540829073&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+THE MOSQUITO HEIST — MISSION IMPOSSIBLE
+
+REFERENCE IMAGES…
+```
+
+[Lire le prompt complet](prompts/camera-effects.md#x-2129437526540829073)
+
+</details>
+
 <a id="x-2126586143588466746"></a>
 ### Product video created from a single photo
 
@@ -3047,6 +3317,26 @@ Aspect ratio：9:16竖屏…
 
 </details>
 
+<a id="x-2128347294986846395"></a>
+### An outfit change with magi 2
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128347294986846395&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2128347294986846395.jpg" width="260" alt="An outfit change with magi 2" title="An outfit change with magi 2"></a>
+
+[@aehyok](https://x.com/aehyok/status/2128347294986846395) · **[Essayer sur Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128347294986846395&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+参照原视频 @material:869656，保持原视频整体画面、运镜节奏与转场不变，仅对中间女生进行服装替换，输出 12 秒 9:16 竖屏视频。
+
+一、中间女生保持原样（最重要）…
+```
+
+[Lire le prompt complet](prompts/camera-effects.md#x-2128347294986846395)
+
+</details>
+
 <a id="x-2127493958016090272"></a>
 ### A Creative Life in Fukuoka Studio
 
@@ -3064,6 +3354,122 @@ Model: MAGI-2 | Higgsfield platform…
 ```
 
 [Lire le prompt complet](prompts/camera-effects.md#x-2127493958016090272)
+
+</details>
+
+<a id="x-2127341885928726750"></a>
+### A Day at MIT
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127341885928726750&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127341885928726750.jpg" width="260" alt="A Day at MIT" title="A Day at MIT"></a>
+
+[@PrometheanAIX](https://x.com/PrometheanAIX/status/2127341885928726750) · **[Essayer sur Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127341885928726750&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+MAGI-2 Video | 30 Seconds
+
+Photography & Cinematography…
+```
+
+[Lire le prompt complet](prompts/camera-effects.md#x-2127341885928726750)
+
+</details>
+
+<a id="x-2128129144789594215"></a>
+### A figurine becomes a person
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128129144789594215&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2128129144789594215.jpg" width="260" alt="A figurine becomes a person" title="A figurine becomes a person"></a>
+
+[@johnAGI168](https://x.com/johnAGI168/status/2128129144789594215) · **[Essayer sur Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128129144789594215&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+DIRECTOR PROMPT
+Duration: 20秒
+Aspect ratio: 9:16…
+```
+
+[Lire le prompt complet](prompts/camera-effects.md#x-2128129144789594215)
+
+</details>
+
+<a id="x-2128347077298233682"></a>
+### Two Dancers from a Blank Rig
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128347077298233682&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2128347077298233682.jpg" width="260" alt="Two Dancers from a Blank Rig" title="Two Dancers from a Blank Rig"></a>
+
+[@lgwny0120](https://x.com/lgwny0120/status/2128347077298233682) · **[Essayer sur Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128347077298233682&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Two young East Asian women perform a synchronized duo dance, following the reference video's choreography, positions and timing exactly, beat for beat. Woman A (from the first image): long wavy pink hair in a high ponytail, white short crop top, pink…
+```
+
+[Lire le prompt complet](prompts/camera-effects.md#x-2128347077298233682)
+
+</details>
+
+<a id="x-2129436996221169996"></a>
+### Fall, Acceleration and Impact Comparison
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129436996221169996&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2129436996221169996.jpg" width="260" alt="Fall, Acceleration and Impact Comparison" title="Fall, Acceleration and Impact Comparison"></a>
+
+[@vladimircherner](https://x.com/vladimircherner/status/2129436996221169996) · **[Essayer sur Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129436996221169996&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+GLOBAL STYLE NOTES:
+• lighting_philosophy: Heavy overcast sky acts as one huge soft top light, no direct sun; diffused daylight wraps the towers with soft shadows under armour plates; drifting dust and light ground haze soften the background; the onl…
+```
+
+[Lire le prompt complet](prompts/camera-effects.md#x-2129436996221169996)
+
+</details>
+
+<a id="x-2129070592053981655"></a>
+### Keeping timing in a kitchen scene
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129070592053981655&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2129070592053981655.jpg" width="260" alt="Keeping timing in a kitchen scene" title="Keeping timing in a kitchen scene"></a>
+
+[@lgwny0120](https://x.com/lgwny0120/status/2129070592053981655) · **[Essayer sur Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129070592053981655&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+【段1 0–5s】
+Photorealistic real-life vertical 9:16 video. Follow reference video 1 for movement only: copy the body movements, positions, timing and camera of the original clip, but do NOT copy the people in it. Reference image 1 is the woman: keep her…
+```
+
+[Lire le prompt complet](prompts/camera-effects.md#x-2129070592053981655)
+
+</details>
+
+<a id="x-2128086965870338468"></a>
+### Three Reference Images Across Models
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128086965870338468&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2128086965870338468.jpg" width="260" alt="Three Reference Images Across Models" title="Three Reference Images Across Models"></a>
+
+[@ertanlabs](https://x.com/ertanlabs/status/2128086965870338468) · **[Essayer sur Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128086965870338468&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a 30-second, 16:9, ultra-photorealistic live-action dark fantasy sequence. Match the woman, dragon, and egg in the supplied reference sheets. Preserve their exact appearance and scale across all three shots.
+
+0–10 SECONDS | THE HIDDEN ENTRANCE…
+```
+
+[Lire le prompt complet](prompts/camera-effects.md#x-2128086965870338468)
 
 </details>
 

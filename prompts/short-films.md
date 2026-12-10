@@ -438,6 +438,236 @@ ONLY natural breathing, footsteps, clothing movement, wind, birds chirping and s
 
 </details>
 
+<a id="x-2129055603310125203"></a>
+### Live action kagura hall adaptation
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129055603310125203&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2129055603310125203.jpg" width="260" alt="Live action kagura hall adaptation" title="Live action kagura hall adaptation"></a>
+
+[@ai_lifehack55](https://x.com/ai_lifehack55/status/2129055603310125203) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129055603310125203&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+[DECLARATION]
+PHOTOREAL CINEMATIC JAPANESE FOLK ACTION。総尺30秒、アスペクト比1:1。山あいの大きな夏祭りの夜、普通の若い女性が止まった世界で黒い面の舞手に襲われ、屋台通り、石段、回廊、屋根を逃げ抜けて神楽殿の奥で狐の面をつけ、刀を持つ剣士に変わり、神楽舞台で舞手と戦ってとどめを刺し、止まっていた祭りが動き出すまでの実写の短編。25のカットをハードカットでつなぐ。引きの広角を多く使い、人物を画面いっぱいに詰めず、場所の広さと二人の位置関係が分かる画で組み立てる。主人公が場所を移る瞬間は、高い斜め上から見下ろす動かない引きのカメラの中を、主人公が一瞬で駆け抜けて、通り道の物が一直線に噴き上がる跡だけが残る。速く動く瞬間は激しいモーションブラーで一瞬に過ぎ、駆け抜けた跡に突風が巻き起こる。速さは真横からは見せない。ゆっくりになるのは、最初の風の刃が主人公の脇を抜ける一瞬、足踏みの直前の一瞬、とどめの刀が黒い面に届く直前の一瞬の3か所だけ。26.00秒から最後までは切らずに一つの後退と上昇のカメラでつなぎ、最後の約2秒は夜空いっぱいに開き続ける花火の余韻にする。
+
+[REFERENCE]
+image1 は変わる前の主人公のキャラクターシート。顔・肩までの黒髪・体型・衣装（濃紺の羽織、生成りの上衣、朱と濃紺の帯、濃紺のワイドパンツ）・白い編み上げのブーツは、正面・真横・後ろ・顔のどの向きも、このシートに描かれているとおり。image2 は変わった後の主人公のキャラクターシートで、image1 と同じひとり。白い狐の面、肩を出した白い上衣、離れた白い袖、黒い腕カバー、黒と朱の帯、背中の朱の大きな結び、重ねた垂れ布、黒のワイドパンツ、白いブーツは、このシートに描かれているとおり。image3 は舞手のキャラクターシート。黒い漆の卵形の面、黒い頭巾、紫の雲の柄の大きな袖、紫の帯、黒の袴、黒い鉄扇は、このシートに描かれているとおり。面の下の顔は見えない。image4 は、この祭りの神楽殿の前の参道を正面から撮った写真で、この作品の見本。社殿と鳥居の形、屋台の造りと色、提灯と裸電球の暖かい灯り、黒く沈む杉の森と山、夜の空気の色は、この写真のとおり。それぞれのカットは、この写真を写すのではなく、新しいカメラの位置と構図で撮った画にする。
+
+[CONDITION]
+山あいの古い神社の、大きな夏祭りの夜。長い提灯の参道に屋台が密に並び、人波が絶えず流れ、湯気、暖簾、紙飾り、うちわが動き、夜空に花火が上がる。主人公は祭りを楽しむ普通の二十歳の女性で、戦う構えも特別な気配もない。ある瞬間、祭りの時間が止まり、止まった世界で動けるのは主人公と黒い面の舞手、攻撃、そして攻撃や駆け抜けた風が直接当たった物だけになり、当たった物も一時だけ舞って止まる。止まった世界の中では、主人公の体は本人にも分からないほど速く動き、逃げる主人公は場所から場所へ一瞬で駆け抜ける。それでも主人公は恐怖と焦りの中にいて、止まるときは滑り、手をつき、体勢を乱す。両手は逃げることと面を取ることだけに使い、刀は持っていない。舞手は神楽殿の奥から、屋台通り、石段、回廊、屋根、神楽殿の中へと、主人公と同じ道筋を途切れずに追ってくる。狐の面が顔に完全にはまった次の瞬間、主人公は狐の面の装束の剣士に変わり、黒と朱の柄、金の鍔、朱みを帯びた刀身の日本刀を右手に持ち、最後までその刀で戦う。変わった後の主人公は、円を描く足運び、低い踏みこみ、体の反転と回転で舞うように斬る神楽の剣士。舞手は逆向きに回る舞で、鉄扇と長い袖で打ちこむ。主人公の側の光と火花は朱と白金、舞手の側は墨色の煙、濃い紫、鈍い金。舞手は一時は主人公を押しこむが、主人公の神楽舞台での一度の足踏みで力関係が逆転し、とどめの一太刀で舞手は面から崩れて消える。そのあと、止まっていた祭りが動き出し、夜空に大きな花火がいくつも続けて開いて、祭りの全景を照らす。実際にカメラで撮った夜の映像で、色は自然、明るいのは提灯と裸電球の暖かい橙色の灯りの周り、森と山は黒く沈む。
+
+[SHOT FLOW]
+[Shot 1｜0.00~1.20秒]
+[START]
+谷の上空のずっと高い所から、真上に近い角度で見下ろす超俯瞰。黒い山と森に囲まれた谷の真ん中を、提灯の参道と屋台の列が細い光の帯になって通り、その先に神社と山の石段の灯りが続く。花火はカメラより下で開く。
+[MAIN EVENT]
+カメラが高い空をゆっくり前へ進み、光の帯の真上へ向きを合わせる。花火の光が森の上に広がる。
+[END]
+谷の真ん中を通る祭りの光の帯。
+
+[Shot 2｜1.20~2.20秒]
+[START]
+同じ高い空から、参道の真上。
+[MAIN EVENT]
+カメラが参道へ向かって一気に急降下し、屋台の屋根、のぼり、提灯の列、人波がみるみる大きくなる。そのまま前へ鋭く加速し、手前の大きな吊り提灯の脇をすれすれに抜ける。
+[END]
+提灯の脇を抜けた先の、人で埋まった参道。
+
+[Shot 3｜2.20~3.40秒]
+[START]
+参道の人混みを、目の高さより少し上から広角で見通す画。両側の屋台と奥の神楽殿まで入る。主人公は画面の中央の人混みの中にいて、全身が画面の高さの約3分の1。
+[MAIN EVENT]
+カメラは屋台の列、人波、湯気、提灯、暖簾を斜めに横切りながら主人公へ寄り、全身から上半身へ自然に近づく。
+[END]
+にぎわう祭りの中の主人公の上半身、まわりに人波と提灯。
+
+[Shot 4｜3.40~4.20秒]
+[START]
+主人公の上半身、画面の中央。
+[MAIN EVENT]
+主人公が違和感に振り向いた瞬間、人々、湯気、炎、紙飾り、提灯、花火の火花、祭りの音が、最も華やかに動いていた形のまま一斉に止まる。灯りの色は鮮やかなまま。カメラが主人公の周りを短く回りこみながら少し引き、奥の神楽舞台の上に舞手がすでに立っているのが見える。
+[END]
+止まった人混みの中の主人公の腰から上、画面の奥の舞台に小さく舞手。
+
+[Shot 5｜4.20~5.40秒]
+[START]
+主人公の斜め前、腰の高さから撮る膝上の画。主人公は画面の左寄り、舞手は画面の右奥の止まった人混みの向こうに小さく見える。
+[MAIN EVENT]
+舞手が閉じた鉄扇を鋭く振る。扇の軌道から、空気をゆがませる三日月形の風の刃（かまいたち）が墨色の煙と鈍い金の火の粉を引いて、画面の右奥から一直線に主人公へ飛んでくる。主人公は見切れず、体が反射的に傾く。風の刃が頬と髪と衣のすぐ脇を抜ける一瞬だけ、とてもゆっくりになり、抜けた直後に速さが鋭く戻る。主人公の背後の布と紙飾りが一斉に裂け、灯りを受けた布片が大きく広がる。
+[END]
+よろめく主人公と、宙に広がる布片。
+
+[Shot 6｜5.40~6.40秒]
+[START]
+屋台通りを、高い斜め上から見下ろす、動かないカメラの引き。左右に屋台の列が奥まで続き、止まった人々が立つ。画面の手前の右に、小さな主人公。
+[MAIN EVENT]
+主人公が一瞬で屋台通りを画面の左奥へ斜めに駆け抜け、姿が見えなくなる。駆け抜けた跡の石畳から、砂ぼこりと紙飾りと暖簾の切れ端が一直線に高く噴き上がって、通りに沿って奥まで続く一本の筋になる。止まった人々は動かない。
+[END]
+主人公の姿はすでに奥へ消え、屋台通りを斜めに貫く砂ぼこりと紙飾りの筋。
+
+[Shot 7｜6.40~7.40秒]
+[START]
+屋台通りの出口を、斜め前の低い位置から撮る、主人公の全身が入る画。
+[MAIN EVENT]
+画面の奥から主人公が猛烈な速さで駆け込んでくる。その正面へ舞手の扇の風が届き、屋台飾りと紙の旗が横へ一斉になぎ倒されて道をふさぐ。主人公はブーツの底で石畳を長く滑り、砂ぼこり、紙片、小石を扇形に大きく跳ね上げ、片手を地面について横へ向きを変える。
+[END]
+片手を地面について、横へ向きを変えた主人公。
+
+[Shot 8｜7.40~8.40秒]
+[START]
+長い石段を、石段の下の高い斜め横から見上げる、動かないカメラの引き。石段の上まで入り、石段の下に小さな主人公。
+[MAIN EVENT]
+主人公が一瞬で石段を駆け上がり、画面の上の外へ消える。駆け抜けた跡の石段から、砂ぼこりと落ち葉が一直線に噴き上がって、石段に沿って上まで続く一本の筋になり、両側の止まった灯籠の灯りが揺れる。
+[END]
+主人公の姿はすでに画面の外。石段に沿って上まで続く砂ぼこりと落ち葉の筋。
+
+[Shot 9｜8.40~9.40秒]
+[START]
+神社の回廊を、高い斜め上から見下ろす、動かないカメラの引き。磨かれた板の床と柱の列が画面の奥へ続き、止まった提灯が並ぶ。
+[MAIN EVENT]
+画面の奥から、主人公が猛烈な速さで斜めに駆け込んできて、みるみる大きくなる。主人公はブーツの底で板の床を長く滑り、滑った跡の床に、提灯の灯りを映す光の筋が長く引かれる。主人公は体勢を崩し、柱に手をついて止まる。
+[END]
+柱に手をついて止まった主人公の全身と、その後ろの床に長く引かれた光る筋。
+
+[Shot 10｜9.40~10.40秒]
+[START]
+回廊の低い屋根を、斜め上から見下ろす引き。屋根の上に主人公、隣の屋根の縁に舞手。二人とも全身が入る。
+[MAIN EVENT]
+舞手が開いた鉄扇を振り下ろし、主人公の前方の瓦を砕いて道を断つ。瓦と木片が鋭く弾ける。主人公はすぐに屋根の縁から、真下の神楽殿の裏の開口部へ飛び降りる。
+[END]
+屋根の縁から飛び降りる主人公と、砕けた瓦。
+
+[Shot 11｜10.40~11.40秒]
+[START]
+殿の中を、斜め前の高い位置から広く見下ろす画。奥の壁の前に白い覆い布をかけた奉納棚、左右の柱と壁、手前の開口部が一つの画に入り、主人公の全身は画面の高さの約3分の1。
+[MAIN EVENT]
+主人公が床に不安定に着地してよろめき、前へ逃げようとして奉納棚に阻まれ、横は柱と壁にふさがれる。手前の開口部から舞手が入ってくる。
+[END]
+奉納棚の前の主人公と、開口部の舞手。
+
+[Shot 12｜11.40~12.40秒]
+[START]
+奉納棚を斜め横から見る画。棚にかけた神事の白い覆い布と、その前の主人公の腰から上。
+[MAIN EVENT]
+舞手が鉄扇を振り、棚の覆い布を切り裂く。布が大きく開き、灯りを受けた布片と白金の細かな光が一瞬広がり、棚の上に白い狐の面が現れる。主人公は反射的に面へ手を伸ばす。
+[END]
+狐の面へ伸びる主人公の手。
+
+[Shot 13｜12.40~14.00秒]
+[START]
+狐の面をつかむ主人公を正面から撮る膝上の画。
+[MAIN EVENT]
+主人公が面をつかみ、手を止めずに顔へ運ぶ。舞手は待たず、鉄扇を開きながら距離を詰める。面が顔に完全にはまった瞬間、朱と白金の強い光、狐の輪郭を一瞬思わせる流れる線、巻き上がる布片と紙飾りが一気に最大まで立ち上がり、主人公は狐の面の装束で刀を持った剣士の姿に変わる。光が収まる動きの中で、主人公が舞手へ向き直る。
+[END]
+狐の面で刀を持ち、舞手へ向き直った主人公。
+
+[Shot 14｜14.00~15.20秒]
+[START]
+二人を斜め前から見る全身の画。主人公は画面の左、舞手は画面の右。
+[MAIN EVENT]
+迫ってきた舞手が開いた鉄扇で主人公へ打ちこむ。主人公は刀を扇の軌道へ滑りこませて初めて受け止め、接点から朱と白金の火花が強く弾ける。火花は二人の姿勢と刀と扇を隠さない。主人公は刀の角度と体のひねりで扇を横へ受け流す。
+[END]
+扇を受け流した主人公。
+
+[Shot 15｜15.20~16.40秒]
+[START]
+神楽殿から神楽舞台を、高い斜め上から見下ろす、動かないカメラの引き。舞台の木の床、朱の欄干、奥の止まった屋台と人波が入る。舞台の左寄りに舞手、右手前の殿の中に主人公。
+[MAIN EVENT]
+主人公が一歩も動かないまま、一瞬でその場から姿がなくなる。立っていた所の床板から木くずが爆ぜる。次の瞬間、主人公は舞手のすぐ懐に低く現れ、朱と白金の刀の軌跡が舞手の前を走る。舞手は長い袖を振り抜いて後ろへ跳び、二人は舞台の真ん中で向き合う。
+[END]
+神楽舞台の真ん中で向き合う二人の全身。
+
+[Shot 16｜16.40~17.40秒]
+[START]
+舞台の真上からの俯瞰。舞台の床全体が画面に入り、二人は小さく見える。
+[MAIN EVENT]
+主人公は円を描く神楽の足運び、舞手は逆向きに回る舞で舞台を動き、朱と白金の円弧と、墨色と紫の逆向きの円弧が床の上に描かれる。
+[END]
+逆向きの二つの円弧の上の二人。
+
+[Shot 17｜17.40~18.40秒]
+[START]
+わずかに水平を傾けた中くらいの画。二人の膝上。
+[MAIN EVENT]
+舞手が逆向きの回転を強め、鉄扇と長い袖を違う角度から次々に振りこみ、主人公の刀の軌道を断ち切る。墨色、紫、金の煙の筋が画面を斜めに横切り、主人公は押しこまれて後ろへ下がる。
+[END]
+押しこまれる主人公。
+
+[Shot 18｜18.40~19.40秒]
+[START]
+舞台を斜め上から見る広角。舞台と奥の止まった祭りが入る。
+[MAIN EVENT]
+舞手の長い袖が主人公の軸足を払い、墨色と紫の衝撃が主人公を押す。主人公は舞台の床を低く滑り、片ひざに近い低い姿勢まで崩れる。舞手は袖と鉄扇を広げて迫る。
+[END]
+舞台で低く崩れた主人公と、迫る舞手。
+
+[Shot 19｜19.40~20.40秒]
+[START]
+神楽舞台の木の床板の上の、主人公の白いブーツの大寄り。
+[MAIN EVENT]
+主人公の足に力が集まり、床板がわずかに沈む。舞手の袖が画面の端から迫った一瞬だけ、とてもゆっくりになり、次の瞬間、速さが鋭く戻って、主人公が床板を強く踏みこむ。
+[END]
+床板を踏みこんだブーツ。
+
+[Shot 20｜20.40~21.60秒]
+[START]
+床すれすれの低い広角。舞台全体と二人の全身が入る。
+[MAIN EVENT]
+主人公が踏み鳴らした点から、朱と白金の光の紋様が床一面へ速く広がり、舞台の柱、提灯、布、紙飾りへ一斉に走って揺らす。舞手の袖と墨色の煙が外へはじき飛ばされる。主人公の背後に、白金の光だけでできた巨大な白狐の平たい影が一瞬立ち上がって消える。
+[END]
+立ち上がった主人公と、はじき飛ばされた舞手。
+
+[Shot 21｜21.60~22.80秒]
+[START]
+舞台を斜め下から見上げる引き。舞台の上の夜空と神楽殿の屋根が入る。
+[MAIN EVENT]
+主人公が床を蹴って高く跳び上がり、宙で刀を大きく振りかぶる。真下の舞手が鉄扇を開いて見上げる。朱と白金の軌跡が宙に弧を描く。
+[END]
+宙で刀を振りかぶった主人公と、真下の舞手。
+
+[Shot 22｜22.80~23.80秒]
+[START]
+狐の面と黒い面の大寄り。二つの面が画面の左右から間近に向き合う。
+[MAIN EVENT]
+主人公が舞手の正面に降り立ち、狐の面と黒い漆の面が間近でにらみ合う。舞手の鉄扇と主人公の刀が二人のあいだで交差し、火の粉が散る。
+[END]
+間近でにらみ合う狐の面と黒い面。
+
+[Shot 23｜23.80~25.00秒]
+[START]
+舞台の二人を斜め前から見る、全身が入る画。
+[MAIN EVENT]
+主人公が扇の外側へ刀を滑らせ、黒い面へまっすぐ斬りこむ。刀が黒い面に届く直前の一瞬だけ、とてもゆっくりになり、主人公の姿勢、刀の刃筋、黒い漆の面がはっきり見える。次の瞬間、速さが鋭く戻り、刀が面に確かに届いて、上から下へ縦一本の朱と白金の巨大な斬撃の光が走り、その後ろに尾が何本もある白狐の光の影が一瞬広がる。
+[END]
+斬り抜けた主人公と、縦一本の斬撃の光。
+
+[Shot 24｜25.00~26.00秒]
+[START]
+黒い面の寄り。
+[MAIN EVENT]
+刀が通った線に沿って黒い面に紫のひびが走り、首、長い袖、衣全体へ続けて広がる。舞手は爆発せず、黒と紫と金の紙片、漆の欠片、光の粒へ崩れて消えていく。
+[END]
+崩れて消えていく舞手。
+
+[Shot 25｜26.00~30.00秒]
+[START]
+神楽舞台の上の主人公を正面から撮る、全身が入る画。崩れた欠片が主人公の周りを流れていく。
+[MAIN EVENT]
+主人公が刀を振り抜いた姿勢から片手を高く上げて決め、刀を自然に収める。切らない一つのカメラで、なめらかに後ろへ下がりながら高く上がっていく。主人公の近くの提灯の炎、暖簾、紙飾り、湯気が動き出し、周りの群衆が止まる前の祭りの動きを再開すると同時に、夜空に花火が上がり始める。カメラが上がるにつれて画面の上半分に夜空が広がり、大きな花火がいくつも続けて開いて、祭りの全景と主人公を照らし続ける。
+[END]
+高い位置から見る、夜空の上半分を埋めて開き続ける大きな花火と、その光に照らされた神楽殿、屋台、人波、提灯、小さな主人公。
+
+[SOUND]
+0〜3.4秒は群衆、屋台、布、花火の豊かな祭りの環境音、世界が止まると同時に急に消える。以後は止まった祭りの静けさの中で、鉄扇、鋭い風圧、布が裂ける音、駆け抜ける突風、靴底が石畳と床を滑る音、砂ぼこりと紙飾りが噴き上がる音、瓦、着地、覆い布、覚醒の瞬間の音、刀と鉄扇の金属の接触音、木の床板、火花の音を短くはっきり置く。足踏みは床板を強く打つ音と一瞬の低い衝撃音。とどめは黒い面に届く鋭い斬撃音、面のひびの音、紙片と漆の欠片の崩れる音。26.0秒からは近くの炎、布、湯気の音と群衆のざわめきが戻り、続いて花火の打ち上げと破裂の音が何度も重なって、歓声とともに最後まで続く。台詞なし、ナレーションなし。
+
+[NEGATIVE]
+BGM や音楽、祭り囃子、楽器の音、歌を足さない。文字なし、字幕なし、ロゴなし。
+```
+
+</details>
+
 <a id="x-2125920173903184107"></a>
 ### The thirteenth floor chooses you
 
@@ -1119,6 +1349,22 @@ Spoken language: English only.
 
 </details>
 
+<a id="x-2127112099067265170"></a>
+### Lava meets ice across models
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127112099067265170&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2127112099067265170.jpg" width="260" alt="Lava meets ice across models" title="Lava meets ice across models"></a>
+
+[@nicravesh](https://x.com/nicravesh/status/2127112099067265170) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127112099067265170&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A river of molten lava flows through a glacier canyon at night. A wall of ice slides into it, and the two collide in a burst of steam, sparks and shattering crystals. Shockwaves ripple outward, the steam turns into glowing aurora ribbons, and the camera makes a slow 180° orbit around the impact. Dramatic orange and cyan lighting, volumetric fog, cinematic.
+```
+
+</details>
+
 <a id="x-2126931669081112858"></a>
 ### Deadpan comedy in a busy London market
 
@@ -1176,6 +1422,22 @@ Photorealistic comedy short, 16:9. The full frame shows third-person open-world 
 
 ```text
 A glassblower's workshop at night, warm furnace glow. A blob of molten orange glass is shaped mid-air into a delicate hummingbird with a long beak and fine wing feathers. It cools from glowing orange to transparent crystal, then the wings shatter into a thousand tiny prisms. The shards swirl back together and the glass bird takes flight toward the camera. Slow push-in, shallow depth of field, cinematic lighting.
+```
+
+</details>
+
+<a id="x-2128136251278508179"></a>
+### Rain neon and a shattered cup
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128136251278508179&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2128136251278508179.jpg" width="260" alt="Rain neon and a shattered cup" title="Rain neon and a shattered cup"></a>
+
+[@nicravesh](https://x.com/nicravesh/status/2128136251278508179) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128136251278508179&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Night in Manhattan, heavy rain. A delivery cyclist in a yellow rain jacket speeds down a wet street past a corner bodega with a glowing neon OPEN sign, yellow taxis and steam rising from a street grate. A taxi splashes through a puddle, spraying water droplets toward the camera. The cyclist swerves, a coffee cup flies out of his hand and bursts into drops. Sparks fly from a flickering neon sign above. Fast handheld tracking shot, camera backs up as he rides, reflections of red and blue lights on the wet asphalt. Cinematic, sharp focus, realistic physics.
 ```
 
 </details>
@@ -1507,6 +1769,22 @@ NEGATIVE / 全片负面约束：
 
 </details>
 
+<a id="x-2127473401560187389"></a>
+### Underwater lighting across two models
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127473401560187389&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2127473401560187389.jpg" width="260" alt="Underwater lighting across two models" title="Underwater lighting across two models"></a>
+
+[@nicravesh](https://x.com/nicravesh/status/2127473401560187389) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127473401560187389&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Deep ocean abyss, a colossal bioluminescent jellyfish drifts through the ruins of an underwater cathedral; as it pulses, light ripples through the stone arches and thousands of glowing plankton swirl into spiral galaxies; volumetric god rays, deep blue and magenta palette, slow cinematic dolly forward, 10 seconds.
+```
+
+</details>
+
 <a id="x-2125431625991524398"></a>
 ### From a night schoolyard to a sunset wedding
 
@@ -1757,6 +2035,177 @@ generation_requirements:纯文生视频，守塔人、黄铜闸刀箱、菲涅�
 
 </details>
 
+<a id="x-2126935935355162832"></a>
+### A Timed Neo-Noir Action Sequence
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126935935355162832&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2126935935355162832.jpg" width="260" alt="A Timed Neo-Noir Action Sequence" title="A Timed Neo-Noir Action Sequence"></a>
+
+[@OxbfnoHome](https://x.com/OxbfnoHome/status/2126935935355162832) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126935935355162832&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+[FORMAT AND CREATIVE PRIORITIES]
+Create a 30-second live-action neo-noir combat sequence, 16:9 landscape, composed of ten consecutive 3-second beats. One uninterrupted fight in one location, presented through motivated cuts on action. No opening standoff, introduction, time jumps, repeated actions, or pauses before the final checkmate.
+
+Priority order:
+1. Readable combat and clear cause-and-effect.
+2. Consistent faces, costumes, weapon shapes, handedness, and damage.
+3. Continuous geography and momentum.
+4. Rain, lighting, optical texture, and environmental detail.
+
+Target presentation: 3840×2160 UHD, 24fps. Crisp short-exposure action with controlled motion blur. Use brief high-speed-photography-style slow motion only at the decisive blade-to-gun impact in Beat 9; return immediately to real time. All beat timings refer to final screen time.
+
+Grounded body weight, planted feet, recoil, cloth drag, and recovery. Bullet deflection and barrel severing are deliberate heightened action-cinema moments, performed with otherwise believable biomechanics.
+
+[VISUAL STYLE]
+Large-format live-action cinematography with vintage anamorphic character: restrained horizontal cyan and amber flares, oval background bokeh, subtle edge distortion, fine film grain, natural wet skin, and detailed practical materials.
+
+High-contrast cyan, charcoal, slate grey, and crimson. Preserve detail in wet black clothing and bright reflections. Sparks occur briefly at contact points; muzzle flashes illuminate nearby surfaces for an instant. Neither effect obscures the fighters’ hands or weapon contact.
+
+[LOCATION AND GEOGRAPHY]
+A narrow Neo-Tokyo service alley at 2:15 AM during heavy autumn rain. Approximately 18 feet wide and 140 feet deep, with shallow puddles on cracked asphalt.
+
+Left wall: weathered concrete, corroded drainage pipes, a separate pressurized steam line with a weakened valve, blue plastic crates, and recessed metal doors.
+Right wall: soot-darkened brick, rusted fire escapes, AC units, dumpsters, and one vertical crimson neon sign.
+Deep background: cyan and amber practical lights, with white steam rising from floor grates.
+
+Rain falls diagonally from upper left to lower right throughout. Light sources remain fixed. Reflections respond to water movement without changing the alley’s geometry.
+
+Establish the Samurai on screen left facing right and the Gunman on screen right facing left. Maintain their screen relationship through lateral tracking and shallow camera arcs. Any axis crossing must be shown through a continuous neutral view.
+
+The fight travels deeper into the alley, then converges beside the left concrete wall. Both fighters remain on that side for the final exchange.
+
+[CHARACTER AND PROP LOCKS]
+SAMURAI:
+Lean East Asian man, late 30s, sharp cheekbones, dark focused eyes, faint scar across his left eyebrow. Wet black hair in a low knot with loose strands.
+Charcoal mid-length haori, slate high-collar kimono shirt, black obi, black hakama, leather forearm bracers, black tactical tabi boots.
+One curved 28-inch steel katana, subtle hamon, circular blackened-iron guard, black silk-wrapped handle. Black scabbard secured at his left hip.
+Right hand remains the primary sword hand; left hand supports when required. Grip changes must be visibly performed.
+
+GUNMAN:
+Tall, broad-shouldered man, mid-30s, short wet slicked-back dark hair, light stubble.
+Slate-grey calf-length trench coat, black turtleneck, charcoal trousers, black combat boots, fitted black leather gloves.
+One matte-black semiautomatic pistol with a compact ported compensator.
+Pistol stays in his right hand. Left hand supports, grapples, and reloads.
+Two spare magazines inside his left lapel.
+
+CONTINUITY:
+The pistol stays intact until Beat 9.
+Its slide locks open in Beat 5 and closes in Beat 6.
+The katana guard is chipped in Beat 8; the chip remains visible.
+The barrel and compensator separate only once, in Beat 9.
+The blade stays straight and intact.
+Discarded magazines, shattered crates, damaged pipes, and wall marks persist.
+No visible bodily wounds or blood.
+
+[00:00–00:03 | BEAT 1 — IMMEDIATE GUNFIRE]
+Composition: Samurai left midground, already charging right; Gunman right midground, firing left. Neon alley depth remains visible behind them.
+Action: Begin on the first muzzle flash. The Gunman fires three shots. The Samurai performs three compact blade deflections while advancing, each contact followed by a distinct blade recovery.
+[Three shots → three deflections → continued forward charge]
+Physical detail: Brass ejects from the pistol’s right side and falls. Brief sparks mark each blade impact; redirected fragments strike behind the Samurai. Boots throw low sheets of water. Samurai’s jaw stays set and eyes focused.
+Optics: 35mm anamorphic look, f/4; cyan backlight and brief warm muzzle illumination.
+Camera: Chest-height lateral track following the closing distance, ending with both fighters readable.
+Sound: Three gunshots, three sharp metallic rings, splashes, falling brass, continuous rain.
+
+[00:03–00:06 | BEAT 2 — LOW SLIDE]
+Composition: Low view of both fighters, Samurai left and Gunman right; blue crates visible against the left wall.
+Action: The Gunman backpedals and fires four suppressive shots. The Samurai drops into a short momentum-driven slide; two rounds strike the crates above him. He cuts one falling shard, plants his left palm, and rises into a floor-grate steam plume.
+[Backpedal fire → slide beneath shots → shard cut → palm-assisted recovery]
+Physical detail: Crate fragments fall under gravity. Water fans outward from the slide. His coat drags through the puddle and settles with weight.
+Optics: 24mm anamorphic look, f/5.6; cyan puddle reflections and warm muzzle pulses.
+Camera: Cut on the Samurai’s drop to a low backward track, ending beside the steam plume.
+Sound: Gunfire, plastic impacts, water hiss, palm splash, forceful exhale.
+
+[00:06–00:09 | BEAT 3 — STEAM AMBUSH]
+Composition: Tight two-shot, Samurai left facing right, Gunman right facing left, both within arm’s reach.
+Action: The Samurai emerges with a horizontal neck-level slash. The Gunman ducks and brings his pistol toward the Samurai’s ribs. The Samurai redirects the weapon wrist downward with the flat of his blade; the shot strikes the ground between them.
+[Slash → duck and close → wrist redirection → ground discharge]
+Physical detail: Steam parts around their bodies. The ground impact throws a localized burst of water and grit. The Gunman clenches his jaw.
+Optics: 40mm anamorphic look, f/4; crimson side-light and cyan rim.
+Camera: Shoulder-height push through steam, ending in a restrained shallow arc without crossing the action axis.
+Sound: Blade pass, cloth movement, wrist impact, one close gunshot, grit and water.
+
+[00:09–00:12 | BEAT 4 — CLOSE-RANGE DEADLOCK]
+Composition: Both torsos and weapon hands centered, knees visible in the lower frame.
+Action: The Samurai reverses into a rising cut. The Gunman checks the sword wrist with his left hand and braces his pistol slide against the blade’s spine. His knee strike meets the Samurai’s shin check. The Samurai counters with the pommel; the Gunman leans away, fires two passing shots, and shoves free.
+[Weapon bind → knee and shin check → pommel counter → firing separation]
+Physical detail: A short scrape and a few sparks mark the weapon bind. Both bodies absorb each impact before recovering. Wet coats swing after the shove.
+Optics: 40mm anamorphic look, f/4; steel-blue rim and crimson reflections.
+Camera: Continue a small handheld arc, tilt briefly to the knee contact, then return to the weapon line.
+Sound: Metal scrape, heavy contact, two shots, boot splashes, strained breathing.
+
+[00:12–00:15 | BEAT 5 — RELOAD UNDER ATTACK]
+Composition: Medium two-shot, Gunman right retreating, Samurai left advancing.
+Action: The pistol slide is visibly locked open. The Gunman releases the empty magazine, retrieves a fresh one with his left hand, and seats it. During the reload, the Samurai delivers a two-handed diagonal cut. The Gunman bends backward just enough for the blade to pass above his face.
+[Empty magazine drops → fresh magazine seats → diagonal cut → backward evasion]
+Physical detail: The empty magazine lands in a puddle. A small wet lock of hair separates at the blade pass. The Gunman’s eyes stay on his opponent. Slide remains open at the end.
+Optics: 35mm anamorphic look, f/4; cyan overhead light and a brief blade reflection.
+Camera: Lateral tracking alongside the retreat, keeping the magazine insertion and blade clearance visible.
+Sound: Magazine release, splash, insertion click, blade whistle, coat movement.
+
+[00:15–00:18 | BEAT 6 — TWO SHOTS, TWO DEFLECTIONS]
+Composition: Gunman’s right shoulder and pistol in the right foreground; Samurai centered beyond him, approaching the left wall.
+Action: The Gunman returns upright and releases the slide with his left thumb. He fires twice from hip level. The Samurai answers with two compact blade deflections and continues advancing, forcing him toward the wall.
+[Slide closes → two hip shots → two blade contacts → retreat toward wall]
+Physical detail: Each shot produces recoil and one ejected casing. Redirected impacts strike the asphalt and an iron pipe. The Samurai recovers his blade between contacts.
+Optics: 35mm anamorphic look, f/5.6; cyan ambient light and two warm muzzle flashes.
+Camera: Low over-shoulder forward track, stopping before either body blocks the other.
+Sound: Slide snap, two gunshots, two metal rings, pipe ping, splashing steps.
+
+[00:18–00:21 | BEAT 7 — WALL IMPACT AND STEAM]
+Composition: Both fighters beside the left concrete wall, weakened steam valve visible behind the Gunman.
+Action: The Gunman strikes the wall and breaks the valve. The Samurai attacks high-left, low-right, then horizontally. The Gunman deflects the first cut with his pistol slide, ducks the second as it scores the pipe, then pivots along the wall to evade the third.
+[Wall collision → steam release → three-cut combination → lateral escape]
+Physical detail: Steam jets from one fixed break. The scored pipe retains its mark. Sparks are brief. The Gunman grimaces at the collision and regains his footing.
+Optics: 50mm anamorphic look, f/4; crimson side-light with cyan light through steam.
+Camera: Cut on wall contact to a close lateral track, following his escape along the same wall.
+Sound: Heavy thud, valve crack, sustained steam hiss, weapon contacts, boots scraping wet asphalt.
+
+[00:21–00:24 | BEAT 8 — GUARD STRIKE AND BLADE TRAP]
+Composition: Both weapon hands clearly visible against the left concrete wall.
+Action: The Gunman fires once toward the sword hand; the round strikes and chips the iron guard. The Samurai recovers into a two-handed thrust. The Gunman sidesteps, controls the sword forearm with his left hand, and redirects the thrust into a damaged concrete seam.
+[Guard impact → thrust → sidestep and forearm control → blade lodges in wall]
+Physical detail: One visible chip leaves the guard. The blade tip lodges shallowly in the cracked seam. Wet concrete fragments fall; the blade does not bend.
+Optics: 50mm anamorphic look, f/5.6; crimson facial light and a brief central muzzle flash.
+Camera: Track with the hands, ending wide enough to show both faces and the trapped blade.
+Sound: One shot, sharp iron ping, stone impact, falling grit, steam and rain.
+
+[00:24–00:27 | BEAT 9 — COUNTER AND BARREL SEVER]
+Composition: Medium-wide view showing both fighters’ hips, feet, hands, and the wall contact.
+Action: The Gunman brings his pistol toward the Samurai’s temple. The Samurai drops beneath the firing line as the shot hits the wall, pulls his blade free, and pivots through a rising counter-cut. The katana contacts the junction behind the compensator and severs the pistol’s front section in one decisive strike.
+[Execution attempt → duck and blade release → planted pivot → rising disarm]
+Physical detail: Brief 120fps-style slow motion only around metal contact. Show blade approach, contact, separation, and follow-through in that order. One severed barrel-and-compensator piece spins away; the remaining pistol stays in the Gunman’s right hand. Brief sparks, rain spray, startled widening eyes.
+Optics: 35mm anamorphic look, f/5.6; cyan-white backlight and a sharp blade glint.
+Camera: Shallow curved track, maintaining a clear view of the contact; no axis reversal.
+Sound: Gunshot, stone chips, blade extraction, one hard metallic shear, falling metal.
+
+[00:27–00:30 | BEAT 10 — CHECKMATE]
+Composition: Samurai in left profile, Gunman in right profile, both facing inward. The blade bridges the center; concrete wall remains behind them.
+Action: At real-time speed, the Samurai finishes his pivot and stops his blade tip two inches from the Gunman’s throat. The Gunman glances from the blade to his opponent and becomes still. By 00:28, both hold their final positions through the ending.
+[Pivot settles → blade stops short → glance → sustained stillness]
+Physical detail: The ruined pistol remains raised in the Gunman’s right hand. A thin smoke wisp fades. The chipped guard persists. During the final two seconds, only rain, dripping water, residual steam, and the fading smoke move.
+Optics: 85mm anamorphic look, f/4; cyan rim on Samurai, crimson light on Gunman.
+Camera: Very slow centered push, settling to a locked frame by 00:28. Hold through the final two seconds; hard cut to black at 00:30.
+Sound: Combat effects cease. Heavy rain, dripping water, fading steam hiss, and restrained breathing.
+
+[AUDIO]
+Synchronized gunfire, steel contacts, brass impacts, splashes, wet fabric, reload mechanics, steam, concrete chips, and the final metallic shear.
+Rain provides continuous acoustic continuity across cuts.
+No dialogue, narration, subtitles, captions, titles, or background music.
+
+[NEGATIVE CONSTRAINTS]
+No opening standoff or delayed first shot.
+No repeated choreography, teleports, unexplained position swaps, or camera-axis flips.
+No changing faces, clothing, weapon hands, weapon designs, or damage states.
+No duplicated weapons, extra limbs, malformed hands, bent blade, or regenerating pistol barrel.
+No floating brass, suspended debris, continuous showers of sparks, or neon flicker.
+No graphic injury, blood, plastic skin, animation shading, watermarks, borders, or split-screen.
+```
+
+</details>
+
 <a id="x-2125932574229111210"></a>
 ### An afternoon at a Japanese school baseball field
 
@@ -1875,6 +2324,106 @@ Every parked vehicle stays in its place, wheels still, until something physicall
 The beast stays 30 m tall in every frame, twice the height of the viaduct, with the lamp pole in its left shoulder.
 Nova's face, hair and armour match @[Image1] in every frame; her energy is always blue and comes from her palms; the beast's breath is always green and comes from its mouth.
 No subtitles, no on-screen text, no watermarks.
+```
+
+</details>
+
+<a id="x-2129547164804334006"></a>
+### Cinematic kendo with japanese dialogue
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129547164804334006&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2129547164804334006.jpg" width="260" alt="Cinematic kendo with japanese dialogue" title="Cinematic kendo with japanese dialogue"></a>
+
+[@apaajadesainin](https://x.com/apaajadesainin/status/2129547164804334006) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129547164804334006&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Use the exact female character from the reference image:
+- Short, messy layered magenta-red hair with bangs.
+- Beautiful Japanese-inspired facial features.
+- Black floral Japanese kimono-style robe with dark red and pink sakura patterns.
+- Black inner outfit, layered silver necklaces and choker.
+- Black platform boots.
+- Preserve her exact face, hairstyle, outfit, body proportions and accessories throughout the video.
+
+### SCENE 1 — THE BEGINNING (0–6 SECONDS)
+Early morning inside an ancient Japanese dojo surrounded by wooden walls and sliding shoji doors.
+
+The woman stands silently in the middle of the dojo, holding a traditional wooden katana (bokken).
+
+Camera slowly pushes toward her face. Her magenta hair gently moves in the cold morning breeze.
+
+She closes her eyes, takes a deep breath, then slowly draws the wooden sword into a ready stance.
+
+**Japanese Monologue:**
+「剣を握る理由は、誰かを傷つけるためじゃない。」
+
+*Romaji: Ken o nigiru riyū wa, dareka o kizutsukeru tame janai.*
+
+### SCENE 2 — THE FIRST STRIKE (6–13 SECONDS)
+She suddenly opens her eyes and performs a series of precise Japanese sword-training movements.
+
+Fast horizontal slash, vertical strike, defensive block, followed by a controlled spinning movement.
+
+Dynamic camera tracking, cinematic side angles, detailed sword motion, realistic cloth physics and natural hair movement.
+
+Wooden sword cuts through the air with powerful whooshing sounds.
+
+**Japanese Monologue:**
+「自分自身の弱さを、乗り越えるため。」
+
+*Romaji: Jibun jishin no yowasa o, norikoeru tame.*
+
+### SCENE 3 — SPEED AND PRECISION (13–22 SECONDS)
+She increases her speed.
+
+A beautiful sequence of advanced sword kata:
+- Fast forward dash.
+- Two consecutive diagonal strikes.
+- Quick sword rotation.
+- Low defensive stance.
+- Powerful upward sword swing.
+
+Camera follows her movements with cinematic tracking shots, brief slow motion during the most powerful strikes, and subtle motion blur.
+
+Her expression becomes serious and determined.
+
+**Japanese Monologue:**
+「恐怖に負けず、迷いに負けず、ただ前へ進む。」
+
+*Romaji: Kyōfu ni makezu, mayoi ni makezu, tada mae e susumu.*
+
+### SCENE 4 — THE FINAL FORM (22–30 SECONDS)
+She performs one final powerful overhead strike, stopping the wooden sword precisely in front of her.
+
+Silence.
+
+She slowly lowers the sword and returns to a calm traditional Japanese martial arts stance.
+
+Close-up of her eyes. A subtle breeze moves her magenta hair and floral kimono.
+
+She looks directly forward with quiet confidence.
+
+**Final Japanese Monologue:**
+「それが、私の剣の道。」
+
+*Romaji: Sore ga, watashi no ken no michi.*
+
+Camera slowly pulls back, revealing the entire dojo as morning sunlight enters through the shoji doors.
+
+### AUDIO & ATMOSPHERE
+- Traditional Japanese cinematic instrumental soundtrack.
+- Emotional shakuhachi flute.
+- Deep Japanese taiko drums during sword movements.
+- Authentic sword swishing and wooden impact sound effects.
+- Natural Japanese female voice, calm, mature, confident and determined.
+- Japanese dialogue must be spoken naturally with accurate pronunciation and synchronized timing.
+
+### VISUAL QUALITY
+Ultra-detailed cinematic lighting, realistic facial expressions, physically accurate sword movements, realistic fabric simulation, atmospheric dust particles, beautiful Japanese environment, dramatic shadows, professional action choreography.
+
+**IMPORTANT:** Maintain exact character identity and outfit consistency. No character transformation, no extra characters, no outfit changes, no extra limbs, no distorted hands, no subtitles, no watermark.
 ```
 
 </details>

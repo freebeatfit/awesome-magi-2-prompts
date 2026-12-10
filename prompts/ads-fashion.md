@@ -312,6 +312,48 @@ A vast desert at golden hour. A colossal tornado of sand rises from the dunes. A
 
 </details>
 
+<a id="x-2129471769249743234"></a>
+### The Felt Silk Road
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129471769249743234&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2129471769249743234.jpg" width="260" alt="The Felt Silk Road" title="The Felt Silk Road"></a>
+
+[@doctorwasif](https://x.com/doctorwasif/status/2129471769249743234) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2129471769249743234&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create “Felt Silk Road”: a 30-second, 24fps, 1080p Three.js stop-motion animation in a handcrafted needle-felt and wool miniature aesthetic.
+
+Caravan: Five Bactrian camels carrying silk, carpets, porcelain and spices, led by a robed merchant with a small dog. Add swinging bells, tassels and footprints.
+
+Journey: Travel east to west through these 11 stops in this exact order, showing every landmark:
+
+1. Xi'an — Big Wild Goose Pagoda, Bell Tower, Terracotta Warriors.
+2. Lanzhou — Yellow River waterwheels, Iron Bridge.
+3. Dunhuang — Mogao Caves, Crescent Lake, Mingsha Dunes.
+4. Turpan — Flaming Mountains, grape trellises, Jiaohe ruins.
+5. Kashgar — Id Kah Mosque, bazaar, livestock market.
+6. Samarkand — Registan, Gur-e-Amir, blue domes.
+7. Bukhara — Kalyan Minaret, Ark, Lyabi-Hauz.
+8. Merv — ancient walls, Kyz Kala.
+9. Tehran — Golestan Palace, Grand Bazaar, Azadi Tower.
+10. Tabriz — Grand Bazaar, Blue Mosque, carpet weavers.
+11. Istanbul — Hagia Sophia, Galata Tower, Grand Bazaar, Bosphorus.
+
+Animation: Fast, seamless camera tracking; ~2.5 seconds per stop. Landscapes magically felt into existence with wool, stitching and 3D growth. Add numbered city banners, landmark labels, wooden signs, Silk Road markets, oases and a brief desert-night transition.
+
+Look: Fuzzy fibers, yarn stitching, earthy ochre, indigo and turquoise, high-angle tilt-shift miniature photography, stop-motion characters at 12 poses/sec.
+
+Audio: Attached music, trimmed to 30 seconds with a 2-second fade. Add camel footsteps, bells, horns, woolly transition sounds, wind, bazaar ambience, oud and Istanbul seagulls. Target -16 LUFS.
+
+Deliver: 1080p MP4 and a shareable webpage with a compressed 720p video and clickable timestamped 11-stop itinerary.
+
+WORKFLOW: Generate a close-up caravan preview still FIRST. Wait for my approval before rendering the full film.
+```
+
+</details>
+
 <a id="x-2125299456316715315"></a>
 ### Side-by-side comparison of Wan 3.0 and MAGI-2
 
@@ -387,6 +429,47 @@ Exact character identity, consistent relative scale, natural acting, realistic w
 Authentic beach ambience, synchronized dialogue, escalating ocean roar and original energetic surf rock from second 18.
 
 Premium cinematic advertising, ARRI Alexa 35 look, vibrant summer colors, realistic materials, natural motion blur. No cartoon aesthetics, subtitles or watermarks.
+```
+
+</details>
+
+<a id="x-2130043232058777903"></a>
+### A Bedroom Hug Across Models
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2130043232058777903&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2130043232058777903.jpg" width="260" alt="A Bedroom Hug Across Models" title="A Bedroom Hug Across Models"></a>
+
+[@YourAlphaMom](https://x.com/YourAlphaMom/status/2130043232058777903) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2130043232058777903&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A 15-second live-action domestic comedy, filmed with a “DV 16mm tape camcorder handheld feel.” Vertical 9:16. An intimate, believable home-video look, with natural human performances and precise visual comic timing. One continuous overhead shot.
+
+CAMERA AND IMAGE  
+An unseen camera operator holds the camcorder directly above the bed, lens pointed straight down at the mattress throughout the shot. Two cream pillows run across the TOP of the picture. Their heads are near the top and their feet point toward the bottom. Frame the couple from their heads to their upper thighs. Their faces, forearms and the small space between their hands are all clearly visible. A sage-green quilt rests across their upper thighs.
+
+Natural hand tremor, a slightly crooked frame, a little drift followed by a small correction. During the pause before Mila reaches back, the operator makes one small, slightly clumsy optical zoom toward her offended face. The autofocus catches up a fraction late. The framing settles in time to show her hand finding his wrist and placing his palm on her robe, all in the same overhead shot. Soft, slightly blurry tape quality, faint tape noise, subtly bloomed highlights, muted contrast and realistic skin tones. Light from a warm bedside lamp falls across Mila’s cheek. Fine skin texture, believable hair and physically accurate fabric movement.
+
+MILA  
+MILA, a beautiful adult American brunette in her twenties. Long dark-brown hair worn loose, expressive eyes, feminine facial features, full glossy lips, light soft-glam makeup and small sparkling stud earrings. A slim, toned hourglass figure with a very very large, full bust, very full rounded buttocks, a narrow waist, a flat stomach, lean arms and slender legs.
+
+She wears a short blush-pink satin wrap robe ending at mid-thigh, with a flattering low neckline and a securely tied waist belt. The opaque satin drapes over her full bust and rounded hips, clearly defining her waist and silhouette. The robe stays securely wrapped throughout. Mila lies on the RIGHT. Her loose hair fans out on the pillow behind her head, leaving her cheek and eyes visible.
+
+HER HUSBAND  
+Her adult husband, around thirty, with short sandy-brown hair and light stubble. A charcoal T-shirt and loose checked pajama trousers. He lies on the LEFT, already angled slightly toward Mila. His free forearm rests loosely on the sheet between them, within easy reach of her hand.
+
+0–3 seconds. Mila is already annoyed when the shot begins. Her arms are folded, her chin is raised a fraction, and her lips are pressed into a small pout. Her eyes are fixed on the RIGHT edge of the mattress. She lets out a short breath through her nose and turns her shoulders the rest of the way toward that edge, leaving her back to him. Her cheek sinks into the pillow. From above we can still see her profile and the set of her mouth.
+
+3–5 seconds. He glances at her, unsure what she wants. His hand stays on the sheet. Mila waits. Give the silence a full beat. When the hug still hasn’t come, her lips press together a little tighter. Her gaze stays on the empty side of the bed.
+
+5–8 seconds. Without turning her head, Mila reaches her upper hand backward along the sheet. Her fingers find his wrist by feel. In one deliberate, familiar movement, she draws his arm around her waist and places his palm flat on the pink satin at the front of her belly. She gives the back of his hand one brisk little pat. Then her pink-sleeved hand travels back to the pillow beside her chin. His bare hand stays exactly where she placed it. Hold for a beat on her face: the same indignant pout after arranging the hug herself.
+
+8–11 seconds. Now he understands. Keeping his palm on that same spot, he shifts closer until his chest touches her back and his cheek rests just behind her head. Hold the overhead picture for two full seconds. His bare forearm is clearly visible around her pink robe. Her own hands are up by her chin. The quilt is still down. He closes his eyes. Mila is still sulking.
+
+11–15 seconds. Mila catches the edge of the quilt with one hand and draws it up over both of them to their shoulders. The fabric passes over his arm while he continues holding her. She settles back against him and closes her eyes. Her lips stay slightly pursed, the corners of her mouth still turned down. Hold that expression through the final frame.
+
+Quiet bedroom ambience, one small huff, a soft rustle of satin and bedding. No dialogue, music, captions or end card.
 ```
 
 </details>
@@ -680,6 +763,22 @@ As the camera pans right, reveal a wild west sheriff on horseback in the same re
 The camera then pans back to the man on the train and pushes forward toward him, keeping the same high-speed background streaking and heavy wind the entire time.
 
 Do not slow the train down. Do not make the train drift gently. Do not make the landscape move at walking speed. Do not make the shot feel like a slow scenic ride. Keep the train violently fast throughout. No music.
+```
+
+</details>
+
+<a id="x-2128876453924159797"></a>
+### Christmas at rockefeller center
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128876453924159797&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2128876453924159797.jpg" width="260" alt="Christmas at rockefeller center" title="Christmas at rockefeller center"></a>
+
+[@nicravesh](https://x.com/nicravesh/status/2128876453924159797) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128876453924159797&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Christmas evening, 2006, Rockefeller Center, New York City, the sky a deep bruised indigo just past the last blush of sunset. The camera begins low, almost touching the ice, as a figure skater's blade carves a long silver arc and throws up a fine, glittering fan of ice crystals that hang in the air like spilled sugar. The frozen rink is a dark mirror: every warm bulb on the towering Norway spruce, every gold-lit window of 30 Rock, every red coat drifting past is doubled in the ice, trembling softly with each passing blade. Breath clouds rise from skaters in puffy parkas and knitted scarves, a yellow cab glows faintly beyond the plaza, a chestnut cart sends up a thread of smoke, and a little girl in red mittens wobbles, grabs her father's hand and laughs, "Dad, don't let go!" Falling snow turns to warm sparks wherever it crosses the lights. In one slow tilting crane move the camera rises over the crowd and reveals the whole glowing tree and the Manhattan skyline behind it, amber and gold on the highlights, cold blue in the shadows. Soft halation around every bulb, light film grain, shallow depth of field, tender, nostalgic, early-2000s holiday-postcard feel.
 ```
 
 </details>
@@ -1019,6 +1118,118 @@ The final result should look like a genuine viral product-review video filmed by
 
 ```text
 15 seconds. Live-action car commercial, shot on 35mm film, desaturated, natural grain, not over-graded. Fast edit, hard cuts every 1–2 seconds. A sand-coloured pickup truck in the desert at sunset. Quick cuts: a boot slamming the accelerator; the rear wheels spinning and throwing sand; the truck jumping a dune crest, all four wheels in the air; a hard landing, suspension compressing; a drift through a wide bend, a wall of dust hitting the lens; the truck sliding to a stop on top of a dune, dust rolling past it into the sunset. Low, close, handheld shots, real speed, motion blur. Exactly one car. Sound: engine roaring, sand spraying, a heavy landing thud, wind. No music. No logos, no badges, no readable plates.
+```
+
+</details>
+
+<a id="x-2128074198404997574"></a>
+### One Unbroken Night Scene
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128074198404997574&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2128074198404997574.jpg" width="260" alt="One Unbroken Night Scene" title="One Unbroken Night Scene"></a>
+
+[@anditiarizki](https://x.com/anditiarizki/status/2128074198404997574) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128074198404997574&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+16:9 HORIZONTAL. 30 SECONDS. ONE SINGLE CONTINUOUS TAKE - ZERO CUTS. No dialogue. NO MUSIC - real recorded sound only.
+
+READ THIS FIRST - ONE UNBROKEN SHOT FROM THE FIRST FRAME TO THE LAST: one camera, one continuous move, no cuts, no dissolves, no jumps in time.
+
+=== 8 HARD REQUIREMENTS ===
+1. ONE TAKE, ZERO CUTS: the camera never jumps to a new position.
+2. EVERY VEHICLE TRAVELS THE SAME WAY: the coupe and all five motorcycles drive in THE SAME DIRECTION, in the same carriageway, on the same side of the double yellow centre line. The motorcycles START BEHIND THE CAR, CHASING IT. They never ride towards the car, never come from the opposite direction, never cross the yellow line.
+3. THE BLOCK HAPPENS BY OVERTAKING: the motorcycles catch up from behind, pass the car on both sides, and only once they are AHEAD of its front bumper do they swerve in and stop across the road in front of it.
+4. EXACTLY FIVE BIKERS - THE FIVE MEN OF @Image2 AND NO ONE ELSE, each keeping his own face, build and outfit for the whole film, each on his own motorcycle.
+5. SHE WINS, AND EVERY MAN WHO GOES DOWN STAYS DOWN: one down at 13.3s, two at 16.1s, three at 18.4s, four at 20.5s, five at 23.0s. From 23s to the end all five lie on the asphalt.
+6. THE FIGHT IS VERY FAST - DOUBLE TIME ON A 130 BPM GRID: from 11.0s to 23.0s there is ONE ACTION EVERY 0.23 SECONDS, on every beat and every half-beat - 52 actions in 12 seconds. Strikes are short and snapping, about 0.2 seconds from start to impact, no wind-up, hands back in guard instantly. Real full speed, like an elite stunt fight - never slowed, never a pause.
+7. THE DRIVER'S DOOR IS ON THE RIGHT OF THE FRAME: the coupe is left-hand drive, so while it faces the camera its steering wheel and driver's door are on the RIGHT of the frame. She gets out through that door and back in through THAT SAME DOOR, ending behind the steering wheel. The door on the LEFT of the frame is the passenger door: never opened.
+8. AVAILABLE LIGHT ONLY: bridge streetlamps, the vehicles' own headlights and tail-lights, the city glow and the last blue of the sky. She is NEVER lit by anything else.
+
+INPUTS.
+@Image1 - THE WOMAN, THE ONLY SOURCE OF HER FACE, HAIR, BUILD AND OUTFIT: her exact face, her long hair with blunt bangs, her build, and her outfit - a chunky knit cardigan in a big lilac and sage-green checkerboard with lilac collar, cuffs and hem, buttoned; a white turtleneck; a mid-calf faded blue denim skirt; white socks; purple canvas high-top sneakers; and A SMALL PINK BANDAGE WITH TINY HEARTS ACROSS THE BRIDGE OF HER NOSE, on her nose for the whole film. TAKE NOTHING ELSE FROM @Image1 - not the three-panel layout, not the grey backdrop, not the pose, not its daylight.
+@Image2 - THE FIVE BIKERS, THE ONLY SOURCE OF THEIR FACES, BODIES AND CLOTHES: column 1 is MAN 1 (the giant: bald, black beard, sleeveless black leather vest); column 2 is MAN 2 (short powerlifter: hair knot, oxblood-red bomber); column 3 is MAN 3 (tall boxer: twists, olive-green hoodie, fingerless gloves); column 4 is MAN 4 (wide brawler: long ginger beard, brown leather jacket); column 5 is MAN 5 (slicked-back hair, moustache, open plaid flannel, navy bandana). Heights and builds exactly as in @Image2. TAKE NOTHING ELSE FROM @Image2 - not the grid, not the backdrop, not the poses, not its daylight.
+@Image3 - THE PLACE AND THE CAR, THE ONLY SOURCE OF THE LOCATION, THE CAR AND THE LIGHT: this exact long city bridge - double yellow centre line, white dashed lanes, steel railings, two lines of warm streetlamps, the river, the city skyline, the deep blue dusk sky - and this exact soft-lilac coupe with gloss black wheels and cream interior, LEFT-HAND DRIVE. THE REFERENCE DEFINES THE WORLD, NOT THE MOMENT AND NOT THE FRAMING: here the coupe arrives at speed and stops mid-bridge, and the camera positions are our own.
+
+THE MOTORCYCLES: five naked street motorcycles, one per man, each a different colour - MAN 1 matte black, MAN 2 dark red, MAN 3 olive green, MAN 4 gunmetal grey, MAN 5 white. White headlights at the front, red tail-lights at the back. The men ride bare-headed.
+
+THE CAMERA - ONE REAL CAMERA, ONE CONTINUOUS PATH: it begins as an aerial camera flown by a skilled pilot, with a gentle real float and small wind bumps; it comes down to the road and from then on moves like an operator on foot at chest height, with a small constant handheld shake. THE LENS NEVER ZOOMS: closer means the camera physically travels closer. No perfectly smooth computer move.
+
+=== 0.0 to 3.5s - HIGH ABOVE AND BEHIND: THE CHASE ===
+The camera is about forty metres up and thirty metres BEHIND the car, looking down and forward along the bridge: the road runs from the bottom of the frame to its vanishing point near the top. ALL SIX VEHICLES MOVE AWAY FROM THE CAMERA, UP THE FRAME, to the right of the double yellow line, and the camera flies after them at their speed. THE LILAC COUPE is in front, mid-frame: we see its roof, its back and its two red tail-lights. THE FIVE MOTORCYCLES ARE BEHIND THE CAR, lower in the frame and closer to us, in a loose arrowhead: we see the riders' backs and five red tail-lights facing the camera, their headlights shining forward onto the back of the car. They are gaining on it.
+
+=== 3.5 to 6.0s - THE CAMERA OVERTAKES THE CAR AND COMES DOWN IN FRONT OF IT ===
+The camera speeds up, flies forward over the motorcycles and over the car's roof, keeps descending, and swings round in front of the car to face back at it, until it skims about half a metre above the asphalt, flying backward ahead of the car at its speed: a LOW ANGLE up at the lilac bonnet and the two headlights racing towards the lens, lamp lines flying past overhead. THE MOTORCYCLES ARE STILL BEHIND THE CAR: we see only their headlights flickering out from behind its two rear corners and the riders' heads above its roof line.
+
+=== 6.0 to 7.5s - THE OVERTAKE, ON BOTH SIDES ===
+The five motorcycles accelerate up both sides of the car, in the same direction as the car, towards the camera: two on the right of the frame, three on the left. They come level with its rear wheels, then its doors, then its front wheels, and then PASS ITS FRONT BUMPER - now AHEAD of the car, between the car and the lens, still heading the same way, engines screaming, headlights blazing into the lens.
+
+=== 7.5 to 9.0s - CUT IN, BLOCK, HARD STOP ===
+Ahead of the car, the five riders swerve INWARD together across its path, turn their bikes sideways across the lanes and brake hard, rear tyres sliding, stopping side by side in ONE LINE ACROSS THE ROAD in front of the bonnet - a wall of bikes between the car and the camera. The camera stops with them, low, just beyond their line. THE CAR BRAKES SUDDENLY: nose dives, tyres shriek with thin wisps of tyre smoke, it stops about four metres short of the bikes, facing the camera, headlights into the lens. Through the windscreen the steering wheel is on the RIGHT of the frame, with her behind it.
+
+=== 9.0 to 11.0s - SHE GETS OUT OF THE DRIVER'S DOOR ===
+The five men swing off their bikes, kickstands down, engines idling. THE DRIVER'S DOOR - on the RIGHT of the frame, beside the steering wheel - opens; SHE STEPS OUT from behind the wheel, pushes the door shut without looking and walks straight at them, fast. The passenger door stays shut. The camera rises to her chest height and moves in close to her.
+
+=== 11.0 to 23.0s - THE FIGHT, DOUBLE TIME ON A 130 BPM GRID ===
+ONE ACTION EVERY 0.23 SECONDS. Each line is one beat: the first action lands ON the beat, the second on the half-beat after it. Fists and feet blur with real motion blur, heads snap, bodies jolt, hair whips, clothes flick with every hit. THE CAMERA FIGHTS WITH HER: two to three metres from her, circling her quickly and continuously, whipping a short fast pan to each new attacker, jolting with every heavy impact. Men not on a beat keep pressing in - nobody stands frozen.
+
+MAN 1 - ONE DOWN:
+11.00 / 11.23 - MAN 1, the giant, throws a huge right hook / she ducks under it.
+11.46 / 11.69 - her right fist into his ribs / and again.
+11.92 / 12.15 - her left hook to his jaw / her right uppercut under his chin.
+12.38 / 12.62 - he swings back wildly with his left / she blocks it on her forearm.
+12.85 / 13.08 - her knee drives into his stomach / he folds in half.
+13.31 / 13.54 - he hits the asphalt face-down, ONE DOWN / she is already turning.
+
+MAN 2 AND MAN 3 - TWO DOWN:
+13.77 / 14.00 - MAN 3 grabs her cardigan collar from behind / her elbow slams back into his chest.
+14.23 / 14.46 - her second elbow hits his face / he lets go and stumbles away.
+14.69 / 14.92 - MAN 2 throws a fast jab / she slips it.
+15.15 / 15.38 - MAN 2 throws a right cross / she parries and cracks a left hook into his jaw.
+15.62 / 15.85 - her front kick slams into his chest / he flies back into his dark-red motorcycle.
+16.08 / 16.31 - he and the bike crash over with a scrape of metal, TWO DOWN / MAN 3 rushes back in.
+
+MAN 3 - THREE DOWN:
+16.54 / 16.77 - his punch lands hard on her shoulder / she staggers one step back.
+17.00 / 17.23 - she blocks his next punch on her forearm / her left jab snaps his head back.
+17.46 / 17.69 - her right cross into his jaw / her left hook to his temple.
+17.92 / 18.15 - her low kick chops the back of his knee / his leg buckles.
+18.38 / 18.62 - he drops sideways onto the asphalt, THREE DOWN / MAN 4's arms clamp around her from behind.
+
+MAN 4 - FOUR DOWN:
+18.85 / 19.08 - MAN 4 lifts her feet off the road in a bear hug / her heel kicks back into his shin.
+19.31 / 19.54 - her head snaps back into his face / and again.
+19.77 / 20.00 - his grip loosens and her sneakers land / she grips his arm and drops her hips.
+20.23 / 20.46 - she throws him over her hip / he lands flat on his back with a heavy thud, FOUR DOWN.
+20.69 / 20.92 - she straightens up / MAN 5 is already charging.
+
+MAN 5 - FIVE DOWN:
+21.15 / 21.38 - MAN 5 throws a wide swinging punch / she ducks under it.
+21.62 / 21.85 - her left fist into his body / her right fist into his body.
+22.08 / 22.31 - he grabs at her and she knocks his hands down / she whips round into a spin.
+22.54 / 22.77 - her spinning back kick buries into his stomach / he doubles over.
+23.00 - he collapses and rolls onto his side. FIVE DOWN.
+
+=== 23.0 to 24.5s - IT'S OVER ===
+All five men lie on the asphalt around her between the motorcycles - groaning, one hand lifting weakly and falling back; nobody stands. She stands in the middle breathing hard, hair settling, cardigan pulled a little out of place. The camera swings round and stops RIGHT IN FRONT OF HER at chest height, the lilac coupe behind her facing the camera, headlights on.
+
+=== 24.5 to 26.5s - HER FACE ===
+The camera glides straight in until her face fills the frame from forehead to chin; the heart bandage sits on her nose. Her face is flat, no expression; one breath. Then one corner of her mouth lifts into a THIN, QUIET SMILE OF VICTORY, eyes steady.
+
+=== 26.5 to 30.0s - THE EXIT, BACK THROUGH THE DRIVER'S DOOR ===
+26.5-28.0s - The camera glides back out to a full shot of her. She sweeps her hair back over her shoulder with one hand in a single flick.
+28.0-30.0s - She turns her back to the camera and walks to THE RIGHT SIDE OF THE CAR as we see it - the driver's side - to THE SAME DOOR she got out of, opens it, slides in behind the steering wheel and pulls it shut at about 29.5s. The passenger door on the left stays shut. Last frame: the coupe facing the camera, headlights on; through the windscreen she sits BEHIND THE STEERING WHEEL on the right of the frame, one hand on the wheel; the passenger seat is empty; the five men still lie on the road in front of the lens.
+
+NATURAL PERFORMANCE - NO ACTING: she fights with calm, ruthless focus - no shouting, no posing between hits, no hero stance. The men are angry and aggressive, with real grunts and effort. Bodies react with real weight; men who are down groan and move a little but never rise again. Her final smile is only the corner of her mouth.
+
+LIGHT - AVAILABLE LIGHT ONLY, NO LIGHTING CREW: no lamps added, no softboxes, no reflectors, no fill, no flash. Only the warm white of the bridge streetlamps from above, the vehicles' headlights and tail-lights, the far city glow and the deep blue dusk sky. She moves in and out of the lamp pools exactly like the men and the asphalt beside her; her face is NOT brighter than her surroundings. In the close-up her face is lit only by the nearest streetlamp above and the car headlights behind her spilling around her hair. Matte skin with real texture, no sheen.
+
+THE LOOK: maximum realism - real footage from a real camera on a real night. Soft natural picture, deep but open shadows, natural colour, real motion blur on fast movement, fine grain.
+
+AUDIO - NO MUSIC AT ALL: wind past the aerial camera, the coupe's engine roaring, five motorcycle engines rising as they chase and overtake, tyres screeching and sliding, brakes shrieking, engines idling, kickstands clicking, the driver's door, her sneakers on the asphalt. FROM 11.0s TO 23.0s THE FIGHT SOUNDS LAND ON THE DOUBLE-TIME 130 BPM GRID: a hard thud, crack, slap, grunt or slam every 0.23 seconds - punches, kicks, blocks, a motorcycle crashing over with scraping metal, heavy bodies hitting the road. Then groans, her breathing, idling and the final thud of the driver's door. No music, no score, no drone, no sound cue.
+
+NEGATIVE: no cuts, no dissolves, no fades, no second angle; no zoom, no smooth computer camera, no tripod frame; NO MOTORCYCLE RIDING TOWARDS THE CAR, no oncoming motorcycles, no head-on approach, no motorcycles in the opposite lanes, no vehicle crossing the double yellow line, no motorcycles in front of the car before 6.0s, no block without overtaking first; no slow motion, no speed ramp, no freeze frame, no slow fighting, no slow wind-ups, no floaty movement, no pauses between hits, no circling and staring instead of fighting; no sixth man, no bystanders, no traffic, no police; no man getting up after he is down, no fewer than five men down at the end; no weapons, no blood, no gore; no punches that miss by a mile, no dance-like fight, no men frozen waiting their turn; no helmets; no passenger door opening, no getting in on the left of the frame, no sitting in the passenger seat, no right-hand-drive car, no steering wheel on the left of the frame; no change to her outfit, no missing nose bandage, no face changes, no face swap between the five men, no two men alike; NO LIGHTING ON HER - no key light, no rim light, no beauty light, no glowing skin, no face brighter than its surroundings; no rain, no fog, no neon, no pink or purple cast, no lens flare stars; no badges, no logos, no readable text, no subtitles; no extra limbs or fingers, no morphing bodies, no plastic skin; no cartoon, no CGI look.
 ```
 
 </details>
