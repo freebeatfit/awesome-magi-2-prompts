@@ -6,7 +6,7 @@
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125373412910747712&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125373412910747712.jpg" width="240" alt="An FPV flight through the age of dinosaurs" title="An FPV flight through the age of dinosaurs"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125849409078645150&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125849409078645150.jpg" width="240" alt="The last train home" title="The last train home"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125791629982437711&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125791629982437711.jpg" width="240" alt="A blind swordsman in a dark folktale" title="A blind swordsman in a dark folktale"></a></p>
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125526833785614640&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125526833785614640.jpg" width="240" alt="A lucky moment with a Fanta drink" title="A lucky moment with a Fanta drink"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126310681766994319&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126310681766994319.jpg" width="240" alt="Time Freezes in a Japanese Alley" title="Time Freezes in a Japanese Alley"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125844812167569730&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125844812167569730.jpg" width="240" alt="A winter day from a camera roll" title="A winter day from a camera roll"></a></p>
 
-**179 prompts from 86 creators, updated daily**
+**180 prompts from 87 creators, updated daily**
 
 **[▶ Make one now →](https://freebeat.ai/magi-2-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
 
@@ -26,7 +26,7 @@ MAGI-2 by Sand AI makes **1080p videos up to 30 seconds with native sound**. It 
 
 - [Music Videos & Performance](#music-videos) (7)
 - [Action & Adventure](#action) (15)
-- [Short Films](#short-films) (34)
+- [Short Films](#short-films) (35)
 - [Animation & Fantasy](#animation) (54)
 - [Ads & Fashion](#ads-fashion) (26)
 - [Dialogue & Comedy](#dialogue-comedy) (26)
@@ -854,6 +854,24 @@ Night in Manhattan, heavy rain. A delivery cyclist in a yellow rain jacket speed
 ```
 
 [Read the full prompt](prompts/short-films.md#x-2130215285621719140)
+
+</details>
+
+<a id="x-2127212304790085937"></a>
+### Temporal continuity across video models
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127212304790085937&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127212304790085937.jpg" width="260" alt="Temporal continuity across video models" title="Temporal continuity across video models"></a>
+
+[@shitunote](https://x.com/shitunote/status/2127212304790085937) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127212304790085937&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+25 秒，16:9，1080p，25fps，一镜到底跟拍。一台黑色赛博朋克摩托，轮圈带蓝色霓虹光，在雨夜反光的赛博城区漂移过弯，骑手大幅度压车，水花飞溅，湿路面反射霓虹招牌。电影感运动拖影，体积雾，雨丝，低角度动态跟拍。原生同步音频：引擎轰鸣、轮胎摩擦声、雨水击打金属。约束：摩托结构不变，骑手人体稳定，霓虹反光贴合曲面，物体不凭空闪现消失。…
+```
+
+[Read the full prompt](prompts/short-films.md#x-2127212304790085937)
 
 </details>
 

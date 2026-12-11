@@ -1534,6 +1534,22 @@ His viewpoint from inside. His reaching hand is in the foreground. Beyond it, sh
 
 </details>
 
+<a id="x-2127212304790085937"></a>
+### Temporal continuity across video models
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127212304790085937&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2127212304790085937.jpg" width="260" alt="Temporal continuity across video models" title="Temporal continuity across video models"></a>
+
+[@shitunote](https://x.com/shitunote/status/2127212304790085937) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127212304790085937&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+25 秒，16:9，1080p，25fps，一镜到底跟拍。一台黑色赛博朋克摩托，轮圈带蓝色霓虹光，在雨夜反光的赛博城区漂移过弯，骑手大幅度压车，水花飞溅，湿路面反射霓虹招牌。电影感运动拖影，体积雾，雨丝，低角度动态跟拍。原生同步音频：引擎轰鸣、轮胎摩擦声、雨水击打金属。约束：摩托结构不变，骑手人体稳定，霓虹反光贴合曲面，物体不凭空闪现消失。
+```
+
+</details>
+
 <a id="x-2125478261924995210"></a>
 ### A Lab Bench Reveals the Kimi Logo
 

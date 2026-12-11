@@ -2862,5 +2862,21 @@
     "video_url": "https://video.twimg.com/amplify_video/2130242266396831744/vid/avc1/1920x1080/UIMk8wMIcKyvnFZE.mp4?tag=29",
     "date_added": "2026-12-10",
     "likes": 1098
+  },
+  {
+    "id": "x-2127212304790085937",
+    "title": "Temporal continuity across video models",
+    "category": "short-films",
+    "mode": "t2v",
+    "duration": 25.147,
+    "aspect_ratio": null,
+    "language": "zh-CN",
+    "prompt": "25 秒，16:9，1080p，25fps，一镜到底跟拍。一台黑色赛博朋克摩托，轮圈带蓝色霓虹光，在雨夜反光的赛博城区漂移过弯，骑手大幅度压车，水花飞溅，湿路面反射霓虹招牌。电影感运动拖影，体积雾，雨丝，低角度动态跟拍。原生同步音频：引擎轰鸣、轮胎摩擦声、雨水击打金属。约束：摩托结构不变，骑手人体稳定，霓虹反光贴合曲面，物体不凭空闪现消失。",
+    "creator": "shitunote",
+    "post_url": "https://x.com/shitunote/status/2127212304790085937",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2127212220551733249/img/geBktcxjHFgexdBB.jpg",
+    "video_url": "https://video.twimg.com/amplify_video/2127212220551733249/vid/avc1/1920x2160/ciVcKYEj-Yc04Rqh.mp4?tag=29",
+    "date_added": "2026-12-11",
+    "likes": 31
   }
 ]
