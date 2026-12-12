@@ -6,7 +6,7 @@
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125373412910747712&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125373412910747712.jpg" width="240" alt="An FPV flight through the age of dinosaurs" title="An FPV flight through the age of dinosaurs"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125849409078645150&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125849409078645150.jpg" width="240" alt="The last train home" title="The last train home"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125791629982437711&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125791629982437711.jpg" width="240" alt="A blind swordsman in a dark folktale" title="A blind swordsman in a dark folktale"></a></p>
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125526833785614640&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125526833785614640.jpg" width="240" alt="A lucky moment with a Fanta drink" title="A lucky moment with a Fanta drink"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126310681766994319&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126310681766994319.jpg" width="240" alt="Time Freezes in a Japanese Alley" title="Time Freezes in a Japanese Alley"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125844812167569730&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125844812167569730.jpg" width="240" alt="A winter day from a camera roll" title="A winter day from a camera roll"></a></p>
 
-**크리에이터 87명의 프롬프트 180개, 매일 업데이트**
+**크리에이터 88명의 프롬프트 183개, 매일 업데이트**
 
 **[▶ 지금 영상 만들기 →](https://freebeat.ai/magi-2-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
 
@@ -26,11 +26,11 @@ Sand AI의 MAGI-2는 **최대 30초의 1080p 영상과 오디오를 함께** 생
 
 - [뮤직비디오와 공연](#music-videos) (7)
 - [액션과 모험](#action) (15)
-- [단편 영화](#short-films) (35)
+- [단편 영화](#short-films) (36)
 - [애니메이션과 판타지](#animation) (54)
-- [광고와 패션](#ads-fashion) (26)
+- [광고와 패션](#ads-fashion) (27)
 - [대화와 코미디](#dialogue-comedy) (26)
-- [일상](#everyday-life) (3)
+- [일상](#everyday-life) (4)
 - [카메라 움직임과 효과](#camera-effects) (14)
 - [스킬 설치](#install-as-a-skill)
 - [프롬프트 추가](#add-a-prompt)
@@ -798,6 +798,24 @@ A glassblower's workshop at night, warm furnace glow. A blob of molten orange gl
 ```
 
 [전체 프롬프트 보기](prompts/short-films.md#x-2126751519718731791)
+
+</details>
+
+<a id="x-2126390543139692989"></a>
+### A chrome and neon Mars diner test
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126390543139692989&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126390543139692989.jpg" width="260" alt="A chrome and neon Mars diner test" title="A chrome and neon Mars diner test"></a>
+
+[@nicravesh](https://x.com/nicravesh/status/2126390543139692989) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126390543139692989&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A bustling 1950s retro-futuristic diner on Mars at golden dusk, vibrant pastel colors, chrome and neon signage, a round-shaped robot waitress on roller skates glides between booths carrying a tray of glowing milkshakes, a red dust storm swirls outsid…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2126390543139692989)
 
 </details>
 
@@ -2567,6 +2585,26 @@ The camera starts high in a side gallery, looking down th…
 
 </details>
 
+<a id="x-2130283000298697092"></a>
+### Three models follow one prompt
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2130283000298697092&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2130283000298697092.jpg" width="260" alt="Three models follow one prompt" title="Three models follow one prompt"></a>
+
+[@liyue_ai](https://x.com/liyue_ai/status/2130283000298697092) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2130283000298697092&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+【全局拍摄设定】
+16:9横版，30秒，IMAX级超写实赛博朋克科幻动作电影，Photorealistic Cyberpunk Cinematography，High-Speed Tracking Shot，Seamless Camera Movement，Bullet Time，Physically Based Rendering，Volumetric Lighting。
+…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2130283000298697092)
+
+</details>
+
 <a id="x-2128372104793919518"></a>
 ### UGC ad of a man unboxing multivitamins
 
@@ -3211,6 +3249,24 @@ Create a 30-second, 1080p, 16:9 ultra-realistic early-2000s DV home video captur
 ```
 
 [전체 프롬프트 보기](prompts/everyday-life.md#x-2125803088523231600)
+
+</details>
+
+<a id="x-2130004360344293686"></a>
+### A giant monster model comparison
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2130004360344293686&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2130004360344293686.jpg" width="260" alt="A giant monster model comparison" title="A giant monster model comparison"></a>
+
+[@caravfxaigc](https://x.com/caravfxaigc/status/2130004360344293686) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2130004360344293686&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+院线怪兽大片 35mm 变形宽银幕电影实拍质感，顶级院线级高动态范围光影、细腻胶片颗粒、厚重体积烟尘，满屏高饱和橙红烈火与冷蓝神秘宇宙能源的极致冷暖对撞，全程极度真实的贴身手持第一人称视角（POV），严禁切第三人称拍主角脸，严禁任何背景音乐或交响乐，绝无廉价塑料 CG 感。全片 45 秒采用极度凌厉的好莱坞惊悚灾难片剪辑节奏：前段高频短促快切堆叠失守混乱，中段爆发硬切甩飞大爆炸，后段骤然放慢仰拍巨物吸能变异，结尾高频快切至核爆级纯白闪白收尾。开场 0 到 13 秒急促快切（1.5 秒一镜）：深夜…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2130004360344293686)
 
 </details>
 

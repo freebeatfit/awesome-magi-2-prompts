@@ -1426,6 +1426,22 @@ A glassblower's workshop at night, warm furnace glow. A blob of molten orange gl
 
 </details>
 
+<a id="x-2126390543139692989"></a>
+### A chrome and neon Mars diner test
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126390543139692989&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2126390543139692989.jpg" width="260" alt="A chrome and neon Mars diner test" title="A chrome and neon Mars diner test"></a>
+
+[@nicravesh](https://x.com/nicravesh/status/2126390543139692989) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126390543139692989&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A bustling 1950s retro-futuristic diner on Mars at golden dusk, vibrant pastel colors, chrome and neon signage, a round-shaped robot waitress on roller skates glides between booths carrying a tray of glowing milkshakes, a red dust storm swirls outside the panoramic window, two Earth tourists in vintage space suits laugh at the counter, the camera slowly pushes in from the entrance toward the counter, a milkshake glass slides off the tray and the robot catches it in the last second, warm atmospheric lighting, cinematic, rich detail
+```
+
+</details>
+
 <a id="x-2128136251278508179"></a>
 ### Rain neon and a shattered cup
 
