@@ -6,7 +6,7 @@
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125373412910747712&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125373412910747712.jpg" width="240" alt="An FPV flight through the age of dinosaurs" title="An FPV flight through the age of dinosaurs"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125849409078645150&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125849409078645150.jpg" width="240" alt="The last train home" title="The last train home"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125791629982437711&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125791629982437711.jpg" width="240" alt="A blind swordsman in a dark folktale" title="A blind swordsman in a dark folktale"></a></p>
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125526833785614640&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125526833785614640.jpg" width="240" alt="A lucky moment with a Fanta drink" title="A lucky moment with a Fanta drink"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126310681766994319&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126310681766994319.jpg" width="240" alt="Time Freezes in a Japanese Alley" title="Time Freezes in a Japanese Alley"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125844812167569730&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125844812167569730.jpg" width="240" alt="A winter day from a camera roll" title="A winter day from a camera roll"></a></p>
 
-**88 人のクリエイターによる 183 件のプロンプトを毎日更新**
+**88 人のクリエイターによる 184 件のプロンプトを毎日更新**
 
 **[▶ 今すぐ動画を作る →](https://freebeat.ai/magi-2-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
 
@@ -28,7 +28,7 @@ Sand AI の MAGI-2 は、**音声付きの 1080p 動画を最長 30 秒**まで�
 - [アクション・冒険](#action) (15)
 - [短編映画](#short-films) (36)
 - [アニメ・ファンタジー](#animation) (54)
-- [広告・ファッション](#ads-fashion) (27)
+- [広告・ファッション](#ads-fashion) (28)
 - [会話・コメディ](#dialogue-comedy) (26)
 - [日常](#everyday-life) (4)
 - [カメラワーク・エフェクト](#camera-effects) (14)
@@ -2449,6 +2449,24 @@ Model: MAGI-2 | Higgsfield…
 ```
 
 [プロンプト全文を見る](prompts/ads-fashion.md#x-2127795019645915586)
+
+</details>
+
+<a id="x-2127115550522237352"></a>
+### Two wizards and one wand
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127115550522237352&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127115550522237352.jpg" width="260" alt="Two wizards and one wand" title="Two wizards and one wand"></a>
+
+[@LudovicCreator](https://x.com/LudovicCreator/status/2127115550522237352) · **[Freebeat で試す →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127115550522237352&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+[Global Setting] The courtyard of an old stone magic academy at dusk: mossy stone arches, floating candles, a crooked tower, potted glowing mushrooms, a purple-orange sky with the first stars. 3D stylized anime aesthetic: rounded appealing characters…
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2127115550522237352)
 
 </details>
 
