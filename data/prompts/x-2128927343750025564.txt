@@ -1,0 +1,25 @@
+STYLE: 2D Japanese anime feature film, hand-drawn cel shading, clean line art, painted backgrounds, soft bloom on lights, visible falling rain streaks.
+FORMAT: 30 seconds, 9:16 vertical, seven shots with timed cuts.
+SCENE CONTEXT: A small open-air countryside train station at night in heavy rain. One single-track platform on each side of the rails, lit by old white platform lamps and the warm glow of a vending machine. A round station clock hangs above the right platform. Wet concrete reflects the lights. Dark rice fields and mountains behind.
+
+CHARACTERS (keep identical in every shot):
+- The girl: a high school girl with short dark brown bob hair and straight bangs, green eyes, navy blazer school uniform with a red ribbon tie, pleated grey skirt, a yellow closed umbrella in her hand, a small charm hanging from her school bag.
+- The boy: a high school boy with messy black hair, brown eyes, white short-sleeved school shirt soaked through, black trousers, holding a broken black umbrella bent inside out.
+
+TIMELINE:
+0 to 4 seconds: medium-wide vertical shot, static, from the end of the platform. The girl runs along the wet platform toward a stopped two-car local train, splashing through puddles, her bag bouncing. Sound: heavy rain, her shoes slapping wet concrete, the train's departure chime. Cut on action.
+
+4 to 8 seconds: medium shot, side view, static. She reaches the train just as the doors slide shut in front of her. She stops, and her open palm lands flat on the cold glass of the closed door. Sound: the pneumatic hiss and thump of the doors closing, then her palm tapping the glass. Hard cut.
+
+8 to 12 seconds: close-up of her face, static. She is breathing hard, wet bangs stuck to her forehead, as the train starts moving and its window lights slide across her face from left to right. Sound: the train engine rising and the wheels clacking as it pulls away. Cut on action.
+
+12 to 17 seconds: medium-wide shot from just behind her shoulder, static. The last train car slides out of frame and reveals the opposite platform across the rails: the boy stands there under a platform lamp, also out of breath, holding his broken umbrella. They see each other. Sound: train clacks fading into the distance, rain becomes the main sound.
+
+17 to 21 seconds: medium shot of the boy, static, facing camera from across the tracks. He looks at her, slowly lifts his broken inside-out umbrella with an embarrassed expression, then points up at the station clock above him and gives a small helpless shrug. Sound: rain, the broken umbrella's metal ribs rattling as he lifts it.
+
+21 to 25 seconds: medium close-up of the girl, static. She covers her mouth with her hand and her shoulders shake as she laughs silently, eyes closed, then lowers her hand and smiles warmly at him. Sound: rain, one soft breathy laugh, a soft gentle piano melody begins.
+
+25 to 30 seconds: wide vertical shot from the level of the tracks, static. Both stand on opposite platforms under their lamps, rain falling between them in the light. The girl opens her yellow umbrella with a soft pop and holds it up toward him across the tracks; he smiles and raises his broken umbrella in reply. Hold this final image still for the last second. Sound: the umbrella pop, rain, soft piano.
+
+AUDIO: no speech and no words at any moment; foley first (footsteps, doors, train, umbrellas), then rain ambience; soft piano only from 21 seconds to the end.
+POSITIVE LOCKS: same faces, hair and uniforms for both characters in every shot; the girl always on the left platform, the boy always on the right platform; both characters keep their mouths closed except for the girl's silent laugh; night rain and white platform lamp lighting throughout; 2D anime style in every shot; exactly two people on screen.

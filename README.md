@@ -6,7 +6,7 @@
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125373412910747712&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125373412910747712.jpg" width="240" alt="An FPV flight through the age of dinosaurs" title="An FPV flight through the age of dinosaurs"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125849409078645150&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125849409078645150.jpg" width="240" alt="The last train home" title="The last train home"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125791629982437711&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125791629982437711.jpg" width="240" alt="A blind swordsman in a dark folktale" title="A blind swordsman in a dark folktale"></a></p>
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125526833785614640&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125526833785614640.jpg" width="240" alt="A lucky moment with a Fanta drink" title="A lucky moment with a Fanta drink"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126310681766994319&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126310681766994319.jpg" width="240" alt="Time Freezes in a Japanese Alley" title="Time Freezes in a Japanese Alley"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125844812167569730&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125844812167569730.jpg" width="240" alt="A winter day from a camera roll" title="A winter day from a camera roll"></a></p>
 
-**184 prompts from 88 creators, updated daily**
+**185 prompts from 88 creators, updated daily**
 
 **[▶ Make one now →](https://freebeat.ai/magi-2-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
 
@@ -28,7 +28,7 @@ MAGI-2 by Sand AI makes **1080p videos up to 30 seconds with native sound**. It 
 - [Action & Adventure](#action) (15)
 - [Short Films](#short-films) (36)
 - [Animation & Fantasy](#animation) (54)
-- [Ads & Fashion](#ads-fashion) (28)
+- [Ads & Fashion](#ads-fashion) (29)
 - [Dialogue & Comedy](#dialogue-comedy) (26)
 - [Everyday Life](#everyday-life) (4)
 - [Camera Moves & Effects](#camera-effects) (14)
@@ -2409,6 +2409,26 @@ CAM…
 ```
 
 [Read the full prompt](prompts/ads-fashion.md#x-2128202625241792964)
+
+</details>
+
+<a id="x-2128927343750025564"></a>
+### Two passengers miss the train
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128927343750025564&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2128927343750025564.jpg" width="260" alt="Two passengers miss the train" title="Two passengers miss the train"></a>
+
+[@LudovicCreator](https://x.com/LudovicCreator/status/2128927343750025564) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2128927343750025564&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+STYLE: 2D Japanese anime feature film, hand-drawn cel shading, clean line art, painted backgrounds, soft bloom on lights, visible falling rain streaks.
+FORMAT: 30 seconds, 9:16 vertical, seven shots with timed cuts.
+SCENE CONTEXT: A small open-air co…
+```
+
+[Read the full prompt](prompts/ads-fashion.md#x-2128927343750025564)
 
 </details>
 
