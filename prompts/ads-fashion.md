@@ -1200,6 +1200,22 @@ The carpet never rolls back up, and no second roll appears.
 
 </details>
 
+<a id="x-2127471681040244954"></a>
+### Martial arts punch and pivot test comparison
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127471681040244954&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2127471681040244954.jpg" width="260" alt="Martial arts punch and pivot test comparison" title="Martial arts punch and pivot test comparison"></a>
+
+[@PromptSin](https://x.com/PromptSin/status/2127471681040244954) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127471681040244954&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+One uninterrupted ten-second live-action shot of a solo kata-inspired karate performance in a Japanese mountain temple dojo at dawn. Use the three supplied images in order as pose and appearance references. Begin in the ready stance of reference 1 facing screen right. From 0 to 2 seconds the performer steps laterally into a low block. From 2 to 5 seconds he advances one step and ends a straight punch in the pose of reference 2. From 5 to 8 seconds he turns 180 degrees with a grounded pivot, shifts his weight and settles into the low block of reference 3 facing screen left. From 8 to 10 seconds hold the final stance while the belt ends settle and his chest rises with a breath. Keep the same performer, gi, belt, temple pillars, tatami seams, mountains and morning light. Fixed waist-height tripod, three-quarter full-body view, hands and bare feet inside the frame. Natural timing, realistic contact with the mat, cloth movement and breathing. No camera movement, cuts, slow motion, music, dialogue, text or logos. Quiet footfalls and cotton sleeve snaps.
+```
+
+</details>
+
 <a id="x-2128372104793919518"></a>
 ### UGC ad of a man unboxing multivitamins
 

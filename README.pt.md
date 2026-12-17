@@ -6,7 +6,7 @@
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125373412910747712&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125373412910747712.jpg" width="240" alt="An FPV flight through the age of dinosaurs" title="An FPV flight through the age of dinosaurs"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125849409078645150&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125849409078645150.jpg" width="240" alt="The last train home" title="The last train home"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125791629982437711&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125791629982437711.jpg" width="240" alt="A blind swordsman in a dark folktale" title="A blind swordsman in a dark folktale"></a></p>
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125526833785614640&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125526833785614640.jpg" width="240" alt="A lucky moment with a Fanta drink" title="A lucky moment with a Fanta drink"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126310681766994319&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126310681766994319.jpg" width="240" alt="Time Freezes in a Japanese Alley" title="Time Freezes in a Japanese Alley"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125844812167569730&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125844812167569730.jpg" width="240" alt="A winter day from a camera roll" title="A winter day from a camera roll"></a></p>
 
-**185 prompts de 88 criadores, com atualização diária**
+**186 prompts de 89 criadores, com atualização diária**
 
 **[▶ Crie um vídeo agora →](https://freebeat.ai/magi-2-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
 
@@ -28,7 +28,7 @@ O MAGI-2 da Sand AI cria **vídeos em 1080p de até 30 segundos com áudio nativ
 - [Ação e aventura](#action) (15)
 - [Curtas-metragens](#short-films) (36)
 - [Animação e fantasia](#animation) (54)
-- [Publicidade e moda](#ads-fashion) (29)
+- [Publicidade e moda](#ads-fashion) (30)
 - [Diálogo e comédia](#dialogue-comedy) (26)
 - [Cotidiano](#everyday-life) (4)
 - [Movimentos de câmera e efeitos](#camera-effects) (14)
@@ -2640,6 +2640,24 @@ The camera starts high in a side gallery, looking down th…
 ```
 
 [Leia o prompt completo](prompts/ads-fashion.md#x-2130283000298697092)
+
+</details>
+
+<a id="x-2127471681040244954"></a>
+### Martial arts punch and pivot test comparison
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127471681040244954&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127471681040244954.jpg" width="260" alt="Martial arts punch and pivot test comparison" title="Martial arts punch and pivot test comparison"></a>
+
+[@PromptSin](https://x.com/PromptSin/status/2127471681040244954) · **[Experimente no Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127471681040244954&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+One uninterrupted ten-second live-action shot of a solo kata-inspired karate performance in a Japanese mountain temple dojo at dawn. Use the three supplied images in order as pose and appearance references. Begin in the ready stance of reference 1 fa…
+```
+
+[Leia o prompt completo](prompts/ads-fashion.md#x-2127471681040244954)
 
 </details>
 

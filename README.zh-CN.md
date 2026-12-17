@@ -6,7 +6,7 @@
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125373412910747712&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125373412910747712.jpg" width="240" alt="An FPV flight through the age of dinosaurs" title="An FPV flight through the age of dinosaurs"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125849409078645150&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125849409078645150.jpg" width="240" alt="The last train home" title="The last train home"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125791629982437711&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125791629982437711.jpg" width="240" alt="A blind swordsman in a dark folktale" title="A blind swordsman in a dark folktale"></a></p>
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125526833785614640&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125526833785614640.jpg" width="240" alt="A lucky moment with a Fanta drink" title="A lucky moment with a Fanta drink"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126310681766994319&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126310681766994319.jpg" width="240" alt="Time Freezes in a Japanese Alley" title="Time Freezes in a Japanese Alley"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125844812167569730&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125844812167569730.jpg" width="240" alt="A winter day from a camera roll" title="A winter day from a camera roll"></a></p>
 
-**收录 88 位创作者的 185 条提示词，每日更新**
+**收录 89 位创作者的 186 条提示词，每日更新**
 
 **[▶ 现在就做一支视频 →](https://freebeat.ai/magi-2-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
 
@@ -28,7 +28,7 @@ Sand AI 的 MAGI-2 能生成**最长 30 秒、自带声音的 1080p 视频**。�
 - [动作与冒险](#action) (15)
 - [剧情短片](#short-films) (36)
 - [动画与奇幻](#animation) (54)
-- [广告与时尚](#ads-fashion) (29)
+- [广告与时尚](#ads-fashion) (30)
 - [对白与喜剧](#dialogue-comedy) (26)
 - [日常生活](#everyday-life) (4)
 - [运镜与特效](#camera-effects) (14)
@@ -2640,6 +2640,24 @@ The camera starts high in a side gallery, looking down th…
 ```
 
 [阅读完整提示词](prompts/ads-fashion.md#x-2130283000298697092)
+
+</details>
+
+<a id="x-2127471681040244954"></a>
+### Martial arts punch and pivot test comparison
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127471681040244954&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2127471681040244954.jpg" width="260" alt="Martial arts punch and pivot test comparison" title="Martial arts punch and pivot test comparison"></a>
+
+[@PromptSin](https://x.com/PromptSin/status/2127471681040244954) · **[在 Freebeat 试做 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2127471681040244954&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>提示词</summary>
+
+```text
+One uninterrupted ten-second live-action shot of a solo kata-inspired karate performance in a Japanese mountain temple dojo at dawn. Use the three supplied images in order as pose and appearance references. Begin in the ready stance of reference 1 fa…
+```
+
+[阅读完整提示词](prompts/ads-fashion.md#x-2127471681040244954)
 
 </details>
 
