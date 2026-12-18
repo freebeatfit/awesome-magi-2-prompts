@@ -1307,6 +1307,27 @@ The final result should look like a genuine viral product-review video filmed by
 
 </details>
 
+<a id="x-2126183644649697303"></a>
+### Turning a greybox animation into a photoreal tram
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126183644649697303&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="../previews/x-2126183644649697303.jpg" width="260" alt="Turning a greybox animation into a photoreal tram" title="Turning a greybox animation into a photoreal tram"></a>
+
+[@HexxRL](https://x.com/HexxRL/status/2126183644649697303) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126183644649697303&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Finish @Video 1 as realistic blue-hour urban cinematography. Video 1 sets the exact two shots, camera heights, relative motion, screen direction and hard cut at 5.0 s. @Image 1 sets the three connected brushed-silver carriages, coral-orange lower stripe, dark glazing, black door frames and headlamp shape. Keep the same tram and same three connected carriages across both shots.
+
+0–5 s. Match the platform-side track with the nose moving screen right and foreground pillars sliding left. Light the covered platform with cold cyan tubes. Reflections slide naturally across the silver and the wet concrete.
+5–10 s. Match the low rear angle as the tram recedes along the same rails. Use two small warm rear lights, steady horizon and realistic scale falloff. Keep the doors closed and the platform empty.
+
+Sound starts close with wheel hum and a soft rail-joint clack, then fades with distance. Give the roof a little rain patter. No score, lettering, readable signage, or added clips.
+```
+
+</details>
+
 <a id="x-2126727124916584781"></a>
 ### A live-action car commercial in the desert
 

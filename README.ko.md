@@ -6,7 +6,7 @@
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125373412910747712&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125373412910747712.jpg" width="240" alt="An FPV flight through the age of dinosaurs" title="An FPV flight through the age of dinosaurs"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125849409078645150&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125849409078645150.jpg" width="240" alt="The last train home" title="The last train home"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125791629982437711&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125791629982437711.jpg" width="240" alt="A blind swordsman in a dark folktale" title="A blind swordsman in a dark folktale"></a></p>
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125526833785614640&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125526833785614640.jpg" width="240" alt="A lucky moment with a Fanta drink" title="A lucky moment with a Fanta drink"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126310681766994319&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126310681766994319.jpg" width="240" alt="Time Freezes in a Japanese Alley" title="Time Freezes in a Japanese Alley"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125844812167569730&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125844812167569730.jpg" width="240" alt="A winter day from a camera roll" title="A winter day from a camera roll"></a></p>
 
-**크리에이터 89명의 프롬프트 186개, 매일 업데이트**
+**크리에이터 90명의 프롬프트 187개, 매일 업데이트**
 
 **[▶ 지금 영상 만들기 →](https://freebeat.ai/magi-2-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
 
@@ -28,7 +28,7 @@ Sand AI의 MAGI-2는 **최대 30초의 1080p 영상과 오디오를 함께** 생
 - [액션과 모험](#action) (15)
 - [단편 영화](#short-films) (36)
 - [애니메이션과 판타지](#animation) (54)
-- [광고와 패션](#ads-fashion) (30)
+- [광고와 패션](#ads-fashion) (31)
 - [대화와 코미디](#dialogue-comedy) (26)
 - [일상](#everyday-life) (4)
 - [카메라 움직임과 효과](#camera-effects) (14)
@@ -2678,6 +2678,24 @@ The video should feel like authentic smartpho…
 ```
 
 [전체 프롬프트 보기](prompts/ads-fashion.md#x-2128372104793919518)
+
+</details>
+
+<a id="x-2126183644649697303"></a>
+### Turning a greybox animation into a photoreal tram
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126183644649697303&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126183644649697303.jpg" width="260" alt="Turning a greybox animation into a photoreal tram" title="Turning a greybox animation into a photoreal tram"></a>
+
+[@HexxRL](https://x.com/HexxRL/status/2126183644649697303) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126183644649697303&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Finish @Video 1 as realistic blue-hour urban cinematography. Video 1 sets the exact two shots, camera heights, relative motion, screen direction and hard cut at 5.0 s. @Image 1 sets the three connected brushed-silver carriages, coral-orange lower str…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2126183644649697303)
 
 </details>
 

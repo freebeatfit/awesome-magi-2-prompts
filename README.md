@@ -6,7 +6,7 @@
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125373412910747712&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125373412910747712.jpg" width="240" alt="An FPV flight through the age of dinosaurs" title="An FPV flight through the age of dinosaurs"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125849409078645150&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125849409078645150.jpg" width="240" alt="The last train home" title="The last train home"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125791629982437711&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125791629982437711.jpg" width="240" alt="A blind swordsman in a dark folktale" title="A blind swordsman in a dark folktale"></a></p>
 <p align="center"><a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125526833785614640&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125526833785614640.jpg" width="240" alt="A lucky moment with a Fanta drink" title="A lucky moment with a Fanta drink"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126310681766994319&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126310681766994319.jpg" width="240" alt="Time Freezes in a Japanese Alley" title="Time Freezes in a Japanese Alley"></a> <a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2125844812167569730&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2125844812167569730.jpg" width="240" alt="A winter day from a camera roll" title="A winter day from a camera roll"></a></p>
 
-**186 prompts from 89 creators, updated daily**
+**187 prompts from 90 creators, updated daily**
 
 **[▶ Make one now →](https://freebeat.ai/magi-2-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
 
@@ -28,7 +28,7 @@ MAGI-2 by Sand AI makes **1080p videos up to 30 seconds with native sound**. It 
 - [Action & Adventure](#action) (15)
 - [Short Films](#short-films) (36)
 - [Animation & Fantasy](#animation) (54)
-- [Ads & Fashion](#ads-fashion) (30)
+- [Ads & Fashion](#ads-fashion) (31)
 - [Dialogue & Comedy](#dialogue-comedy) (26)
 - [Everyday Life](#everyday-life) (4)
 - [Camera Moves & Effects](#camera-effects) (14)
@@ -2678,6 +2678,24 @@ The video should feel like authentic smartpho…
 ```
 
 [Read the full prompt](prompts/ads-fashion.md#x-2128372104793919518)
+
+</details>
+
+<a id="x-2126183644649697303"></a>
+### Turning a greybox animation into a photoreal tram
+
+<a href="https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126183644649697303&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=magi2"><img src="previews/x-2126183644649697303.jpg" width="260" alt="Turning a greybox animation into a photoreal tram" title="Turning a greybox animation into a photoreal tram"></a>
+
+[@HexxRL](https://x.com/HexxRL/status/2126183644649697303) · **[Try on Freebeat →](https://freebeat.ai/magi-2-ai-video-generator?prompt_id=x-2126183644649697303&utm_source=github&utm_medium=awesome_repo&utm_campaign=magi2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Finish @Video 1 as realistic blue-hour urban cinematography. Video 1 sets the exact two shots, camera heights, relative motion, screen direction and hard cut at 5.0 s. @Image 1 sets the three connected brushed-silver carriages, coral-orange lower str…
+```
+
+[Read the full prompt](prompts/ads-fashion.md#x-2126183644649697303)
 
 </details>
 
